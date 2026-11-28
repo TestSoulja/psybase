@@ -932,9 +932,18 @@ function build() {
   // слово.
   const HOME_LEAD_RU = [
     'Здесь собрано то, что известно о психических расстройствах и зависимостях по исследованиям: без советов, без «возьмите себя в руки» и без обещаний.',
-    'Каждая тема разобрана одинаково: что считается расстройством и по каким критериям, что показывают исследования, что работает в лечении и насколько в этом уверены — и отдельный раздел «Не нашёл»: вопросы, на которые в проверенных источниках ответа не оказалось.',
+    'Темы устроены одинаково: что это, что показывают исследования, что не доказано и чего найти не удалось — и источники, на которых это держится. Где речь о лечении, там сказано, что об этом показывают исследования — а не что принимать.',
     'Чего здесь не будет: назначений и доз, «безопасных норм», советов бросить или продолжить, оценки вашего состояния. Это разговор с врачом, а не с сайтом.',
     '«Связь» здесь означает связь: если работы не показывают причину, текст так и говорит. Там, где данных мало или они противоречат друг другу, это написано прямо — в разделе «Что не доказано».',
+  ];
+  // Английская главная — перевод тех же четырёх абзацев. Число непереведённых
+  // тем считает сборка; руками оно не пишется. Обещаний сверх русского текста нет.
+  const untranslated = topics.filter((t) => !t.en).length;
+  const HOME_LEAD_EN = [
+    'This is what research says about mental disorders and addictions: no advice, no “pull yourself together”, no promises.',
+    'Topics are laid out the same way: what it is, what research shows, what is not proven and what could not be found — and the sources it rests on. Where treatment is discussed, it says what research shows about it, not what to take.',
+    'What you will not find here: prescriptions or doses, “safe limits”, advice to quit or continue, or an assessment of your condition. That is a conversation with a doctor, not with a website.',
+    '“Link” here means link: if studies do not show causation, the text says so. Where data are scarce or contradict each other, that is stated plainly — in the “What is not proven” section.',
   ];
   const homeHtml = (lang) => {
     const ru = lang === 'ru';
@@ -947,12 +956,17 @@ function build() {
 </section>`;
   };
   const index = (lang) => {
-    const lead =
+    const leadParas = lang === 'ru' ? HOME_LEAD_RU : HOME_LEAD_EN;
+    const leadNote = lang === 'en'
+      ? `\n<p class="meta">Not all topics are translated: ${untranslated} of ${topics.length} exist only in Russian; the list below links to the Russian text.</p>`
+      : '';
+    const lead = `<div class="lead">${leadParas.map((p) => `<p>${esc(p)}</p>`).join('\n')}</div>${leadNote}${
       lang === 'ru'
-        ? `<div class="lead">${HOME_LEAD_RU.map((p) => `<p>${esc(p)}</p>`).join('\n')}</div>
+        ? `
 <section class="start"><h2>С чего начать</h2>
 <p><a href="${BASE}ru/${START_SLUG}/">«Как читать эти тексты»</a>: что такое чип источника, что значит «не доказано» и почему «не нашёл» — тоже результат.</p></section>`
-        : '';
+        : ''
+    }`;
     const items = topics
       .map((t) => {
         const titleRu = t.ru.data.title ?? t.slug;
@@ -964,7 +978,7 @@ function build() {
       .join('');
     return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>${lang === 'ru' ? 'Пси-база — все темы' : 'Psybase — all topics'}</title>
 <link rel="canonical" href="${SITE}${lang}/"><link rel="alternate" hreflang="ru" href="${SITE}ru/"><link rel="alternate" hreflang="en" href="${SITE}en/"><link rel="stylesheet" href="${BASE}style.css"></head><body>
-<h1>${lang === 'ru' ? 'Что говорят исследования — и чего они не говорят' : 'Psybase'}</h1>
+<h1>${lang === 'ru' ? 'Что говорят исследования — и чего они не говорят' : 'What research says — and what it does not say'}</h1>
 <p class="disclaimer">${lang === 'ru' ? 'Не заменяет врача. При угрозе жизни — 112.' : 'Not a substitute for a doctor. If life is in danger, call 112.'}</p>
 <nav class="langs"><a href="${BASE}ru/">Русский</a><a href="${BASE}en/">English</a></nav>
 ${lead}
