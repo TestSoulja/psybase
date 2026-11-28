@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "measured_at": "2026-11-28T18:17:06.011Z",
+  "git_rev": "82f282e",
+  "dirty": false,
+  "tools": {
+    "readability": "tools/readability.mjs --json",
+    "numbers": "tools/text-stats.mjs"
+  },
+  "methods": {
+    "numbers": "цифры с необязательной десятичной запятой/точкой; тысячи с пробелом склеиваются; диапазон даёт два числа; не считаются front-matter, блоки ```, inline-код, Markdown-ссылки и внешние URL; places — где стоит число: prose (абзацы и пункты до «## Источники»), tables, cards (после «## Источники»), headings; chart — блоки ```chart, они вне total (значения дублируют прозу дословно); prose + tables + cards + headings = total",
+    "chips": "ссылка `](../sources/<slug>.md)`; total — все вхождения, unique — различные слаги; before_sources — до заголовка «## Источники»",
+    "readability": "блоки, знаки и максимум — tools/readability.mjs --json; подпись чипа в замере = подпись страницы (автор-год, tools/chip-label.mjs)"
+  },
+  "check": null,
+  "topics": [
+    {
+      "slug": "alkogol",
+      "file": "topics/alkogol/ru.md",
+      "readability": {
+        "blocks": 338,
+        "paragraphs": 48,
+        "items": 290,
+        "words": 5567,
+        "chars": 40158,
+        "max": 437,
+        "long": 0
+      },
+      "source_links": {
+        "total": 392,
+        "unique": 156,
+        "before_sources_total": 236,
+        "before_sources_unique": 156
+      },
+      "numbers": {
+        "total": 1002,
+        "unique": 527,
+        "places": {
+          "prose": 602,
+          "tables": 397,
+          "cards": 0,
+          "headings": 3,
+          "chart": 5
+        },
+        "chart_in_total": false,
+        "prose_chars": 37793,
+        "per_1000_prose": 15.93,
+        "table_share": 0.3962
+      }
+    },
+    {
+      "slug": "antidepressanty",
+      "file": "topics/antidepressanty/ru.md",
+      "readability": {
+        "blocks": 53,
+        "paragraphs": 20,
+        "items": 33,
+        "words": 1527,
+        "chars": 10503,
+        "max": 512,
+        "long": 0
+      },
+      "source_links": {
+        "total": 41,
+        "unique": 19,
+        "before_sources_total": 22,
+        "before_sources_unique": 19
+      },
+      "numbers": {
+        "total": 142,
+        "unique": 109,
+        "places": {
+          "prose": 136,
+          "tables": 0,
+          "cards": 6,
+          "headings": 0,
+          "chart": 7
+        },
+        "chart_in_total": false,
+        "prose_chars": 9349,
+        "per_1000_prose": 14.55,
+        "table_share": 0
+      }
+    },
+    {
+      "slug": "bipolar",
+      "file": "topics/bipolar/ru.md",
+      "readability": {
+        "blocks": 361,
+        "paragraphs": 128,
+        "items": 233,
+        "words": 7000,
+        "chars": 50321,
+        "max": 529,
+        "long": 0
+      },
+      "source_links": {
+        "total": 411,
+        "unique": 177,
+        "before_sources_total": 234,
+        "before_sources_unique": 177
+      },
+      "numbers": {
+        "total": 1097,
+        "unique": 661,
+        "places": {
+          "prose": 831,
+          "tables": 260,
+          "cards": 0,
+          "headings": 6,
+          "chart": 16
+        },
+        "chart_in_total": false,
+        "prose_chars": 47836,
+        "per_1000_prose": 17.37,
+        "table_share": 0.237
+      }
+    },
+    {
+      "slug": "depressiya",
+      "file": "topics/depressiya/ru.md",
+      "readability": {
+        "blocks": 35,
+        "paragraphs": 14,
+        "items": 21,
+        "words": 1126,
+        "chars": 7682,
+        "max": 582,
+        "long": 0
+      },
+      "source_links": {
+        "total": 29,
+        "unique": 12,
+        "before_sources_total": 17,
+        "before_sources_unique": 12
+      },
+      "numbers": {
+        "total": 112,
+        "unique": 86,
+        "places": {
+          "prose": 104,
+          "tables": 0,
+          "cards": 8,
+          "headings": 0,
+          "chart": 8
+        },
+        "chart_in_total": false,
+        "prose_chars": 6824,
+        "per_1000_prose": 15.24,
+        "table_share": 0
+      }
+    },
+    {
+      "slug": "depressiya-i-prl",
+      "file": "topics/depressiya-i-prl/ru.md",
+      "readability": {
+        "blocks": 27,
+        "paragraphs": 9,
+        "items": 18,
+        "words": 719,
+        "chars": 5296,
+        "max": 487,
+        "long": 0
+      },
+      "source_links": {
+        "total": 24,
+        "unique": 10,
+        "before_sources_total": 14,
+        "before_sources_unique": 10
+      },
+      "numbers": {
+        "total": 40,
+        "unique": 28,
+        "places": {
+          "prose": 32,
+          "tables": 0,
+          "cards": 8,
+          "headings": 0,
+          "chart": 4
+        },
+        "chart_in_total": false,
+        "prose_chars": 4611,
+        "per_1000_prose": 6.94,
+        "table_share": 0
+      }
+    },
+    {
+      "slug": "gipomaniya",
+      "file": "topics/gipomaniya/ru.md",
+      "readability": {
+        "blocks": 129,
+        "paragraphs": 69,
+        "items": 60,
+        "words": 3719,
+        "chars": 25288,
+        "max": 580,
+        "long": 0
+      },
+      "source_links": {
+        "total": 99,
+        "unique": 45,
+        "before_sources_total": 54,
+        "before_sources_unique": 45
+      },
+      "numbers": {
+        "total": 324,
+        "unique": 182,
+        "places": {
+          "prose": 273,
+          "tables": 51,
+          "cards": 0,
+          "headings": 0,
+          "chart": 0
+        },
+        "chart_in_total": false,
+        "prose_chars": 24749,
+        "per_1000_prose": 11.03,
+        "table_share": 0.1574
+      }
+    },
+    {
+      "slug": "kannabis",
+      "file": "topics/kannabis/ru.md",
+      "readability": {
+        "blocks": 271,
+        "paragraphs": 33,
+        "items": 238,
+        "words": 4400,
+        "chars": 32677,
+        "max": 438,
+        "long": 0
+      },
+      "source_links": {
+        "total": 304,
+        "unique": 118,
+        "before_sources_total": 186,
+        "before_sources_unique": 118
+      },
+      "numbers": {
+        "total": 951,
+        "unique": 492,
+        "places": {
+          "prose": 808,
+          "tables": 140,
+          "cards": 0,
+          "headings": 3,
+          "chart": 11
+        },
+        "chart_in_total": false,
+        "prose_chars": 30975,
+        "per_1000_prose": 26.09,
+        "table_share": 0.1472
+      }
+    },
+    {
+      "slug": "panika-i-agorafobiya",
+      "file": "topics/panika-i-agorafobiya/ru.md",
+      "readability": {
+        "blocks": 103,
+        "paragraphs": 48,
+        "items": 55,
+        "words": 3187,
+        "chars": 22628,
+        "max": 534,
+        "long": 0
+      },
+      "source_links": {
+        "total": 83,
+        "unique": 28,
+        "before_sources_total": 55,
+        "before_sources_unique": 28
+      },
+      "numbers": {
+        "total": 358,
+        "unique": 175,
+        "places": {
+          "prose": 318,
+          "tables": 0,
+          "cards": 40,
+          "headings": 0,
+          "chart": 8
+        },
+        "chart_in_total": false,
+        "prose_chars": 20614,
+        "per_1000_prose": 15.43,
+        "table_share": 0
+      }
+    },
+    {
+      "slug": "povedencheskaya-aktivaciya",
+      "file": "topics/povedencheskaya-aktivaciya/ru.md",
+      "readability": {
+        "blocks": 32,
+        "paragraphs": 9,
+        "items": 23,
+        "words": 781,
+        "chars": 5621,
+        "max": 469,
+        "long": 0
+      },
+      "source_links": {
+        "total": 26,
+        "unique": 10,
+        "before_sources_total": 16,
+        "before_sources_unique": 10
+      },
+      "numbers": {
+        "total": 103,
+        "unique": 89,
+        "places": {
+          "prose": 102,
+          "tables": 0,
+          "cards": 1,
+          "headings": 0,
+          "chart": 0
+        },
+        "chart_in_total": false,
+        "prose_chars": 5018,
+        "per_1000_prose": 20.33,
+        "table_share": 0
+      }
+    },
+    {
+      "slug": "prl",
+      "file": "topics/prl/ru.md",
+      "readability": {
+        "blocks": 55,
+        "paragraphs": 18,
+        "items": 37,
+        "words": 1133,
+        "chars": 8157,
+        "max": 456,
+        "long": 0
+      },
+      "source_links": {
+        "total": 56,
+        "unique": 26,
+        "before_sources_total": 30,
+        "before_sources_unique": 26
+      },
+      "numbers": {
+        "total": 163,
+        "unique": 118,
+        "places": {
+          "prose": 126,
+          "tables": 21,
+          "cards": 16,
+          "headings": 0,
+          "chart": 6
+        },
+        "chart_in_total": false,
+        "prose_chars": 6716,
+        "per_1000_prose": 18.76,
+        "table_share": 0.1288
+      }
+    },
+    {
+      "slug": "razlichenie",
+      "file": "topics/razlichenie/ru.md",
+      "readability": {
+        "blocks": 71,
+        "paragraphs": 30,
+        "items": 41,
+        "words": 1501,
+        "chars": 10821,
+        "max": 469,
+        "long": 0
+      },
+      "source_links": {
+        "total": 56,
+        "unique": 23,
+        "before_sources_total": 33,
+        "before_sources_unique": 23
+      },
+      "numbers": {
+        "total": 55,
+        "unique": 41,
+        "places": {
+          "prose": 52,
+          "tables": 0,
+          "cards": 3,
+          "headings": 0,
+          "chart": 6
+        },
+        "chart_in_total": false,
+        "prose_chars": 9581,
+        "per_1000_prose": 5.43,
+        "table_share": 0
+      }
+    }
+  ]
+}
