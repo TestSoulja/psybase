@@ -166,6 +166,25 @@ $h = (Invoke-WebRequest $u -UseBasicParsing).Content
 `paz-otero`: 60,7 % — скрининг CAARS-S:L, не диагноз. Правила языка —
 `docs/style.md` (12 пунктов).
 
+## Полосы
+
+С 28.11.2026 работа идёт двумя полосами в одном `main`; база — `1cdcb36`.
+
+| Полоса | Кто | Пути |
+|---|---|---|
+| Вычитка | отдельный агент | `topics/**`, `bench/**`, `docs/style.md`, `docs/plans/2026-11-28-vychitka-reestr.md`, `tools/readability.*`, `tools/text-stats.*`, `tools/markdown-units.*`, `tools/chip-label.*`, `tools/glossary.*`, `tools/numguard.*`, `tools/number-places.*` |
+| Продукт | этот агент | `tools/build.mjs`, `tools/status.mjs`, `tools/parity.mjs`, `tools/citations.mjs`, `tools/sources-index.mjs`, `tools/stats.mjs`, `tools/build-fingerprint.mjs`, `research/`, `sources/`, `pages/`, `for-app/`, `dist/`, `gh-pages` |
+
+Передано: механизм — `docs/handover/vychitka.md` (сверен на `1cdcb36`);
+первая работа нового агента — `alkogol`, проход 2 (`2e64955`): 337 блоков,
+40 006 знаков, максимум 406, числа 1 002 / 527, чипы 383 / 156. Приёмка
+владельцем не пройдена; `gh-pages` `b42cb2c` держит текст `4a74bda`, проход 2
+не выложен.
+
+Коммиты: правки тем и замеры начинаются с `вычитка:`; остальное — как было.
+`STATUS.md` общий: вычитка дописывает пункт темы следующим номером, продукт —
+остальное; чужие пункты не переписывать. Выкладка — только по слову владельца.
+
 ## Очередь приёмки: `legacy/inbox/`
 
 | § | Файл | Ссылок | Ссылки | Приёмка |
