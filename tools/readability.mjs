@@ -12,6 +12,8 @@
  *   node tools/readability.mjs bipolar         — одна тема (или несколько)
  *   node tools/readability.mjs bipolar --since 6fff588
  *                                              — сравнить с версией из git
+ *   node tools/readability.mjs alkogol --json  — тот же замер машинным JSON
+ *                                              (блоки, знаки, максимум, >600)
  *
  * `--since` считает старую версию тем же кодом и печатает дельту: блоки,
  * знаки, слова, максимум и число исходных единиц, которые не сохранились
@@ -166,6 +168,7 @@ function percent(from, to) {
 
 const args = process.argv.slice(2);
 let since = null;
+let json = false;
 const slugs = [];
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--since') {
@@ -174,6 +177,10 @@ for (let i = 0; i < args.length; i++) {
       console.error('--since требует ревизию: например, --since HEAD~1');
       process.exit(2);
     }
+    continue;
+  }
+  if (args[i] === '--json') {
+    json = true;
     continue;
   }
   if (args[i].startsWith('--')) {
@@ -198,6 +205,46 @@ const rows = selected.map((slug) => {
   const before = since ? measure(readTopic(slug, since)) : null;
   return { slug, now, before };
 });
+
+if (json) {
+  const long = rows.flatMap(({ slug, now }) =>
+    now.long.map((u) => ({ slug, line: u.line, kind: u.kind, chars: u.chars, text: u.shown.slice(0, 120) })),
+  );
+  const totals = rows.reduce(
+    (acc, { now }) => {
+      acc.blocks += now.blocks;
+      acc.paragraphs += now.paragraphs;
+      acc.items += now.items;
+      acc.words += now.words;
+      acc.chars += now.chars;
+      acc.max = Math.max(acc.max, now.max);
+      return acc;
+    },
+    { blocks: 0, paragraphs: 0, items: 0, words: 0, chars: 0, max: 0 },
+  );
+  console.log(
+    JSON.stringify(
+      {
+        limit: LIMIT,
+        topics: rows.map(({ slug, now }) => ({
+          slug,
+          blocks: now.blocks,
+          paragraphs: now.paragraphs,
+          items: now.items,
+          words: now.words,
+          chars: now.chars,
+          max: now.max,
+          long: now.long.length,
+        })),
+        totals: { ...totals, long: long.length },
+        long_units: long,
+      },
+      null,
+      2,
+    ),
+  );
+  process.exit(long.length ? 1 : 0);
+}
 
 const header = ['тема', 'блоков', 'абзацев', 'пунктов', '>600', 'макс.', 'знаков'];
 const body = rows.map(({ slug, now }) => [
