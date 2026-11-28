@@ -227,16 +227,16 @@ test('живые темы проходят стража: чисел без ка�
 test('лимит долга — только раздел «подписать»', () => {
   const baseline = loadBaseline();
   const counts = bucketCounts(baseline);
-  assert.ok(counts.card > 0, 'в каталоге должен быть раздел «не подтверждено карточкой»');
+  assert.equal(counts.card, 0, 'долг «не подтверждено карточкой» закрыт');
   assert.equal(counts.not_number, 0, 'коды и годы больше не числятся долгом');
   assert.equal(baseline.limit, counts.podpisat);
   assert.equal(baseline.total, BASELINE_TOTAL);
-  assert.ok(BASELINE_LIMIT < BASELINE_TOTAL);
+  assert.equal(BASELINE_TOTAL, 0);
 });
 
 test('карточки с numbers: считаются и их не меньше трёхсот двадцати шести', () => {
   const cards = cardsWithNumbers();
-  assert.equal(cards.total, 607);
+  assert.equal(cards.total, 610);
   assert.ok(cards.filled >= 326, `карточек с numbers ${cards.filled}`);
 });
 
@@ -263,7 +263,7 @@ test('подписывать больше нечего: раздел «подп�
   const counts = bucketCounts(baseline);
   assert.equal(BASELINE_LIMIT, 0);
   assert.equal(counts.podpisat, 0);
-  assert.ok(counts.card > 0, 'остаток долга — вопросы к карточкам');
+  assert.equal(counts.card, 0, 'остаток долга — вопросы к карточкам');
 });
 
 test('новый блок вне baseline — свежее нарушение', () => {

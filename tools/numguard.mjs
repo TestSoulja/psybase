@@ -62,8 +62,8 @@ export const BASELINE_PATH = join(ROOT, 'docs', 'plans', 'numguard-baseline.json
  */
 export const BASELINE_LIMIT = 0;
 
-/** Общий счёт трёх разделов: 9. Тоже не растёт, но лимитом долга не является. */
-export const BASELINE_TOTAL = 9;
+/** Общий счёт трёх разделов: 0. Тоже не растёт, но лимитом долга не является. */
+export const BASELINE_TOTAL = 0;
 
 /**
  * Предел «непроверяемых» блоков: чип есть, у карточки поле `numbers:` не
