@@ -1,6 +1,8 @@
 {
   "schema": 1,
   "measured_at": "2026-11-28T10:49:45.802Z",
+  "file": "topics/alkogol/ru.md",
+  "text_sha256": "a14f3f77d6c678e5d0bcc5b709e11792261a91f5d28b6ada7a48dcbb709bcdb3",
   "tools": {
     "readability": "tools/readability.mjs --json",
     "numbers": "tools/text-stats.mjs"

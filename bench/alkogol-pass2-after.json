@@ -1,6 +1,9 @@
 {
   "schema": 1,
   "measured_at": "2026-11-28T16:44:17.491Z",
+  "file": "topics/alkogol/ru.md",
+  "text_sha256": "37b5e44de59ccdb6b288a700731e0930f3731f01768c41690da2b40ff9c59422",
+  "text_note": "хеш содержимого topics/alkogol/ru.md; это же содержимое — в коммите 2e64955, поле git_rev здесь — предыдущий HEAD",
   "tools": {
     "readability": "tools/readability.mjs --json",
     "numbers": "tools/text-stats.mjs"

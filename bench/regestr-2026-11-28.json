@@ -17,6 +17,7 @@
     {
       "slug": "alkogol",
       "file": "topics/alkogol/ru.md",
+      "text_sha256": "bae0a943ad1ea8e431d8355dc1fdaa4ab2a235a3d0561433d9259c1200b55c02",
       "readability": {
         "blocks": 338,
         "paragraphs": 48,
@@ -51,6 +52,7 @@
     {
       "slug": "antidepressanty",
       "file": "topics/antidepressanty/ru.md",
+      "text_sha256": "afc912de3df3c22d7fcd98911f131fb8160453f032e0333ca00d7df473e58f7a",
       "readability": {
         "blocks": 53,
         "paragraphs": 20,
@@ -85,6 +87,7 @@
     {
       "slug": "bipolar",
       "file": "topics/bipolar/ru.md",
+      "text_sha256": "ff717ef8546fd3829da327a2bd72e61874091144b59413f5b406f7104bffaf0d",
       "readability": {
         "blocks": 361,
         "paragraphs": 128,
@@ -119,6 +122,7 @@
     {
       "slug": "depressiya",
       "file": "topics/depressiya/ru.md",
+      "text_sha256": "e8400ea781f4905cad8d18d8647368b1c077a4d10539e049df5674a27bb64ffb",
       "readability": {
         "blocks": 35,
         "paragraphs": 14,
@@ -153,6 +157,7 @@
     {
       "slug": "depressiya-i-prl",
       "file": "topics/depressiya-i-prl/ru.md",
+      "text_sha256": "3b49d5b6e1fafb3c19de88b17790408d81c1b9e46178a189bb018307e0623365",
       "readability": {
         "blocks": 27,
         "paragraphs": 9,
@@ -187,6 +192,7 @@
     {
       "slug": "gipomaniya",
       "file": "topics/gipomaniya/ru.md",
+      "text_sha256": "a425f5bbc4f259e5d64b51e6b24a13c6f65c855d3f1cd32700b8718f48bb6812",
       "readability": {
         "blocks": 129,
         "paragraphs": 69,
@@ -221,6 +227,7 @@
     {
       "slug": "kannabis",
       "file": "topics/kannabis/ru.md",
+      "text_sha256": "4c4ddcd8007fc70a650adce35ffb7328af45d0c4d257de5d6c268c476c09111c",
       "readability": {
         "blocks": 271,
         "paragraphs": 33,
@@ -255,6 +262,7 @@
     {
       "slug": "panika-i-agorafobiya",
       "file": "topics/panika-i-agorafobiya/ru.md",
+      "text_sha256": "15e4c4089efaadd3f4e6b5042c725e5083da73a18b8395b2048c1fed9f8f2ae2",
       "readability": {
         "blocks": 103,
         "paragraphs": 48,
@@ -289,6 +297,7 @@
     {
       "slug": "povedencheskaya-aktivaciya",
       "file": "topics/povedencheskaya-aktivaciya/ru.md",
+      "text_sha256": "1512c7527ef2ea5ddd06c4bc4f61668e2676b2441d025822cb4c81f9568011e5",
       "readability": {
         "blocks": 32,
         "paragraphs": 9,
@@ -323,6 +332,7 @@
     {
       "slug": "prl",
       "file": "topics/prl/ru.md",
+      "text_sha256": "2a67c796c4377bab206bc793b8b217b2e902ca9b16ed88dc08d9719748c79a55",
       "readability": {
         "blocks": 55,
         "paragraphs": 18,
@@ -357,6 +367,7 @@
     {
       "slug": "razlichenie",
       "file": "topics/razlichenie/ru.md",
+      "text_sha256": "1f923e68ab0ca9ded303c90efa4716ed5b740ae390527b9d8dfa012a5dc0bd0d",
       "readability": {
         "blocks": 71,
         "paragraphs": 30,

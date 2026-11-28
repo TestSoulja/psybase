@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -66,9 +66,25 @@ test('коды, годы и номера гайдлайнов не считаю�
   assert.deepEqual(unbackedNumbers('смертность 12,8%'), ['12,8']);
 });
 
-test('раздел «Не нашёл» не проверяется', () => {
-  const v = findViolations(topic);
-  assert.ok(!v.some((x) => x.text.includes('результат поиска')));
+test('раздел «Не нашёл» проверяется так же: число без чипа — нарушение', () => {
+  const raw = `---
+slug: test
+---
+
+## Не нашёл
+
+- 403 и 200 — код ответа, а не утверждение.
+- Поиск 25.11.2026 вернул 0 записей.
+- 921 человек без карточки в «Не нашёл».
+
+- 921 человек с карточкой [c](../sources/c-2020.md).
+`;
+  const v = findViolations(raw);
+  assert.deepEqual(
+    v.map((x) => x.line),
+    [9],
+  );
+  assert.deepEqual(v[0].numbers, ['921']);
 });
 
 test('numbers: поле карточки — необязательное и нормализованное', () => {
@@ -213,4 +229,16 @@ test('сокращение baseline не падает и считается', ()
   const { fresh, resolved } = compareToBaseline([], entries);
   assert.deepEqual(fresh, []);
   assert.equal(resolved.length, entries.length);
+});
+
+test('каждый замер в bench привязан к тексту: text_sha256', () => {
+  const dir = join(ROOT, 'bench');
+  const bad = [];
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+    const j = JSON.parse(readFileSync(join(dir, f), 'utf8'));
+    if (!j.measured_at) continue;
+    const hashes = j.text_sha256 ? [j.text_sha256] : (j.topics ?? []).map((t) => t.text_sha256);
+    if (!hashes.length || hashes.some((h) => !/^[0-9a-f]{64}$/.test(h ?? ''))) bad.push(f);
+  }
+  assert.deepEqual(bad, [], `замеры без text_sha256: ${bad.join(', ')}`);
 });

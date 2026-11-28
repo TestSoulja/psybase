@@ -1,6 +1,9 @@
 {
   "schema": 1,
   "measured_at": "2026-11-28T18:54:19.387Z",
+  "file": "topics/kannabis/ru.md",
+  "text_sha256": "1d58e12a1b871bba439f53a347e1186c76c002042511414f337b33a8ac1bece2",
+  "text_note": "хеш содержимого topics/kannabis/ru.md; это же содержимое — в коммите 1ad7cd4, поле git_rev здесь — предыдущий HEAD",
   "git_rev": "41f0b0c",
   "dirty": true,
   "tools": {

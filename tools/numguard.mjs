@@ -75,31 +75,51 @@ export const UNVERIFIABLE_LIMIT = 209;
 /** Разделы baseline в порядке отчёта. */
 export const BASELINE_BUCKETS = ['podpisat', 'card', 'not_number'];
 
-/** Разделы, где числа не являются утверждением о мире. */
+/**
+ * Разделы «Не нашёл» и «Источники» страж проверяет с 28.11.2026 наравне с телом:
+ * блок без чипа — нарушение. Здесь остаётся только сверка числа с карточкой
+ * (`numberOutcomes`): в этих разделах чип ставится на работу, а не на число.
+ */
 const EXEMPT_SECTIONS = new Set(['Не нашёл', 'Источники']);
 
 /**
  * Послабления списком: имя нужно отчёту `docs/exemptions.md`, регэксп — стражу.
  * Порядок = порядок применения: чем раньше шаблон, тем раньше цифра вырезана.
+ * Идентификатор источника или счётчик выдачи — не замер, карточка ему не нужна.
  */
 export const EXEMPTIONS = [
+  { name: 'hitCount', re: /`?hitCount`?\s+\d+/g, sectionsOnly: true }, // `hitCount` 1 — счётчик совпадений
   { name: 'inline-код', re: /`[^`]*`/g },
   { name: 'ссылки', re: /\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)/g }, // в подписи чипа год
   { name: 'URL', re: /https?:\/\/\S+/g },
+  { name: 'дата', re: /\b\d{1,2}\.\d{1,2}\.\d{4}\b/g, sectionsOnly: true }, // 25.11.2026
+  { name: 'байты', re: /\b\d{1,3}(?:[ \u00A0\u202F]\d{3})*\s*(?:байт|КБ|МБ|ГБ)/g, sectionsOnly: true }, // 755 байт, 8 279 465 байт
   { name: 'МКБ', re: /МКБ-\d+/gi }, // без \b: кириллица для \b — не слово
   { name: 'DSM', re: /\bDSM-(?:5-TR|5|IV|III-R|III)\b/g },
   { name: 'ICD', re: /\bICD-\d+\b/g },
-  { name: '6C', re: /\b6C\d+(?:\.\d+)?\b/g }, // МКБ-11: 6C40.1, 6C41.20, 6C42
+  { name: '6A-6C', re: /\b6[A-C]\d(?:[A-Z0-9](?:\.[A-Z0-9]+)?)?\b/g }, // МКБ-11: 6C40.1, 6C41.20, 6A6Y
   { name: 'QE', re: /\bQE\d+(?:\.\d+)?\b/g }, // МКБ-11: QE10, QE11.1
   { name: 'CG/NG', re: /\b(?:CG|NG)\d+\b/g }, // гайдлайны NICE: CG185, NG222, CG38
+  { name: 'PMID', re: /\b\d{7,8}\b/g, sectionsOnly: true }, // 39309048
+  { name: 'DOI', re: /\b10\.\d{4,9}\/[^\s,;)]+/g, sectionsOnly: true },
+  { name: 'CD', re: /\bCD\d{5,6}\b/g, sectionsOnly: true }, // Кокрейн: CD013305
+  { name: 'шкалы', re: /\b(?:HCL|MDQ|BSDS|MADRS|YMRS|AUDIT|PHQ|GAD)-?\d+\b/g, sectionsOnly: true }, // HCL-32
+  { name: 'пересмотр', re: /\b\d{1,2}-го пересмотра/g, sectionsOnly: true }, // 11-го пересмотра МКБ
   { name: '112', re: /\b112\b/g },
   { name: '18+', re: /\b18\+/g },
-  { name: 'HTTP', re: /\b(?:200|301|302|403|404|429|500|502|503)\b/g },
+  { name: 'HTTP', re: /\b(?:200|203|301|302|403|404|429|500|502|503)\b/g },
+  { name: 'responseCode', re: /\bresponseCode\s+\d+/g, sectionsOnly: true }, // ответ Crossref: responseCode 100
   { name: 'годы', re: /\b(?:19|20)\d{2}\b/g }, // 1980-х, 2001–2002, 2023
+  {
+    // «дал 22 записи», «86 русскоязычных записей», «обзор 17 исследований»,
+    // «просмотрено 10», «первые 10» — выдача поиска, а не замер. Только в
+    // «Не нашёл»/«Источники»: в теле «17 исследований» — утверждение с карточкой.
+    name: 'счётчик выдачи',
+    sectionsOnly: true,
+    re: /\b\d+(?:[.,]\d+)?(?:\s*(?:,|и)\s*\d+(?:[.,]\d+)?)*\s+(?:[^\s\d]+\s+){0,2}(?:запис(?:ей|и|ь|ями|ях)|работ(?:а|ы|ами)|исследовани(?:й|е|я|ям|ями)|студент(?:ов|а|ы))(?=[\s.,;:)—]|$)|(?:просмотрено|просмотрены первые|первые)\s+\d+|по prevalence\s+\d+/g,
+  },
   { name: 'глава N', re: /глав[аеуы]\s+\d+/gi }, // «глава 24» — номер главы, не замер
 ];
-
-const EXEMPT = EXEMPTIONS.map((e) => e.re);
 
 function sectionAt(lines, line) {
   let title = null;
@@ -110,10 +130,15 @@ function sectionAt(lines, line) {
   return title;
 }
 
-/** Числа блока, которые не объяснены послаблениями. */
-export function unbackedNumbers(text) {
+/** Числа блока, которые не объяснены послаблениями. `section` включает
+ *  послабления, действующие только в «Не нашёл» и «Источники». */
+export function unbackedNumbers(text, section = null) {
   let s = String(text);
-  for (const re of EXEMPT) s = s.replace(re, ' ');
+  const inSection = section !== null && EXEMPT_SECTIONS.has(section);
+  for (const e of EXEMPTIONS) {
+    if (e.sectionsOnly && !inSection) continue;
+    s = s.replace(e.re, ' ');
+  }
   let previous;
   do {
     previous = s;
@@ -123,8 +148,8 @@ export function unbackedNumbers(text) {
 }
 
 /** Числа блока в нормализованном виде: `12,8` → `12.8`, `1 912` → `1912`. */
-export function canonicalNumbers(text) {
-  return unbackedNumbers(text).map((x) => String(Number(x.replace(',', '.'))));
+export function canonicalNumbers(text, section = null) {
+  return unbackedNumbers(text, section).map((x) => String(Number(x.replace(',', '.'))));
 }
 
 /** Front-matter карточки без ограничителей `---`. */
@@ -242,8 +267,7 @@ export function findViolations(raw) {
   const violations = [];
   for (const unit of parseUnits(text)) {
     const section = sectionAt(lines, unit.line);
-    if (section && EXEMPT_SECTIONS.has(section)) continue;
-    const numbers = unbackedNumbers(unit.text);
+    const numbers = unbackedNumbers(unit.text, section);
     if (!numbers.length) continue;
     if (chipSlugs(unit.text).length) continue;
     violations.push({
@@ -349,8 +373,8 @@ function blockNumbers(text) {
  * Отчёт по послаблениям: в скольких блоках каждый шаблон сработал. Блок —
  * абзац или пункт с числом и без чипа; считается один раз, по первому шаблону
  * в порядке `EXEMPTIONS`, поэтому сумма по шаблонам равна числу блоков.
- * `body` — то же без разделов «Не нашёл» и «Источники», которые страж и так
- * пропускает; `numbers` — сколько цифр снято первым шаблоном.
+ * `body` — то же без разделов «Не нашёл» и «Источники»; `numbers` — сколько
+ * цифр снято первым шаблоном. Шаблоны с `sectionsOnly` считаются только там.
  */
 export function exemptionReport() {
   const per = new Map(EXEMPTIONS.map((e) => [e.name, { all: 0, body: 0, numbers: 0 }]));
@@ -367,12 +391,14 @@ export function exemptionReport() {
     for (const unit of parseUnits(raw)) {
       if (!blockNumbers(unit.text).length) continue;
       if (chipSlugs(unit.text).length) continue;
-      const hits = EXEMPTIONS.filter(
-        (e) => (unit.text.match(new RegExp(e.re.source, 'g')) ?? []).some((x) => /\d/.test(x)),
-      );
-      if (!hits.length) continue;
       const sec = sectionAt(lines, unit.line);
       const inSection = sec !== null && EXEMPT_SECTIONS.has(sec);
+      const hits = EXEMPTIONS.filter(
+        (e) =>
+          (!e.sectionsOnly || inSection) &&
+          (unit.text.match(new RegExp(e.re.source, 'g')) ?? []).some((x) => /\d/.test(x)),
+      );
+      if (!hits.length) continue;
       const first = hits[0].name;
       const cell = per.get(first);
       cell.all++;
@@ -385,7 +411,7 @@ export function exemptionReport() {
         cell.body++;
       }
       if (hits.length > 1) multiple++;
-      if (!unbackedNumbers(unit.text).length) {
+      if (!unbackedNumbers(unit.text, sec).length) {
         fully++;
         if (!inSection) bodyFully++;
       }
@@ -407,7 +433,6 @@ export function exemptionReport() {
     names: EXEMPTIONS.map((e) => e.name),
   };
 }
-
 
 function isDraft(raw) {
   const m = String(raw).replace(/^\uFEFF/, '').match(/^---\r?\n([\s\S]*?)\r?\n---/);
