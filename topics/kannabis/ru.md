@@ -16,8 +16,9 @@ disorder, дальше — CUD): не о «часто курю», а о сост
 [«Как читать»](/psybase/ru/kak-chitat/).
 
 Границы темы обозначены сразу: «безопасных доз» здесь нет, порогов «сколько
-можно» — тоже. Потенция (доля ТГК) появляется только там, где источник её
-измерял и связывал с исходом: это измеренная экспозиция, а не рекомендация.
+можно» — тоже. Потенция (доля тетрагидроканнабинола, ТГК) появляется только
+там, где источник её измерял и связывал с исходом: это измеренная экспозиция,
+а не рекомендация.
 
 ### МКБ-11: четыре диагноза вместо одного
 
@@ -187,8 +188,7 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 | 71 исследование, 14–25 лет | высокопотентный каннабис (>15 % ТГК) связан с зависимостью, психозом и когнитивными дефицитами | [`hambly-2026-influence-potency-mental-health-outcomes`](../sources/hambly-2026-influence-potency-mental-health-outcomes.md, `review`) |
 
 У последней работы DOI не разрешается: `doi.org` трижды ответил
-`responseCode 100`. Цитата идёт по PMID, а DOI в утверждение не поставлен —
-на карточке это написано прямо.
+`responseCode 100`. Цитата идёт по PMID, а DOI в утверждение не поставлен.
 
 ### Причинность
 
@@ -445,7 +445,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 - Сетевой мета-анализ 57 исследований: диалектико-поведенческая терапия и
   терапия принятия (DBT/ACT) — MD −0,18 (−0,26…−0,09), мотивационное интервью
   с КПТ (MET-CBT) и вознаграждением — −0,15 (−0,23…−0,07) против
-  неспецифического контроля; КБД OR 2,91 (0,45–27,98),
+  неспецифического контроля; КБД (каннабидиол) OR 2,91 (0,45–27,98),
   N-ацетилцистеин (NAC) 1,30 (0,55–3,74), варениклин 4,85
   (0,65–48,26); вся достоверность низкая и очень низкая [`halicka-2026-comparative-effectiveness-safety`](../sources/halicka-2026-comparative-effectiveness-safety.md, `meta`).
 - 22 РКИ, 3 304 участника: MET-CBT — точечная абстиненция OR 18,27
@@ -614,7 +614,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 | Причинность | МР шизофрении 1,37 и обратный поток «шизофрения → инициация» 1,10; МР депрессии нулевая; направление не установлено | [`vaucher-2018-risk-schizophrenia-mendelian-randomization`](../sources/vaucher-2018-risk-schizophrenia-mendelian-randomization.md, `meta`) [`gage-2017-assessing-causality-associations-schizophrenia`](../sources/gage-2017-assessing-causality-associations-schizophrenia.md, `cohort`) [`hodgson-2020-depression-self-harm-phenotypic-genetic`](../sources/hodgson-2020-depression-self-harm-phenotypic-genetic.md, `cohort`) |
 | Пик отмены | 1-й день (стационар, проспективно) против 2–6-го дня (амбулатория и обзор) | [`preuss-2010-withdrawal-severity-short-term-course`](../sources/preuss-2010-withdrawal-severity-short-term-course.md, `cohort`) [`budney-2003-time-course-significance-withdrawal`](../sources/budney-2003-time-course-significance-withdrawal.md, `cohort`) [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md, `review`) |
 | Опасность отмены | «not life-threatening» в двух Кокрейновских обзорах против единичного случая статуса и оговорки, что фраза фоновая | [`nielsen-2019-pharmacotherapies-dependence`](../sources/nielsen-2019-pharmacotherapies-dependence.md, `meta`) [`spiga-2025-pharmacotherapies`](../sources/spiga-2025-pharmacotherapies.md, `meta`) [`azhar-2026-status-epilepticus-lateralized-periodic`](../sources/azhar-2026-status-epilepticus-lateralized-periodic.md, `case`) [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md, `review`) |
-| Конверсия индуцированного психоза | 44,5 % (535, ≥3 года, спектр) / 47,4 % (6 788, до 20 лет) / 34 % (мета) / 20 % (мета) / 7 % (317, 1,3 года) | [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`) [`starzer-2018-rates-predictors-conversion-schizophrenia`](../sources/starzer-2018-rates-predictors-conversion-schizophrenia.md, `cohort`) [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) [`javed-2026-prevalence-schizophrenia-spectrum-bipolar`](../sources/javed-2026-prevalence-schizophrenia-spectrum-bipolar.md, `meta`) [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`) |
+| Конверсия индуцированного психоза | 44,5 % (535, ≥3 года, спектр) / 34 % (мета) / 20 % (мета) / 7 % (317, 1,3 года) | [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`) [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) [`javed-2026-prevalence-schizophrenia-spectrum-bipolar`](../sources/javed-2026-prevalence-schizophrenia-spectrum-bipolar.md, `meta`) [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`) |
 | Потентность и психоз | ALSPAC: высокопотентный OR 2,15, любое употребление 1,45 не значимо; EU-GEI: ежедневное 3,2, высокопотентное 4,8; датская смола: рост ТГК без положительных связей в нескорректированных моделях | [`hines-2024-incident-psychotic-experiences-following-self`](../sources/hines-2024-incident-psychotic-experiences-following-self.md, `cohort`) [`di-forti-2019-contribution-variation-incidence-psychotic`](../sources/di-forti-2019-contribution-variation-incidence-psychotic.md, `case`) [`romer-2026-changes-potency-related-psychiatric-harms`](../sources/romer-2026-changes-potency-related-psychiatric-harms.md, `cohort`) |
 | Сон | субъективно лучше против объективного ухудшения по полисомнографии; Кокрейновский обзор: SMD −0,49 с интервалом через ноль | [`velzeboer-2025-sleep-architecture`](../sources/velzeboer-2025-sleep-architecture.md, `meta`) [`velzeboer-2026-chronic-sleep-architecture-cross-sectional`](../sources/velzeboer-2026-chronic-sleep-architecture-cross-sectional.md, `cohort`) [`varela-2026-medical-treatment-insomnia`](../sources/varela-2026-medical-treatment-insomnia.md, `meta`) |
 | Фармакотерапия | КБД: вероятность 0,9995 в одном РКИ против OR 2,91 (0,45–27,98) в пуле; сетевой мета-анализ (NMA) находит нзбилион и топирамат, систематический обзор (SR) — «каннабиноиды не повышают абстиненцию» | [`freeman-2020-cannabidiol-treatment-phase-double-blind`](../sources/freeman-2020-cannabidiol-treatment-phase-double-blind.md, `rct`) [`bahji-2021-pharmacotherapies-network`](../sources/bahji-2021-pharmacotherapies-network.md, `meta`) [`kondo-2020-pharmacotherapy-treatment`](../sources/kondo-2020-pharmacotherapy-treatment.md, `meta`) |
@@ -686,9 +686,9 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 - **Первичный текст МКБ-11**: путь из `docs/env.md`
   (`icdcdn.who.int/icdstatic/…`) отдаёт 404; рабочий адрес —
   `icdcdn.who.int/static/releasefiles/2025-01/print-ICD-11-MMS-en.zip` (200,
-  8 279 465 байт), и рубрики 6C41–6C42 взяты из него. Это запись о смене пути, а
-  не о найденном источнике сверх журнала.
-- **Полные тексты**: не запрашивались, кроме перечисленных в журнале; числа — из
+  8 279 465 байт), и рубрики 6C41–6C42 взяты из него. Это запись о смене пути,
+  а не о новом источнике.
+- **Полные тексты**: не запрашивались, кроме перечисленных выше; числа — из
   кратких описаний статей, если не сказано иное.
 
 ## Источники

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "measured_at": "2026-11-28T18:54:19.387Z",
+  "git_rev": "41f0b0c",
+  "dirty": true,
+  "tools": {
+    "readability": "tools/readability.mjs --json",
+    "numbers": "tools/text-stats.mjs"
+  },
+  "methods": {
+    "numbers": "цифры с необязательной десятичной запятой/точкой; тысячи с пробелом склеиваются; диапазон даёт два числа; не считаются front-matter, блоки ```, inline-код, Markdown-ссылки и внешние URL; places — где стоит число: prose (абзацы и пункты до «## Источники»), tables, cards (после «## Источники»), headings; chart — блоки ```chart, они вне total (значения дублируют прозу дословно); prose + tables + cards + headings = total",
+    "chips": "ссылка `](../sources/<slug>.md)`; total — все вхождения, unique — различные слаги; before_sources — до заголовка «## Источники»",
+    "readability": "блоки, знаки и максимум — tools/readability.mjs --json; подпись чипа в замере = подпись страницы (автор-год, tools/chip-label.mjs)"
+  },
+  "check": {
+    "command": "npm run check",
+    "exit": 0,
+    "tail": [
+      "✔ каждое послабление описано в docs/exemptions.md и итог сходится (13.0073ms)",
+      "✔ подписывать больше нечего: раздел «подписать» пуст (0.3935ms)",
+      "✔ новый блок вне baseline — свежее нарушение (0.3307ms)",
+      "✔ сокращение baseline не падает и считается (0.3047ms)",
+      "ℹ tests 39",
+      "ℹ suites 0",
+      "ℹ pass 39",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 481.777"
+    ]
+  },
+  "topics": [
+    {
+      "slug": "kannabis",
+      "file": "topics/kannabis/ru.md",
+      "readability": {
+        "blocks": 271,
+        "paragraphs": 33,
+        "items": 238,
+        "words": 4473,
+        "chars": 32814,
+        "max": 441,
+        "long": 0
+      },
+      "source_links": {
+        "total": 309,
+        "unique": 118,
+        "before_sources_total": 191,
+        "before_sources_unique": 118
+      },
+      "numbers": {
+        "total": 948,
+        "unique": 491,
+        "places": {
+          "prose": 808,
+          "tables": 137,
+          "cards": 0,
+          "headings": 3,
+          "chart": 11
+        },
+        "chart_in_total": false,
+        "prose_chars": 31112,
+        "per_1000_prose": 25.97,
+        "table_share": 0.1445
+      }
+    }
+  ]
+}
