@@ -650,6 +650,10 @@ const CSS = `body{max-width:46rem;margin:0 auto;padding:1.5rem;font:16px/1.6 sys
 .evidence,.gaps{margin-top:2rem;border-top:1px solid #ddd;padding-top:.6rem}
 .levels{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0}
 .home-stats{border:1px solid #ddd;padding:.6rem .9rem;margin:1rem 0}
+.lead p{margin:.7rem 0}
+.start{border-left:4px solid #ddd;padding:.1rem 1rem;margin:1.4rem 0}
+.start h2{margin:.6rem 0 .4rem;border-bottom:0}
+.start p{margin:0 0 .6rem}
 @media print{.chart,.evidence,.gaps,.home-stats{break-inside:avoid}.chart-bar{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#ccc!important;border-right:1px solid #000}.chart-track{border:1px solid #000}}
 @media(max-width:480px){body{padding:.9rem;font-size:15px}h1{font-size:1.35rem}h2{font-size:1.1rem}table{display:block;overflow-x:auto}td,th{padding:.2rem .35rem;font-size:.9rem}}
 @media print{@page{margin:14mm}body{max-width:100%;padding:0;font-size:11pt;color:#000}nav.langs,footer{display:none}h1{font-size:16pt;break-after:avoid}h2{font-size:13pt;border-bottom:1px solid #000;break-after:avoid}.disclaimer{border-left:2px solid #000;background:#fff;padding:.3rem .6rem}.badge{border:1px solid #777;background:#fff!important;color:#000!important}.not-found{background:#fff;border:1px solid #999;break-inside:avoid}p,li{break-inside:avoid;orphans:2;widows:2}a{color:#000;text-decoration:underline}td,th{border:1px solid #000}}`;
@@ -803,6 +807,12 @@ function build() {
     }
   }
 
+  // Главная ссылается на «Как читать»: без этой страницы блок «С чего начать»
+  // ведёт в никуда, а сборка молчала бы. Проверяем до записи страниц.
+  const START_SLUG = 'kak-chitat';
+  if (!pages.some((p) => p.slug === START_SLUG) && !topics.some((t) => t.slug === START_SLUG)) {
+    throw new Error(`главная: «С чего начать» ведёт на /ru/${START_SLUG}/, а такой страницы нет`);
+  }
   let ruPages = 0;
   let enPages = 0;
   for (const t of topics) {
@@ -915,6 +925,17 @@ function build() {
       'utf8',
     );
   }
+  // Главная: согласованный текст 28.11.2026, дословно. Чисел здесь нет — они
+  // считаются в homeStats ниже. Предложение «У каждой цифры — карточка…»
+  // включается отдельным коммитом после долга A = 0; фразы про автоматическую
+  // сверку нет, пока страж не покажет «непроверяемых 0» и владелец не скажет
+  // слово.
+  const HOME_LEAD_RU = [
+    'Здесь собрано то, что известно о психических расстройствах и зависимостях по исследованиям: без советов, без «возьмите себя в руки» и без обещаний.',
+    'Каждая тема разобрана одинаково: что считается расстройством и по каким критериям, что показывают исследования, что работает в лечении и насколько в этом уверены — и отдельный раздел «Не нашёл»: вопросы, на которые в проверенных источниках ответа не оказалось.',
+    'Чего здесь не будет: назначений и доз, «безопасных норм», советов бросить или продолжить, оценки вашего состояния. Это разговор с врачом, а не с сайтом.',
+    '«Связь» здесь означает связь: если работы не показывают причину, текст так и говорит. Там, где данных мало или они противоречат друг другу, это написано прямо — в разделе «Что не доказано».',
+  ];
   const homeHtml = (lang) => {
     const ru = lang === 'ru';
     const num = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
@@ -926,6 +947,12 @@ function build() {
 </section>`;
   };
   const index = (lang) => {
+    const lead =
+      lang === 'ru'
+        ? `<div class="lead">${HOME_LEAD_RU.map((p) => `<p>${esc(p)}</p>`).join('\n')}</div>
+<section class="start"><h2>С чего начать</h2>
+<p><a href="${BASE}ru/${START_SLUG}/">«Как читать эти тексты»</a>: что такое чип источника, что значит «не доказано» и почему «не нашёл» — тоже результат.</p></section>`
+        : '';
     const items = topics
       .map((t) => {
         const titleRu = t.ru.data.title ?? t.slug;
@@ -937,9 +964,10 @@ function build() {
       .join('');
     return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>${lang === 'ru' ? 'Пси-база — все темы' : 'Psybase — all topics'}</title>
 <link rel="canonical" href="${SITE}${lang}/"><link rel="alternate" hreflang="ru" href="${SITE}ru/"><link rel="alternate" hreflang="en" href="${SITE}en/"><link rel="stylesheet" href="${BASE}style.css"></head><body>
-<h1>${lang === 'ru' ? 'Пси-база' : 'Psybase'}</h1>
+<h1>${lang === 'ru' ? 'Что говорят исследования — и чего они не говорят' : 'Psybase'}</h1>
 <p class="disclaimer">${lang === 'ru' ? 'Не заменяет врача. При угрозе жизни — 112.' : 'Not a substitute for a doctor. If life is in danger, call 112.'}</p>
 <nav class="langs"><a href="${BASE}ru/">Русский</a><a href="${BASE}en/">English</a></nav>
+${lead}
 ${homeHtml(lang)}
 <ul>${items}</ul>
 <nav class="pages-nav"><h2>${lang === 'ru' ? 'Ещё о базе' : 'More about the base'}</h2><ul>
