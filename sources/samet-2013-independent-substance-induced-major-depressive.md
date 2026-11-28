@@ -7,6 +7,8 @@ read: abstract
 year: 2013
 title: Effects of independent and substance-induced major depressive disorder on remission and relapse of alcohol, cocaine and heroin dependence.
 taken: Индуцированная депрессия предсказывает употребление после выписки (HR 4,7 для алкоголя), независимая — рецидив зависимости у достигших устойчивой ремиссии (HR 2,3); n = 250, 18 месяцев; сравнение: индуцированная депрессия против независимой
+numbers:
+  taken: [2.3, 4.7, 18, 250]
 accessed: 2026-11-25
 ---
 

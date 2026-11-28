@@ -7,6 +7,8 @@ read: abstract
 year: 2011
 title: The efficacy of disulfiram for the treatment of alcohol use disorder.
 taken: Дисульфирам: 11 РКИ, 1527; значимый эффект в 6 исследованиях, в основном коротких; на 12 месяцах — лишь 3
+numbers:
+  taken: [3, 6, 11, 12, 1527]
 accessed: 2026-11-25
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: "Do sleep variables predict mood in bipolar disorder: A systematic review."
 taken: "17 публикаций, 13 исследований: более длинный сон, раннее засыпание и позднее пробуждение чаще предшествуют депрессии, обратное — мании; 14 работ с «fair» риском смещения, мета-анализ не проводился"
+numbers:
+  taken: [13, 14, 17]
 accessed: 2026-11-27
 ---
 

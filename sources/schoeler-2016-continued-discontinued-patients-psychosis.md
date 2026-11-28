@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Continued versus discontinued cannabis use in patients with psychosis: a systematic review and meta-analysis.
 taken: Продолжение употребления после психоза, 24 исследования (16 565 человек): d=0,36 (0,22–0,50) против не употребляющих и 0,28 (0,12–0,44) против прекративших; прекращение с рецидивом не связано (d=0,02; −0,12–0,15)
+numbers:
+  taken: [0.02, 0.12, 0.15, 0.22, 0.28, 0.36, 0.44, 0.5, 24, 16565]
 accessed: 2026-11-26
 ---
 

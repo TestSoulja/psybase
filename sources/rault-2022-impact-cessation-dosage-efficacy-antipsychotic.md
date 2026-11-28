@@ -7,6 +7,8 @@ read: abstract
 year: 2022
 title: Impact of cannabis use and its cessation on the dosage and the efficacy of antipsychotic drugs in in- and outpatients with schizophrenia taking medication: A systematic review and meta-analysis.
 taken: 12 исследований: дозы антипсихотиков не выше, эволюция симптомов не хуже, резистентность не чаще, риск рецидива выше
+numbers:
+  taken: [12]
 accessed: 2026-11-26
 ---
 

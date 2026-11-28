@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: Is the DSM-5 duration criterion valid for the definition of hypomania?
 taken: 4 дня — только из вторичного источника: «DSM-IV and DSM-5 impose a 4 day duration criterion for hypomanic episodes»; 501 пациент с БАР-II: 4-дневный порог прошли 186, «краткие» (<4 дней) — 315; различий по возрасту начала депрессивных и гипоманиакальных эпизодов и по частоте аффективных расстройств у родственников первой линии нет, «краткие» лишь чуть легче
+numbers:
+  taken: [4, 186, 315, 501]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

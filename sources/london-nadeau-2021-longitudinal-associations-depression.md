@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: Longitudinal associations of cannabis, depression, and anxiety in heterosexual and LGB adolescents.
 taken: Квебек, 1548 подростков в 13, 15 и 17 лет: связи слабые, но двусторонние — каннабис в 13 и 15 предсказывает тревогу в 15 и 17, депрессия в 15 предсказывает каннабис в 17
+numbers:
+  taken: [13, 15, 17, 1548]
 accessed: 2026-11-26
 ---
 

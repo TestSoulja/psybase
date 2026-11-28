@@ -7,6 +7,8 @@ read: abstract
 year: 2010
 title: Cannabis withdrawal symptoms in non-treatment-seeking adult cannabis smokers.
 taken: 469 взрослых вне лечения: 42,4% пожизненный синдром; 95,5% ≥1 симптом, в среднем 9,5 (SD 6,1), 43,1% ≥10; 70,4% курили, чтобы снять симптомы; сравнение: нет — доли внутри выборки
+numbers:
+  taken: [1, 6.1, 9.5, 10, 42.4, 43.1, 70.4, 95.5, 469]
 accessed: 2026-11-26
 ---
 

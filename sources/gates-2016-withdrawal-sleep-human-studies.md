@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Cannabis withdrawal and sleep: A systematic review of human studies.
 taken: 36 публикаций: сон часто нарушается при отмене, механизмы неясны, окончательных выводов сделать нельзя
+numbers:
+  taken: [36]
 accessed: 2026-11-26
 ---
 

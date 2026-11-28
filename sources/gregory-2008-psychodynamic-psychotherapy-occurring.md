@@ -7,6 +7,8 @@ read: abstract
 year: 2008
 title: A controlled trial of psychodynamic psychotherapy for co-occurring borderline personality disorder and alcohol use disorder.
 taken: ПРЛ + алкоголь: динамическая децентрированная психотерапия, 30 человек — улучшение парасуицида, злоупотребления алкоголем, институциональной помощи, депрессии и симптомов ПРЛ; удержание 67–73%
+numbers:
+  taken: [30, 67, 73]
 accessed: 2026-11-25
 ---
 

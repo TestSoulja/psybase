@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: Progression of cannabis withdrawal symptoms in people using medical cannabis for chronic pain.
 taken: 527 с хронической болью: лёгкая 41%, средняя 34%, тяжёлая 25%; устойчивость 0,58–0,87 за 2 года; молодой возраст — тяжелее
+numbers:
+  taken: [0.58, 0.87, 2, 25, 34, 41, 527]
 accessed: 2026-11-26
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: Treatment Outcomes for Co-Occurring Borderline Personality Disorder and Substance Use Disorders: A Systematic Review.
 taken: ПРЛ + SUD: 17 исследований, чаще всего ДПТ (k = 9); ДПТ снижала употребление «в некоторых, но не всех»; фармакотерапевтических РКИ мало; специфическая фармакотерапия SUD снижала употребление и при ПРЛ
+numbers:
+  taken: [9, 17]
 accessed: 2026-11-25
 ---
 

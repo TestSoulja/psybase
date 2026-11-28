@@ -7,6 +7,8 @@ read: abstract
 year: 2020
 title: "Cyclothymic temperament: Associations with ADHD, other psychopathology, and medical morbidity in the general population."
 taken: "721 взрослый из Норвегии: циклотимный темперамент у 13%; связан с СДВГ, БАР, высоким MDQ, детскими и взрослыми симптомами СДВГ и профессиональной неудачей"
+numbers:
+  taken: [13, 721]
 accessed: 2026-11-27
 ---
 

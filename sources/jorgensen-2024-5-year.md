@@ -7,6 +7,8 @@ read: abstract
 year: 2024
 title: The course of borderline personality disorder from adolescence to early adulthood: A 5-year follow-up study
 taken: 111 подростков с диагнозом ПРЛ, 5 лет: на осмотр пришли 97 (87 %), критериям ПРЛ соответствовали 24 %, любому расстройству личности — 47 %; возраст 19–23 года
+numbers:
+  taken: [5, 19, 23, 24, 47, 87, 97, 111]
 accessed: 2026-11-27
 ---
 

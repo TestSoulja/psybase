@@ -7,6 +7,8 @@ read: abstract
 year: 2004
 title: Discriminating between substance-induced and independent depressive episodes in alcohol dependent patients.
 taken: За год более четверти эпизодов, считавшихся индуцированными, переклассифицированы в независимую депрессию: эпизод продолжался, несмотря на длительное воздержание; 95 пациентов
+numbers:
+  taken: [95]
 accessed: 2026-11-25
 ---
 

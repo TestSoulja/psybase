@@ -7,6 +7,8 @@ read: abstract
 year: 2019
 title: Antipsychotic treatment failure in patients with psychosis and co-morbid cannabis use: A systematic review.
 taken: 7 статей: выше шансы неремиссии, смены антипсихотиков, кумулятивного назначения клозапина и плохих траекторий
+numbers:
+  taken: [7]
 accessed: 2026-11-26
 ---
 

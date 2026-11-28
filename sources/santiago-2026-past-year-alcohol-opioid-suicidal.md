@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: Past-Year Co-Use of Alcohol and Opioid and Suicidal Behaviors in U.S. Adults with Prior Military Service.
 taken: Опиоиды: сочетанное употребление алкоголя и опиоидов — aOR 1,61 (1,37–1,90) для суицидальных проявлений, 544 488 человек (19 047 с военной службой)
+numbers:
+  taken: [1.37, 1.61, 1.9, 19047, 544488]
 accessed: 2026-11-25
 ---
 

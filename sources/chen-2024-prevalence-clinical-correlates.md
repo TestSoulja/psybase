@@ -7,6 +7,8 @@ read: abstract
 year: 2024
 title: The prevalence and clinical correlates of suicide attempts in patients with bipolar disorder misdiagnosed with major depressive disorder: Results from a national survey in China.
 taken: 1 487 пациентов с диагнозом МДР из 13 учреждений Китая, MINI: 20,6% на самом деле БАР; у них 26,5% — попытки суицида
+numbers:
+  taken: [13, 20.6, 26.5, 1487]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

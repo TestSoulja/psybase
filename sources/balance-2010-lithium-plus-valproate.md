@@ -7,6 +7,8 @@ read: abstract
 year: 2010
 title: Lithium plus valproate combination therapy versus monotherapy for relapse prevention in bipolar I disorder (BALANCE): a randomised open-label trial.
 taken: BALANCE, 330 человек, до 24 месяцев: событие у 59/110 (54%) на комбинации, 65/110 (59%) на литии, 76/110 (69%) на вальпроате; комбинация против вальпроата HR 0,59 (0,42–0,83), против лития 0,82 (0,58–1,17); литий против вальпроата 0,71 (0,51–1,00); серьёзные нежелательные явления у 16 человек (7 вальпроат, 5 литий, 4 комбинация)
+numbers:
+  taken: [0.42, 0.51, 0.58, 0.59, 0.71, 0.82, 0.83, 1, 1.17, 4, 5, 7, 16, 24, 54, 59, 65, 69, 76, 110, 330]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

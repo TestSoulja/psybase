@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: "Revisiting the prevalence of bipolar disorder: implications of a broader spectrum model."
 taken: "Narrative review: распространённость спектра 15–20% — теоретический верхний предел из клинической экстраполяции, а не эпидемиологическая оценка; часть случаев ПРЛ, СДВГ и тревоги может быть аффективным спектром"
+numbers:
+  taken: [15, 20]
 accessed: 2026-11-27
 ---
 

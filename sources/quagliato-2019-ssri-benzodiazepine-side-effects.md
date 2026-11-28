@@ -7,6 +7,8 @@ read: abstract
 year: 2019
 title: Selective serotonin reuptake inhibitors and benzodiazepines in panic disorder: A meta-analysis of common side effects in acute treatment.
 taken: Мета-анализ коротких РКИ (4–12 недель): СИОЗС дают больше нежелательных явлений, чем бензодиазепины; СИОЗС — потливость, утомляемость, тошнота, диарея, бессонница; бензодиазепины — проблемы с памятью, запор, сухость во рту; преимущество СИОЗС в руководствах авторы называют «мнением», а не доказательством
+numbers:
+  taken: [4, 12]
 accessed: 2026-11-26
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Bidirectional Associations Between Cannabis Use and Depressive Symptoms From Adolescence Through Early Adulthood Among At-Risk Young Men.
 taken: 264 мужчины в 17, 20 и 22 года: каннабис → депрессия только в подгруппе лёгкой депрессии; депрессия → каннабис слабо, только у регулярных
+numbers:
+  taken: [17, 20, 22, 264]
 accessed: 2026-11-26
 ---
 

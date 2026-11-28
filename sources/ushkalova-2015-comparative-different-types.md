@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: [A comparative study of different types of pharmacotherapy in treatment of depressive phase of bipolar II disorder].
 taken: Русское РКИ, только БАР-II: 89 человек, 6 недель — ответ 65% сертралин, 60% комбинация, 57,1% вальпроат, 42,9% агомелатин (различия не значимы); ремиссия 45% / 33,3% / 32,1% / 20% (не значимы); на сертралине частые переключения в гипоманию
+numbers:
+  taken: [6, 20, 32.1, 33.3, 42.9, 45, 57.1, 60, 65, 89]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

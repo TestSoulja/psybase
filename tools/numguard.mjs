@@ -70,7 +70,7 @@ export const BASELINE_TOTAL = 13;
  * заполнено. Счётчик может только сокращаться — заполнение карточки переводит
  * блок в `confirmed` или, если числа в карточке нет, в ошибку.
  */
-export const UNVERIFIABLE_LIMIT = 548;
+export const UNVERIFIABLE_LIMIT = 209;
 
 /** Разделы baseline в порядке отчёта. */
 export const BASELINE_BUCKETS = ['podpisat', 'card', 'not_number'];
@@ -78,22 +78,28 @@ export const BASELINE_BUCKETS = ['podpisat', 'card', 'not_number'];
 /** Разделы, где числа не являются утверждением о мире. */
 const EXEMPT_SECTIONS = new Set(['Не нашёл', 'Источники']);
 
-const EXEMPT = [
-  /`[^`]*`/g, // inline-код
-  /\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)/g, // ссылки: в подписи чипа год
-  /https?:\/\/\S+/g,
-  /МКБ-\d+/gi, // без \b: кириллица для \b — не слово
-  /\bDSM-(?:5-TR|5|IV|III-R|III)\b/g,
-  /\bICD-\d+\b/g,
-  /\b6C\d+(?:\.\d+)?\b/g, // МКБ-11: 6C40.1, 6C41.20, 6C42
-  /\bQE\d+(?:\.\d+)?\b/g, // МКБ-11: QE10, QE11.1
-  /\b(?:CG|NG)\d+\b/g, // гайдлайны NICE: CG185, NG222, CG38
-  /\b112\b/g,
-  /\b18\+/g,
-  /\b(?:200|301|302|403|404|429|500|502|503)\b/g, // коды HTTP
-  /\b(?:19|20)\d{2}\b/g, // годы: 1980-х, 2001–2002, 2023
-  /глав[аеуы]\s+\d+/gi, // «глава 24» — номер главы, не замер
+/**
+ * Послабления списком: имя нужно отчёту `docs/exemptions.md`, регэксп — стражу.
+ * Порядок = порядок применения: чем раньше шаблон, тем раньше цифра вырезана.
+ */
+export const EXEMPTIONS = [
+  { name: 'inline-код', re: /`[^`]*`/g },
+  { name: 'ссылки', re: /\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)/g }, // в подписи чипа год
+  { name: 'URL', re: /https?:\/\/\S+/g },
+  { name: 'МКБ', re: /МКБ-\d+/gi }, // без \b: кириллица для \b — не слово
+  { name: 'DSM', re: /\bDSM-(?:5-TR|5|IV|III-R|III)\b/g },
+  { name: 'ICD', re: /\bICD-\d+\b/g },
+  { name: '6C', re: /\b6C\d+(?:\.\d+)?\b/g }, // МКБ-11: 6C40.1, 6C41.20, 6C42
+  { name: 'QE', re: /\bQE\d+(?:\.\d+)?\b/g }, // МКБ-11: QE10, QE11.1
+  { name: 'CG/NG', re: /\b(?:CG|NG)\d+\b/g }, // гайдлайны NICE: CG185, NG222, CG38
+  { name: '112', re: /\b112\b/g },
+  { name: '18+', re: /\b18\+/g },
+  { name: 'HTTP', re: /\b(?:200|301|302|403|404|429|500|502|503)\b/g },
+  { name: 'годы', re: /\b(?:19|20)\d{2}\b/g }, // 1980-х, 2001–2002, 2023
+  { name: 'глава N', re: /глав[аеуы]\s+\d+/gi }, // «глава 24» — номер главы, не замер
 ];
+
+const EXEMPT = EXEMPTIONS.map((e) => e.re);
 
 function sectionAt(lines, line) {
   let title = null;
@@ -146,29 +152,56 @@ export function parseNumberList(value) {
 }
 
 /**
- * Числа из поля `numbers:` карточки. `null` — поля нет (старая карточка);
- * пустое множество — поле есть, но чисел в нём нет.
+ * Числа карточки по происхождению: `{taken, title, body, unknown}`. `null` —
+ * поля `numbers:` нет (старая карточка). Откуда число взято, видно в самой
+ * карточке: `taken` — из строки `taken:`, `title` — из заголовка, `body` — из
+ * тела. Плоский список без ключей читается как `unknown` (старый формат).
  */
-export function cardNumberSet(text) {
+export function cardNumberGroups(text) {
   const fm = frontMatter(text);
   if (!fm) return null;
   const lines = fm.split(/\r?\n/);
   const i = lines.findIndex((line) => /^numbers:\s*(.*)$/.test(line));
   if (i < 0) return null;
+  const groups = { taken: new Set(), title: new Set(), body: new Set(), unknown: new Set() };
   const rest = lines[i].match(/^numbers:\s*(.*)$/)[1].trim();
-  let items = [];
-  if (rest.startsWith('[')) {
-    items = rest.replace(/^\[/, '').replace(/\]$/, '').split(',');
-  } else if (rest) {
-    items = rest.split(',');
-  } else {
-    for (let j = i + 1; j < lines.length; j++) {
-      const m = lines[j].match(/^\s*-\s*(.+)$/);
-      if (!m) break;
-      items.push(m[1]);
-    }
+  if (rest) {
+    for (const n of parseNumberList(rest.replace(/^\[/, '').replace(/\]$/, ''))) groups.unknown.add(n);
+    return groups;
   }
-  return parseNumberList(items.join(','));
+  let key = null;
+  for (let j = i + 1; j < lines.length; j++) {
+    const line = lines[j];
+    const m = line.match(/^\s+(taken|title|body):\s*(.*)$/);
+    if (m) {
+      key = m[1];
+      const inline = m[2].trim();
+      if (inline) {
+        for (const n of parseNumberList(inline.replace(/^\[/, '').replace(/\]$/, ''))) groups[key].add(n);
+      }
+      continue;
+    }
+    const item = line.match(/^\s+-\s*(.+)$/);
+    if (item) {
+      for (const n of parseNumberList(item[1])) (key ? groups[key] : groups.unknown).add(n);
+      continue;
+    }
+    if (/^\s*$/.test(line)) continue;
+    break;
+  }
+  return groups;
+}
+
+/**
+ * Числа из поля `numbers:` карточки, объединение по происхождению. `null` —
+ * поля нет; пустое множество — поле есть, но чисел в нём нет.
+ */
+export function cardNumberSet(text) {
+  const groups = cardNumberGroups(text);
+  if (!groups) return null;
+  const out = new Set();
+  for (const set of Object.values(groups)) for (const n of set) out.add(n);
+  return out;
 }
 
 /** Числа карточки по слагу: `null`, если поля `numbers:` нет. */
@@ -286,6 +319,80 @@ export function cardsWithNumbers() {
   return { total: files.length, filled };
 }
 
+/** Сколько чисел в карточках по происхождению: taken / title / body / unknown. */
+export function numbersByOrigin() {
+  const files = readdirSync(SOURCES).filter((f) => f.endsWith('.md'));
+  const out = { taken: 0, title: 0, body: 0, unknown: 0, cards: 0 };
+  for (const f of files) {
+    const groups = cardNumberGroups(readFileSync(join(SOURCES, f), 'utf8'));
+    if (!groups) continue;
+    const size = Object.values(groups).reduce((n, s) => n + s.size, 0);
+    if (!size) continue;
+    out.cards++;
+    for (const [k, s] of Object.entries(groups)) out[k] += s.size;
+  }
+  return out;
+}
+
+/** Числа блока до послаблений: `1 912` → `1912`, `12,8` остаётся строкой. */
+function blockNumbers(text) {
+  let s = String(text);
+  let previous;
+  do {
+    previous = s;
+    s = s.replace(/(\d)[ \u00A0\u202F](?=\d{3}(?!\d))/g, '$1');
+  } while (s !== previous);
+  return s.match(/\d+(?:[.,]\d+)?/g) ?? [];
+}
+
+/**
+ * Отчёт по послаблениям: в скольких блоках каждый шаблон сработал. Блок —
+ * абзац или пункт с числом и без чипа; считается один раз, по первому шаблону
+ * в порядке `EXEMPTIONS`, поэтому сумма по шаблонам равна числу блоков.
+ * `body` — то же без разделов «Не нашёл» и «Источники», которые страж и так
+ * пропускает; `numbers` — сколько цифр снято первым шаблоном.
+ */
+export function exemptionReport() {
+  const per = new Map(EXEMPTIONS.map((e) => [e.name, { all: 0, body: 0, numbers: 0 }]));
+  let total = 0;
+  let body = 0;
+  let section = 0;
+  let multiple = 0;
+  let fully = 0;
+  const examples = new Map();
+  for (const slug of allTopics()) {
+    const raw = readFileSync(join(TOPICS, slug, 'ru.md'), 'utf8').replace(/^\uFEFF/, '');
+    const lines = raw.split(/\r?\n/);
+    for (const unit of parseUnits(raw)) {
+      if (!blockNumbers(unit.text).length) continue;
+      if (chipSlugs(unit.text).length) continue;
+      const hits = EXEMPTIONS.filter(
+        (e) => (unit.text.match(new RegExp(e.re.source, 'g')) ?? []).some((x) => /\d/.test(x)),
+      );
+      if (!hits.length) continue;
+      const sec = sectionAt(lines, unit.line);
+      const inSection = sec !== null && EXEMPT_SECTIONS.has(sec);
+      const first = hits[0].name;
+      const cell = per.get(first);
+      cell.all++;
+      cell.numbers += (unit.text.match(new RegExp(hits[0].re.source, 'g')) ?? []).filter((x) =>
+        /\d/.test(x),
+      ).length;
+      if (inSection) section++;
+      else {
+        body++;
+        cell.body++;
+      }
+      if (hits.length > 1) multiple++;
+      if (!unbackedNumbers(unit.text).length) fully++;
+      if (!examples.has(first)) examples.set(first, `${slug}:${unit.line}`);
+    }
+  }
+  total = [...per.values()].reduce((n, v) => n + v.all, 0);
+  return { per, total, body, section, multiple, fully, examples, names: EXEMPTIONS.map((e) => e.name) };
+}
+
+
 function isDraft(raw) {
   const m = String(raw).replace(/^\uFEFF/, '').match(/^---\r?\n([\s\S]*?)\r?\n---/);
   return Boolean(m && /^draft:\s*true\s*$/m.test(m[1]));
@@ -381,6 +488,20 @@ function checkTopic(slug) {
 
 function main() {
   const list = process.argv.includes('--list');
+  if (process.argv.includes('--exemptions')) {
+    const r = exemptionReport();
+    console.log('шаблон\tблоков\tв теле\tцифр\tпример');
+    for (const e of EXEMPTIONS) {
+      const v = r.per.get(e.name);
+      console.log(`${e.name}\t${v.all}\t${v.body}\t${v.numbers}\t${r.examples.get(e.name) ?? '—'}`);
+    }
+    console.log(
+      `итого\t${r.total}\t${r.body}\t\tодним шаблоном ${r.total - r.multiple}, ` +
+        `несколькими ${r.multiple}; полностью снято ${r.fully}; ` +
+        `в «Не нашёл»/«Источники» ${r.section}`,
+    );
+    return;
+  }
   const baseline = loadBaseline();
   const baseTopics = flattenBaseline(baseline);
   const counts = bucketCounts(baseline);

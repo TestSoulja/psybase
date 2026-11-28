@@ -7,6 +7,8 @@ read: abstract
 year: 2020
 title: Executive Summary of the American Society of Addiction Medicine (ASAM) Clinical Practice Guideline on Alcohol Withdrawal Management.
 taken: ASAM CPG разводит ведение по тяжести на амбулаторное и стационарное; опирается на 19 руководств, 112 обзоров и 150 исследований 2012–2017
+numbers:
+  taken: [19, 150]
 accessed: 2026-11-25
 ---
 

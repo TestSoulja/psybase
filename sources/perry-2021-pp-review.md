@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: "Phenomenology, Epidemiology and Aetiology of Postpartum Psychosis: A Review."
 taken: "Послеродовой психоз — 1–2 случая на 1 000 родов; чаще всего острый психоз с манией или депрессией в первые недели; большинство эпизодов — проявление БАР"
+numbers:
+  taken: [1, 2, 1000]
 accessed: 2026-11-27
 ---
 

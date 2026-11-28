@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: The two-faceted nature of impulsivity in patients with borderline personality disorder and substance use disorder.
 taken: 345 человек, шесть групп (включая ПРЛ+AUD): самоотчётная импульсивность завышена против поведенческой, эффект ПРЛ и расстройства употребления на отсроченное вознаграждение опосредован симптомами и депрессией
+numbers:
+  taken: [345]
 accessed: 2026-11-25
 ---
 

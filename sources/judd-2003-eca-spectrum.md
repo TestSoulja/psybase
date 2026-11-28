@@ -7,6 +7,8 @@ read: abstract
 year: 2003
 title: "The prevalence and disability of bipolar spectrum disorders in the US population: re-analysis of the ECA database taking into account subthreshold cases."
 taken: "ECA, 18 252 взрослых: мания 0,8%, гипомания 0,5%, подпороговые маниакальные симптомы 5,1%, весь спектр 6,4%; у подпороговых больше обращений, инвалидности и суицидального поведения"
+numbers:
+  taken: [0.5, 0.8, 5.1, 6.4, 18252]
 accessed: 2026-11-27
 ---
 

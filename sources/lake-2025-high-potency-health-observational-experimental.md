@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: High-Potency Cannabis Use and Health: A Systematic Review of Observational and Experimental Studies.
 taken: 42 исследования, доказанность GRADE «very low»; категории экспозиции 1–9 / 10–19 / 20–30%, киф и смола 30–50%, концентраты ≥60%
+numbers:
+  taken: [1, 9, 10, 19, 20, 30, 42, 50, 60]
 accessed: 2026-11-26
 ---
 

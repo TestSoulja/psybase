@@ -7,6 +7,8 @@ read: abstract
 year: 2022
 title: Association of cannabis potency with mental ill health and addiction: a systematic review.
 taken: 20 исследований (8 по психозу): высокая потенция против низкой — рост риска психоза и CUD, по депрессии и тревоге разнородно
+numbers:
+  taken: [8, 20]
 accessed: 2026-11-26
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: Work impairment in bipolar disorder compared to the healthy population: a systematic review.
 taken: Обзор 20 работ 2013–2023: диагноз БАР существенно повышает уязвимость к безработице и зависимости от государственной помощи; сохранить занятость на уровне здоровых трудно и в клинической ремиссии; влияние на занятость отличается от БДР, шизоаффективного расстройства и шизофрении
+numbers:
+  taken: [20]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

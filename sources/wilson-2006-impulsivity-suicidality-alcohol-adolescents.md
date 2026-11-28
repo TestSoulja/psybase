@@ -7,6 +7,8 @@ read: abstract
 year: 2006
 title: Impulsivity, suicidality and alcohol use disorders in adolescents and young adults with borderline personality disorder.
 taken: 21 человек с ПРЛ + AUD против 17 с ПРЛ без расстройств употребления: у молодых суицидальное поведение не различалось, импульсивность была выше; при расширении выборки до 55 лет у группы с AUD больше попыток за жизнь и выше их медицинская летальность
+numbers:
+  taken: [17, 21, 55]
 accessed: 2026-11-25
 ---
 

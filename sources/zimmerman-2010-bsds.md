@@ -7,7 +7,8 @@ read: abstract
 year: 2010
 title: "Performance of the Bipolar Spectrum Diagnostic Scale in psychiatric outpatients."
 taken: "961 амбулаторный пациент, 90 с БАР: BSDS при порогах 11–12, AUC 0,80; хорошо исключает, плохо подтверждает"
-numbers: [0.8, 11, 12, 90, 961]
+numbers:
+  taken: [0.8, 11, 12, 90, 961]
 accessed: 2026-11-27
 ---
 

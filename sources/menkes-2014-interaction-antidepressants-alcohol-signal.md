@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: Interaction between antidepressants and alcohol: signal amplification by multiple case reports.
 taken: Антидепрессанты, СИОЗС: в лабораторных исследованиях взаимодействия «мало или нет», но 201 сообщение дало 100 пригодных описаний патологического опьянения (выраженная расторможенность); нарушение памяти 53/100, 8 убийств и 12 смертей
+numbers:
+  taken: [8, 12, 53, 100, 201]
 accessed: 2026-11-25
 ---
 

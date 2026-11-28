@@ -7,7 +7,8 @@ read: abstract
 year: 1999
 title: Lithium-associated clinical hypothyroidism. Prevalence and risk factors.
 taken: Щитовидная железа, 718 пациентов: клинический гипотиреоз 10,4%; у женщин 14% против 4,5% у мужчин; у женщин, начавших в 40–59 лет, — больше 20%
-numbers: [4.5, 10.4, 14, 20, 40, 59, 718]
+numbers:
+  taken: [4.5, 10.4, 14, 20, 40, 59, 718]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

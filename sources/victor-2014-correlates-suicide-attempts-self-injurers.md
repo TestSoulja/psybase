@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: Correlates of suicide attempts among self-injurers: a meta-analysis.
 taken: 52 работы: среди самоповреждающихся употребление веществ — слабый или пренебрежимый предиктор попытки, в отличие от частоты самоповреждений, безнадёжности и ПРЛ
+numbers:
+  taken: [52]
 accessed: 2026-11-25
 ---
 

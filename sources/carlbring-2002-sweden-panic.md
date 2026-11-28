@@ -7,6 +7,8 @@ read: abstract
 year: 2002
 title: 12-month prevalence of panic disorder with or without agoraphobia in the Swedish general population.
 taken: Швеция, 2002, почтовый опрос, n=1 000, CIDI/DSM-IV: 12-месячная распространённость панического расстройства 2,2 % (95 % ДИ 1,02–3,38); у женщин 5,6 %, у мужчин 1 %
+numbers:
+  taken: [1, 1.02, 2.2, 3.38, 5.6, 12, 95, 1000]
 accessed: 2026-11-26
 ---
 

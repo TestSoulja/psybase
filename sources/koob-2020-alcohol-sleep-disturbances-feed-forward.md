@@ -7,6 +7,8 @@ read: abstract
 year: 2020
 title: Alcohol use disorder and sleep disturbances: a feed-forward allostatic framework.
 taken: Сон после прекращения: падает медленноволновой сон, восстановление за первые 30 дней ограничено; у длительно воздерживающихся — дольше засыпание, больше пробуждений, меньше медленноволнового сна и больше REM
+numbers:
+  taken: [30]
 accessed: 2026-11-25
 ---
 

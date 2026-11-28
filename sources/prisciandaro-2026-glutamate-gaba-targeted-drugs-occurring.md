@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: Glutamate- and GABA-targeted drugs for Cc-occurring bipolar and alcohol use disorders: a randomized, double-blind, placebo-controlled, crossover study of N-acetylcysteine, gabapentin, and placebo.
 taken: БАР + алкоголь: NAC в кроссовере, 54 включено, 49 в анализе — %HDD 31,86 против 40,94 (p = 0,015; SMD 0,33), депрессия без разницы
+numbers:
+  taken: [0.015, 0.33, 31.86, 40.94, 49, 54]
 accessed: 2026-11-25
 ---
 

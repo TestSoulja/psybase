@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: "Emotional awareness, affective dysregulation, and bipolar spectrum psychopathology: A path analysis."
 taken: "233 молодых взрослых с повышенными баллами HPS, 14 дней опыта-выборки: высокий HPS связан с низкой эмоциональной ясностью, а через неё — с большей интенсивностью и нестабильностью аффекта"
+numbers:
+  taken: [14, 233]
 accessed: 2026-11-27
 ---
 

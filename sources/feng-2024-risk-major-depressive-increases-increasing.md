@@ -7,6 +7,8 @@ read: abstract
 year: 2024
 title: Risk of major depressive increases with increasing frequency of alcohol drinking: a bidirectional two-sample Mendelian randomization analysis.
 taken: Другой MR противоречит сам себе: «пить» снижало риск БДР (OR 0,71; 0,54–0,93), а частота питья повышала (1,09; 1,00–1,18; в многофакторной 1,13; 1,04–1,23); 37,5% эффекта частоты — через индекс ожирения
+numbers:
+  taken: [0.54, 0.71, 0.93, 1, 1.04, 1.09, 1.13, 1.18, 1.23, 37.5]
 accessed: 2026-11-25
 ---
 

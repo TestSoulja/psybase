@@ -7,6 +7,8 @@ read: abstract
 year: 2018
 title: Effects of substance use disorder on treatment process and outcome in a ten-session psychiatric treatment for borderline personality disorder.
 taken: 99 пациентов с ПРЛ, из них 51 с расстройством употребления: 10 сессий general psychiatric management — симптомы снизились в обеих группах, разницы между группами нет, в группе с расстройством употребления снижение чуть больше, альянс рос лучше
+numbers:
+  taken: [10, 51, 99]
 accessed: 2026-11-25
 ---
 

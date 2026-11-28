@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: Rasch analysis of DSM-5 alcohol use disorder in a large inpatient sample.
 taken: 11 критериев DSM-5 — одно измерение, но верх шкалы не различается: N = 1 101, Rasch — одномерность, misfit критерия «опасное употребление», нет пунктов для самых тяжёлых, DIF по полу и возрасту клинически незначим
+numbers:
+  taken: [11, 1101]
 accessed: 2026-11-25
 ---
 

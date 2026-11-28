@@ -7,6 +7,8 @@ read: abstract
 year: 2024
 title: "Study of the different sleep disturbances during the prodromal phase of depression and mania in bipolar disorders."
 taken: "41 пациент с БАР: 59% сами сообщили о нарушении сна до эпизода — за 90 дней до депрессии и 35 дней до мании; после расспроса 83%, за 210 и 112,5 дня; чаще всего бессонница"
+numbers:
+  taken: [5, 35, 41, 59, 83, 90, 210]
 accessed: 2026-11-27
 ---
 

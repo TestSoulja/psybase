@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: Combined pharmacological and psychosocial interventions for alcohol use disorder.
 taken: Препарат + психосоциальное вмешательство против одного психосоциального: 21 РКИ, 4746; тяжёло пьющих AD −10% (−18…−2), RR 0,86 (0,76–0,97), умеренная достоверность; непрерывное воздержание +5% (1–11), RR 1,17 (1,02–1,34), низкая
+numbers:
+  taken: [0.76, 0.86, 0.97, 1, 1.02, 1.17, 1.34, 2, 5, 10, 11, 18, 21, 4746]
 accessed: 2026-11-25
 ---
 

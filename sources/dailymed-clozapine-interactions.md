@@ -6,6 +6,8 @@ read: page
 year: 2026
 title: Clozapine tablets — DailyMed, SPL setid 883b5d43-0339-7dc1-f775-93791fb9b978
 taken: Лейбл клозапина (15.05.2026): слов «cannabis» и «marijuana» — 0, названы только курение табака, кофеин и класс CYP1A2
+numbers:
+  taken: [0, 1, 2, 15.05]
 accessed: 2026-11-26
 ---
 

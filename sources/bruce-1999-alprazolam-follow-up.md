@@ -7,6 +7,8 @@ read: abstract
 year: 1999
 title: Cognitive-behavioral therapy helps prevent relapse and recurrence of panic disorder following alprazolam discontinuation: a long-term follow-up of the Peoria and Dartmouth studies.
 taken: Наблюдение после отмены алпразолама на фоне КПТ (Peoria и Dartmouth), 2–5 лет: 75 % и 76 % смогли прекратить алпразолам и оставаться без лечения с сохранением результата; большинство рецидивов — в первые 6 месяцев
+numbers:
+  taken: [2, 5, 6, 75, 76]
 accessed: 2026-11-26
 ---
 

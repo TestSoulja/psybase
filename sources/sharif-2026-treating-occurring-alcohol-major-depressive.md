@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: Treating co-occurring alcohol use disorder and major depressive disorder: A systematic review of combination and multimodal pharmacotherapy.
 taken: Обзор комбинированной фармакотерапии: 7 испытаний, 758 человек; сильнее выглядели налтрексон + сертралин и акампросат + эсциталопрам, независимо не повторено; одобренного режима для сочетанного показания нет
+numbers:
+  taken: [7, 758]
 accessed: 2026-11-25
 ---
 

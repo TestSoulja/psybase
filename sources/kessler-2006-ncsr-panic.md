@@ -7,6 +7,8 @@ read: abstract
 year: 2006
 title: The epidemiology of panic attacks, panic disorder, and agoraphobia in the National Comorbidity Survey Replication.
 taken: NCS-R, США, данные 2001–03, n=9 282, DSM-IV: за жизнь изолированные атаки 22,7 %, атаки с агорафобией без расстройства 0,8 %, паническое расстройство без агорафобии 3,7 %, с агорафобией 1,1 %; умеренная/тяжёлая тяжесть по PDSS — 86,3 % при паническом расстройстве с агорафобией и 6,7 % при изолированных атаках
+numbers:
+  taken: [0.8, 1.1, 3, 3.7, 6.7, 22.7, 86.3, 9282]
 accessed: 2026-11-26
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2024
 title: Cariprazine as a maintenance therapy in the prevention of mood episodes in adults with bipolar I disorder.
 taken: Карипразин: 440 из 896 рандомизировано, до 39 недель — рецидив 17,9% и 16,8% против 19,7%; HR 0,89 (0,5–1,5) и 0,83 (0,5–1,4) — не превзошёл плацебо, авторы отмечают необычно низкий рецидив на плацебо
+numbers:
+  taken: [0.5, 0.83, 0.89, 1.4, 1.5, 16.8, 17.9, 19.7, 39, 440, 896]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

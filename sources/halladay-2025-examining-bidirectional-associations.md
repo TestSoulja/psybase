@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: Examining bidirectional associations between cannabis use and internalizing symptoms among high-risk emerging adults: A prospective cohort study.
 taken: 961 человек, 7 волн за 2 года: двусторонние внутриличностные связи, преобладает «последствия каннабиса → интернализация»; только депрессия, не тревога; сильнее у женщин
+numbers:
+  taken: [2, 7, 961]
 accessed: 2026-11-26
 ---
 

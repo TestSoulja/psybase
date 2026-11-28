@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Dronabinol and lofexidine for cannabis use disorder: A randomized, double-blind, placebo-controlled trial.
 taken: Дронабинол с лофексидином, 122 рандомизировано: 3 недели абстиненции 27,9% против 29,5%, различий нет
+numbers:
+  taken: [3, 27.9, 29.5, 122]
 accessed: 2026-11-26
 ---
 

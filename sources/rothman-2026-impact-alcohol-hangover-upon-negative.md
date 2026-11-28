@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: A Systematic Review of the Impact of the Alcohol Hangover Upon Negative Affect.
 taken: Обзор 22 исследований (6 152 человека): похмелье связано с ростом негативного аффекта — тревоги, стресса, депрессии; избегающее совладание и повторяющееся негативное мышление усиливают связь
+numbers:
+  taken: [22, 6152]
 accessed: 2026-11-25
 ---
 

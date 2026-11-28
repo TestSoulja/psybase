@@ -6,6 +6,8 @@ read: abstract
 year: 2026
 title: Influence of cannabis potency on mental health outcomes among adolescents and young adults: scoping review.
 taken: 71 исследование, 14–25 лет: высокопотентный каннабис (>15% ТГК) связан с зависимостью, психозом и когнитивными дефицитами
+numbers:
+  taken: [14, 15, 25, 71]
 accessed: 2026-11-26
 ---
 

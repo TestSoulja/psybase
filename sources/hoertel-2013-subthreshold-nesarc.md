@@ -7,6 +7,8 @@ read: abstract
 year: 2013
 title: "Subthreshold bipolar disorder in a U.S. national representative sample: prevalence, correlates and perspectives for psychiatric nosography."
 taken: "NESARC, 43 093 взрослых: депрессия с подпороговой гипоманией 2,53%, БАР-II 1,12%, БАР-I 2,19%, чистая БДР 10,70%; подпороговая группа ближе к БАР-II, чем к БДР"
+numbers:
+  taken: [1.12, 2.19, 2.53, 10.7, 43093]
 accessed: 2026-11-27
 ---
 

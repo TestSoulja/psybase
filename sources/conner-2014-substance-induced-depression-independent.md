@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: Substance-induced depression and independent depression in proximal risk for suicidal behavior.
 taken: Индуцированная депрессия — у 60% покушавшихся против 35% контроля, независимая — у 13% против 3%; OR 3,73 (1,84–7,58) и 10,38 (2,48–43,49); атрибутивная доля 0,44 и 0,12 — 100 против 100
+numbers:
+  taken: [0.12, 0.44, 1.84, 2.48, 3, 3.73, 7.58, 10.38, 13, 35, 43.49, 60, 100]
 accessed: 2026-11-25
 ---
 

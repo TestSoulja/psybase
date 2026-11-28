@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: Dependence on benzodiazepines in patients with panic disorder: a cross-sectional study.
 taken: Токио, 4 клиники, 51 амбулаторный пациент с паническим расстройством (ICD-10): психологическая зависимость (SDS ≥5) у 60,8 % (31/51); среди ремитировавших 44,1 % (15/34), среди неремитировавших 94,1 % (16/17)
+numbers:
+  taken: [4, 5, 15, 16, 17, 31, 34, 44.1, 51, 60.8, 94.1]
 accessed: 2026-11-26
 ---
 

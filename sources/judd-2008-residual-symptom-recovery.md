@@ -7,6 +7,8 @@ read: abstract
 year: 2008
 title: Residual symptom recovery from major affective episodes in bipolar disorders and rapid episode relapse/recurrence.
 taken: Остаточные симптомы: 223 человека с БАР, медиана наблюдения 17 лет — восстановление с остаточной симптоматикой давало следующий большой эпизод в 3 раза быстрее (HR 3,36; 2,25–4,98); второй по силе предиктор — 3 и более эпизодов до включения (p = 0,007)
+numbers:
+  taken: [0.007, 2.25, 3, 3.36, 4.98, 17, 223]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

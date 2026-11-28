@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: The relationship between interoception and anxiety, stress and obsessive-compulsive disorders in adult clinical populations - A systematic review and narrative synthesis.
 taken: Систематический обзор интерoцепции у взрослых клинических популяций: 33 исследования (GAD, паническое расстройство, ПТСР, ОКР, социальное тревожное), поиск до апреля 2025; паническое расстройство и GAD наиболее устойчиво связаны с повышенным интерoцептивным вниманием и изменённой точностью в задачах с угрозой; база смешанная и методологически разнородная
+numbers:
+  taken: [33]
 accessed: 2026-11-26
 ---
 

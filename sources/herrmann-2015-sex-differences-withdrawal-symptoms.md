@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: Sex differences in cannabis withdrawal symptoms among treatment-seeking cannabis users.
 taken: 45 женщин и 91 мужчина: у женщин выше общий балл отмены и шесть симптомов — прежде всего настроение и ЖКТ
+numbers:
+  taken: [45, 91]
 accessed: 2026-11-26
 ---
 

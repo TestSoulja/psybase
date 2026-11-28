@@ -7,6 +7,8 @@ read: abstract
 year: 2012
 title: "The mistaken claim of bipolar 'overdiagnosis': solving the false positives problem for DSM-5/ICD-11."
 taken: "При распространённости 10% для PPV выше 50% нужна специфичность выше 95%; при специфичности 86% повышение априорной вероятности даёт PPV до 83%"
+numbers:
+  taken: [10, 50, 83, 86, 95]
 accessed: 2026-11-27
 ---
 

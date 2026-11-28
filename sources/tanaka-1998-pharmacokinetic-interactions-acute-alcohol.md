@@ -7,6 +7,8 @@ read: abstract
 year: 1998
 title: Pharmacokinetic interactions between acute alcohol ingestion and single doses of benzodiazepines, and tricyclic and tetracyclic antidepressants -- an update.
 taken: Антидепрессанты, ФК: острое принятие алкоголя замедляет метаболизм бензодиазепинов и трициклических/тетрациклических антидепрессантов, но данные противоречивы (количество, болезнь печени, доза); метаболизм идёт через CYP2C19 и CYP2D6
+numbers:
+  taken: [2, 6, 19]
 accessed: 2026-11-25
 ---
 

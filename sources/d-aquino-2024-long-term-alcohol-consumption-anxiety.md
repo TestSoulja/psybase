@@ -7,6 +7,8 @@ read: abstract
 year: 2024
 title: Long-term effects of alcohol consumption on anxiety in adults: A systematic review.
 taken: 8 продольных исследований от 3 месяцев: направление связи разное; одно репрезентативное для США — малое потребление связано с меньшей тревогой, остальные — удобные или клинические выборки
+numbers:
+  taken: [3, 8]
 accessed: 2026-11-25
 ---
 

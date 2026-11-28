@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Meta-analysis of the Association Between the Level of Cannabis Use and Risk of Psychosis.
 taken: Мета-анализ 10 исследований, 66 816 человек: у самых тяжёлых потребителей против не употребляющих OR 3,90 (2,84–5,34) для шизофрении и других психозов
+numbers:
+  taken: [2.84, 3.9, 5.34, 10, 66816]
 accessed: 2026-11-26
 ---
 

@@ -12,8 +12,12 @@ import {
   flattenBaseline,
   bucketCounts,
   cardNumberSet,
+  cardNumberGroups,
   numberOutcomes,
   cardsWithNumbers,
+  numbersByOrigin,
+  exemptionReport,
+  EXEMPTIONS,
   BASELINE_LIMIT,
   BASELINE_TOTAL,
   UNVERIFIABLE_LIMIT,
@@ -74,6 +78,20 @@ test('numbers: поле карточки — необязательное и н�
   assert.deepEqual([...block].sort(), ['22', '8']);
   assert.equal(cardNumberSet('---\ntaken: без чисел\n---\n'), null);
   assert.deepEqual([...cardNumberSet('---\nnumbers: []\n---\n')], []);
+});
+
+test('numbers: происхождение числа — taken, title или body', () => {
+  const grouped = cardNumberGroups(
+    '---\nnumbers:\n  taken: [1.5, 2]\n  title: [17]\n  body: [7, 86]\n---\n',
+  );
+  assert.deepEqual([...grouped.taken].sort(), ['1.5', '2']);
+  assert.deepEqual([...grouped.title], ['17']);
+  assert.deepEqual([...grouped.body].sort(), ['7', '86']);
+  assert.deepEqual([...cardNumberSet('---\nnumbers:\n  taken: [1.5]\n  body: [7]\n---\n')].sort(), [
+    '1.5',
+    '7',
+  ]);
+  assert.deepEqual([...cardNumberGroups('---\nnumbers: [1, 2]\n---\n').unknown].sort(), ['1', '2']);
 });
 
 test('три исхода: подтверждено, нет в карточке, карточка пуста', () => {
@@ -148,10 +166,28 @@ test('лимит долга — только раздел «подписать»
   assert.ok(BASELINE_LIMIT < BASELINE_TOTAL);
 });
 
-test('карточки с numbers: считаются и их не меньше двадцати трёх', () => {
+test('карточки с numbers: считаются и их не меньше трёхсот двадцати шести', () => {
   const cards = cardsWithNumbers();
   assert.equal(cards.total, 607);
-  assert.ok(cards.filled >= 23, `карточек с numbers ${cards.filled}`);
+  assert.ok(cards.filled >= 326, `карточек с numbers ${cards.filled}`);
+});
+
+test('у числа в карточке есть происхождение: taken, title или body', () => {
+  const o = numbersByOrigin();
+  assert.equal(o.unknown, 0, 'чисел без происхождения быть не должно');
+  assert.ok(o.taken > 2000, `taken ${o.taken}`);
+  assert.equal(o.title, 1);
+  assert.equal(o.body, 3);
+});
+
+test('каждое послабление описано в docs/exemptions.md и итог сходится', () => {
+  const doc = readFileSync(join(ROOT, 'docs', 'exemptions.md'), 'utf8');
+  for (const { name } of EXEMPTIONS) assert.ok(doc.includes(`| ${name} |`), `нет строки: ${name}`);
+  const r = exemptionReport();
+  const total = doc.match(/^\| \*\*Итого\*\* \|.*\*\*(\d+)\*\* \| \*\*(\d+)\*\* \|$/m);
+  assert.ok(total, 'в docs/exemptions.md нет строки «Итого»');
+  assert.equal(Number(total[1]), r.total);
+  assert.equal(Number(total[2]), r.body);
 });
 
 test('подписывать больше нечего: раздел «подписать» пуст', () => {

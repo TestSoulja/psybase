@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: Depression outcome in alcohol dependent patients: an evaluation of the role of independent and substance-induced depression and other predictors.
 taken: Индуцированная депрессия отвечала лучше независимой, но в основном потому, что такие пациенты сильнее сокращали питьё; антидепрессант не влиял на исход ни в одной группе, n = 138
+numbers:
+  taken: [138]
 accessed: 2026-11-25
 ---
 

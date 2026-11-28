@@ -7,6 +7,8 @@ read: abstract
 year: 2007
 title: A randomized trial of integrated group therapy versus group drug counseling for patients with bipolar disorder and substance dependence.
 taken: БАР + алкоголь: интегрированная групповая терапия, 62 человека (31/31) — меньше дней употребления во время лечения и наблюдения, но больше депрессивных и маниакальных симптомов
+numbers:
+  taken: [31, 62]
 accessed: 2026-11-25
 ---
 

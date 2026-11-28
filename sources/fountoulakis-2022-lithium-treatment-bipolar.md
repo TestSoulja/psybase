@@ -7,6 +7,8 @@ read: abstract
 year: 2022
 title: Lithium treatment of Bipolar disorder in adults: A systematic review of randomized trials and meta-analyses.
 taken: Обзор РКИ: 64 испытания по мании, 78 по депрессии, 73 по поддержке — при острой мании эффективен, включая психотические симптомы; при биполярной депрессии только в комбинации; в поддержке прежде всего профилактика мании, по депрессии «неясно»; равно эффективен при быстром и небыстром циклировании
+numbers:
+  taken: [64, 73, 78]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).
