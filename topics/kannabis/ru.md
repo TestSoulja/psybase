@@ -81,11 +81,11 @@ DSM-5 свёл злоупотребление и зависимость в од�
 
 | Что измерено | Число | Где и когда | Источник |
 |---|---|---|---|
-| Пожизненный риск CUD среди потребителей | **8–22%** | обзор 2025 | [`hoch-2025-overview-treatment-approaches-europe`](../sources/hoch-2025-overview-treatment-approaches-europe.md, `review`) |
-| 12-месячная и пожизненная доля в населении | **≈2–3%** и **7–10%** | страны с DSM-5, обзор 2026 | [`bahji-2026-era-legalization-implications-addiction`](../sources/bahji-2026-era-legalization-implications-addiction.md, `review`) |
-| 12-месячная и пожизненная CUD | **2,5%** и **6,3%** | США, NESARC-III, 36 309 взрослых | [`hasin-2016-prevalence-correlates-dsm-2012-2013`](../sources/hasin-2016-prevalence-correlates-dsm-2012-2013.md, `cohort`) |
-| Переход от употребления к CUD за жизнь | **≈27%** | NESARC-III, 11 272 потребителя | [`feingold-2020-probability-correlates-transition-dsm`](../sources/feingold-2020-probability-correlates-transition-dsm.md, `cohort`) |
-| Вредный паттерн и зависимость по МКБ-11 | **9,3%** (7,4–11,1) и **3,2%** (2,3–4,0) | 10 стран, WMH, 1 788 потребителей | [`degenhardt-2019-concordance-diagnostic-guidelines-alcohol`](../sources/degenhardt-2019-concordance-diagnostic-guidelines-alcohol.md, `cohort`) |
+| Пожизненный риск CUD среди потребителей | **8–22 %** | обзор 2025 | [`hoch-2025-overview-treatment-approaches-europe`](../sources/hoch-2025-overview-treatment-approaches-europe.md, `review`) |
+| 12-месячная и пожизненная доля в населении | **≈2–3 %** и **7–10 %** | страны с DSM-5, обзор 2026 | [`bahji-2026-era-legalization-implications-addiction`](../sources/bahji-2026-era-legalization-implications-addiction.md, `review`) |
+| 12-месячная и пожизненная CUD | **2,5 %** и **6,3 %** | США, NESARC-III, 36 309 взрослых | [`hasin-2016-prevalence-correlates-dsm-2012-2013`](../sources/hasin-2016-prevalence-correlates-dsm-2012-2013.md, `cohort`) |
+| Переход от употребления к CUD за жизнь | **≈27 %** | NESARC-III, 11 272 потребителя | [`feingold-2020-probability-correlates-transition-dsm`](../sources/feingold-2020-probability-correlates-transition-dsm.md, `cohort`) |
+| Вредный паттерн и зависимость по МКБ-11 | **9,3 %** (7,4–11,1) и **3,2 %** (2,3–4,0) | 10 стран, WMH, 1 788 потребителей | [`degenhardt-2019-concordance-diagnostic-guidelines-alcohol`](../sources/degenhardt-2019-concordance-diagnostic-guidelines-alcohol.md, `cohort`) |
 
 ```chart
 type: bar
@@ -96,8 +96,8 @@ source: degenhardt-2019-concordance-diagnostic-guidelines-alcohol
 note: 1 788 потребителей каннабиса, 10 стран, WMH; вредный паттерн 9,3 % (7,4–11,1), зависимость 3,2 % (2,3–4,0)
 ```
 
-Первая строка и вторая не противоречат друг другу: 8–22% — это доля тех, кто
-стал зависимым среди когда-либо употреблявших, а 2–3% — доля населения за
+Первая строка и вторая не противоречат друг другу: 8–22 % — это доля тех, кто
+стал зависимым среди когда-либо употреблявших, а 2–3 % — доля населения за
 12 месяцев. Разные знаменатели — разные числа
 [`hoch-2025-overview-treatment-approaches-europe`](../sources/hoch-2025-overview-treatment-approaches-europe.md, `review`), [`bahji-2026-era-legalization-implications-addiction`](../sources/bahji-2026-era-legalization-implications-addiction.md, `review`).
 
@@ -141,18 +141,18 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 - 410 пациентов с первым психозом и 370 контролей (южный Лондон): «сканк»
   (высокопотентный каннабис) против «никогда» — OR 2,92, ежедневный «сканк» —
   OR 5,4 (2,81–11,31); доля первых
-  психозов, связанная со «сканком», 24% (17–31) [`di-forti-2015-proportion-patients-south-london-first`](../sources/di-forti-2015-proportion-patients-south-london-first.md, `case`).
+  психозов, связанная со «сканком», 24 % (17–31) [`di-forti-2015-proportion-patients-south-london-first`](../sources/di-forti-2015-proportion-patients-south-london-first.md, `case`).
 - EU-GEI, 901 пациент и 1 237 контролей: ежедневное употребление OR 3,2
   (2,2–4,1), ежедневное высокопотентное OR 4,8 (2,5–6,3); доля предотвратимых
-  случаев при исчезновении высокопотентного каннабиса 12,2% (3,0–16,1), Лондон
-  30,3% (15,2–40,0), Амстердам 50,3% (27,4–66,0) — при допущении причинности,
+  случаев при исчезновении высокопотентного каннабиса 12,2 % (3,0–16,1), Лондон
+  30,3 % (15,2–40,0), Амстердам 50,3 % (27,4–66,0) — при допущении причинности,
   которое авторы оговаривают словами «assuming causality» [`di-forti-2019-contribution-variation-incidence-psychotic`](../sources/di-forti-2019-contribution-variation-incidence-psychotic.md, `case`).
 - 463 396 подростков 13–17 лет, наблюдение до 25 лет: психотический диагноз
   AHR 2,19 (1,97–2,42), после поправки на предшествующую психиатрию 1,92
   (1,73–2,13); биполярное 2,01, депрессия 1,34, тревога 1,24 [`young-wolff-2026-adolescent-risk-psychotic-bipolar`](../sources/young-wolff-2026-adolescent-risk-psychotic-bipolar.md, `cohort`).
 - Umbrella review 69 мета-анализов, 970 исследований, 221 фактор: шесть факторов
   класса I, и каннабиса среди них нет; употребление 5–7 дней в неделю — класс II,
-  PAF (доля предотвратимых случаев) 12,75%; детские невзгоды 40,69%, Toxoplasma 20,47% [`aymerich-2026-evidence-based-atlas-risk-protective`](../sources/aymerich-2026-evidence-based-atlas-risk-protective.md, `meta`).
+  PAF (доля предотвратимых случаев) 12,75 %; детские невзгоды 40,69 %, Toxoplasma 20,47 % [`aymerich-2026-evidence-based-atlas-risk-protective`](../sources/aymerich-2026-evidence-based-atlas-risk-protective.md, `meta`).
 - 13 исследований, 13 559 человек: связь с паранойей — экспериментальные работы
   SMD 0,47, поперечные OR 1,75 (1,43–2,07); в психиатрических выборках пул
   незначим. В кратком описании статьи интервал напечатан как 0,13–0,48 при
@@ -165,7 +165,7 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 - ALSPAC, 5 570 участников: высокопотентный каннабис в 16 или 18 лет →
   психотический опыт в 19–24 лет OR 2,15 (1,13–4,06); любое употребление —
   OR 1,45 (0,94–2,12), не значимо [`hines-2024-incident-psychotic-experiences-following-self`](../sources/hines-2024-incident-psychotic-experiences-following-self.md, `cohort`).
-- ALSPAC, 1 087 человек в 24 года: высокопотентный каннабис — у 141 (13,0%);
+- ALSPAC, 1 087 человек в 24 года: высокопотентный каннабис — у 141 (13,0 %);
   AOR (скорректированное отношение шансов) проблем 4,08 (1,41–11,81),
   частоты 4,38 (2,89–6,63), тревоги 1,92
   (1,11–3,32); с психотическим опытом после поправки на частоту — 1,29
@@ -181,10 +181,10 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 
 | Что | Число | Источник |
 |---|---|---|
-| Изъятая смола, Дания 2000–2022 | ТГК **8,3% → 31,2%**; в нескорректированных моделях положительных связей с психозом и двойным диагнозом (психическое расстройство вместе с зависимостью) нет | [`romer-2026-changes-potency-related-psychiatric-harms`](../sources/romer-2026-changes-potency-related-psychiatric-harms.md, `cohort`) |
-| Категории экспозиции в обзоре 42 исследований | 1–9 / 10–19 / 20–30% ТГК, киф (смола из соцветий) и смола 30–50%, концентраты ≥60%; доказанность по системе GRADE — очень низкая | [`lake-2025-high-potency-health-observational-experimental`](../sources/lake-2025-high-potency-health-observational-experimental.md, `review`) |
+| Изъятая смола, Дания 2000–2022 | ТГК **8,3 % → 31,2 %**; в нескорректированных моделях положительных связей с психозом и двойным диагнозом (психическое расстройство вместе с зависимостью) нет | [`romer-2026-changes-potency-related-psychiatric-harms`](../sources/romer-2026-changes-potency-related-psychiatric-harms.md, `cohort`) |
+| Категории экспозиции в обзоре 42 исследований | 1–9 / 10–19 / 20–30 % ТГК, киф (смола из соцветий) и смола 30–50 %, концентраты ≥60 %; доказанность по системе GRADE — очень низкая | [`lake-2025-high-potency-health-observational-experimental`](../sources/lake-2025-high-potency-health-observational-experimental.md, `review`) |
 | Высокая против низкой потентности, 20 исследований | рост риска психоза и CUD; по депрессии и тревоге разнородно | [`petrilli-2022-association-potency-mental-ill-health`](../sources/petrilli-2022-association-potency-mental-ill-health.md, `review`) |
-| 71 исследование, 14–25 лет | высокопотентный каннабис (>15% ТГК) связан с зависимостью, психозом и когнитивными дефицитами | [`hambly-2026-influence-potency-mental-health-outcomes`](../sources/hambly-2026-influence-potency-mental-health-outcomes.md, `review`) |
+| 71 исследование, 14–25 лет | высокопотентный каннабис (>15 % ТГК) связан с зависимостью, психозом и когнитивными дефицитами | [`hambly-2026-influence-potency-mental-health-outcomes`](../sources/hambly-2026-influence-potency-mental-health-outcomes.md, `review`) |
 
 У последней работы DOI не разрешается: `doi.org` трижды ответил
 `responseCode 100`. Цитата идёт по PMID, а DOI в утверждение не поставлен —
@@ -207,21 +207,21 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 
 | Выборка | Куда конвертирует | Доля | Источник |
 |---|---|---|---|
-| Дания, 535 инцидентных случаев, ≥3 года | шизофренический спектр | **44,5%** | [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`) |
-| Дания, 6 788 случаев | шизофрения или биполярное | **32,2%** (29,7–34,9) | [`starzer-2018-rates-predictors-conversion-schizophrenia`](../sources/starzer-2018-rates-predictors-conversion-schizophrenia.md, `cohort`) |
-| Мета 13 исследований, 7 515 пациентов | шизофренический спектр | **20%** (15,8–29,5) | [`javed-2026-prevalence-schizophrenia-spectrum-bipolar`](../sources/javed-2026-prevalence-schizophrenia-spectrum-bipolar.md, `meta`) |
-| Мета 50 исследований, 40 783 человека | шизофрения, все вещества | **25%** (18–35) | [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) |
-| Таиланд, 317 карт, 1,3 года | шизофрения | **7%** | [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`) |
+| Дания, 535 инцидентных случаев, ≥3 года | шизофренический спектр | **44,5 %** | [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`) |
+| Дания, 6 788 случаев | шизофрения или биполярное | **32,2 %** (29,7–34,9) | [`starzer-2018-rates-predictors-conversion-schizophrenia`](../sources/starzer-2018-rates-predictors-conversion-schizophrenia.md, `cohort`) |
+| Мета 13 исследований, 7 515 пациентов | шизофренический спектр | **20 %** (15,8–29,5) | [`javed-2026-prevalence-schizophrenia-spectrum-bipolar`](../sources/javed-2026-prevalence-schizophrenia-spectrum-bipolar.md, `meta`) |
+| Мета 50 исследований, 40 783 человека | шизофрения, все вещества | **25 %** (18–35) | [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) |
+| Таиланд, 317 карт, 1,3 года | шизофрения | **7 %** | [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`) |
 
-Разброс от 7% до 44,5% — не ошибка одной работы: разные сроки наблюдения,
+Разброс от 7 % до 44,5 % — не ошибка одной работы: разные сроки наблюдения,
 разные исходы (спектр против шизофрении) и разные диагностические практики.
 Усреднять эти доли нельзя; здесь они стоят рядом с подписями
 [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`), [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`).
 
-Ещё две детали: в датской выборке у 47,1% диагноз ставился позже чем через год,
+Ещё две детали: в датской выборке у 47,1 % диагноз ставился позже чем через год,
 а возраст начала шизофрении был 24,6 против 30,7 года у мужчин и 28,9 против
 33,1 у женщин [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`); в обзоре 36 исследований (более 80 000 человек)
-переход в шизофренический спектр оценивается в 36–46%, и 25–39% исходных
+переход в шизофренический спектр оценивается в 36–46 %, и 25–39 % исходных
 диагнозов «индуцированное психотическое расстройство» конвертируют в первичные
 [`ricci-2026-clinical-phenomenology-differential-diagnosis`](../sources/ricci-2026-clinical-phenomenology-differential-diagnosis.md, `review`).
 
@@ -253,7 +253,7 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 - 75 лонгитюдных исследований общей популяции: каннабис → психотические
   расстройства RR 3,19 (2,07–4,90; K=4); с расстройствами настроения RR 1,31
   (0,92–1,86; K=7) и тревожными 1,10 (0,99–1,22; K=7) связи нет; высокого
-  качества 27% исследований [`burke-2024-associations-tobacco-incident-anxiety-mood`](../sources/burke-2024-associations-tobacco-incident-anxiety-mood.md, `meta`).
+  качества 27 % исследований [`burke-2024-associations-tobacco-incident-anxiety-mood`](../sources/burke-2024-associations-tobacco-incident-anxiety-mood.md, `meta`).
 - 14 исследований, 76 058 человек: OR депрессии 1,17 (1,05–1,30); тяжёлое
   употребление 1,62 (1,21–2,16) [`lev-ran-2014-association-depression-longitudinal-studies`](../sources/lev-ran-2014-association-depression-longitudinal-studies.md, `meta`).
 - 11 исследований, 23 317 подростков: депрессия OR 1,37 (1,16–1,62), тревога
@@ -269,11 +269,11 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 
 ### Доли в обе стороны
 
-- 55 исследований, 3 279 774 человека: текущая депрессия у людей с CUD 19,24%
-  (психиатрические выборки) и 21,65% (община); текущий CUD у людей с депрессией
-  28,45% (психиатрия) и 4,61% (община) [`pini-2026-association-major-depressive-regression`](../sources/pini-2026-association-major-depressive-regression.md, `meta`).
-- NEMESIS-2: каннабис объясняет 1,00% связи тревоги и 1,4% связи депрессии с
-  психотическим опытом; обратно тревога объясняет 17%, депрессия 37% связи
+- 55 исследований, 3 279 774 человека: текущая депрессия у людей с CUD 19,24 %
+  (психиатрические выборки) и 21,65 % (община); текущий CUD у людей с депрессией
+  28,45 % (психиатрия) и 4,61 % (община) [`pini-2026-association-major-depressive-regression`](../sources/pini-2026-association-major-depressive-regression.md, `meta`).
+- NEMESIS-2: каннабис объясняет 1,00 % связи тревоги и 1,4 % связи депрессии с
+  психотическим опытом; обратно тревога объясняет 17 %, депрессия 37 % связи
   каннабиса с психотическим опытом [`radhakrishnan-2023-bidirectional-relationships-anxiety`](../sources/radhakrishnan-2023-bidirectional-relationships-anxiety.md, `cohort`).
   Это доли объяснённой связи: сколько процентов связи проходит через
   каннабис в одну сторону и сколько — в обратную.
@@ -317,14 +317,14 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
   начало через 24–48 часов, пик на 2–6-й день, часть симптомов держится до
   3 недель и дольше у тяжёлых [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md, `review`).
   Это сроки отмены по обзору ведения, а не сравнение групп.
-- Пул 47 исследований, 23 518 человек: отмена 47% (41–52), неоднородность
-  I²=99,2%; в общине
-  17% (13–21), амбулаторно 54% (48–59), в стационаре 87% (79–94)
+- Пул 47 исследований, 23 518 человек: отмена 47 % (41–52), неоднородность
+  I²=99,2 %; в общине
+  17 % (13–21), амбулаторно 54 % (48–59), в стационаре 87 % (79–94)
   [`bahji-2020-prevalence-withdrawal-symptoms-people-regular`](../sources/bahji-2020-prevalence-withdrawal-symptoms-people-regular.md, `meta`).
 - Проспективно 45 дней, 18 потребителей и 12 бывших: начало дни 1–3, пик дни
   2–6, большинство эффектов 4–14 дней [`budney-2003-time-course-significance-withdrawal`](../sources/budney-2003-time-course-significance-withdrawal.md, `cohort`).
-- 469 взрослых вне лечения: 42,4% имели синдром отмены за жизнь; 95,5% — хотя
-  бы один симптом, в среднем 9,5 (SD 6,1), у 43,1% — 10 и больше; 70,4% курили,
+- 469 взрослых вне лечения: 42,4 % имели синдром отмены за жизнь; 95,5 % — хотя
+  бы один симптом, в среднем 9,5 (SD 6,1), у 43,1 % — 10 и больше; 70,4 % курили,
   чтобы снять симптомы [`levin-2010-withdrawal-symptoms-treatment-seeking-adult`](../sources/levin-2010-withdrawal-symptoms-treatment-seeking-adult.md, `cohort`).
   Это доли и средние в выборке вне лечения: распространённость,
   средняя тяжесть и доля куривших ради облегчения.
@@ -346,11 +346,11 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 - 90 пациентов, употреблявших несколько веществ: все критерии DSM-5, кроме потери аппетита,
   связаны со временем с последнего употребления; яркие неприятные сны — тоже
   [`hesse-2013-time-course-dsm-withdrawal-symptoms`](../sources/hesse-2013-time-course-dsm-withdrawal-symptoms.md, `cohort`).
-- 127 подростков (90 — каннабис): отмена у 40%, и у всех с отменой была
+- 127 подростков (90 — каннабис): отмена у 40 %, и у всех с отменой была
   зависимость; независимой связи с воздержанием (абстиненцией) нет [`greene-2014-prevalence-withdrawal-influence-adolescents`](../sources/greene-2014-prevalence-withdrawal-influence-adolescents.md, `cohort`).
 - 45 женщин и 91 мужчина: у женщин выше общий балл отмены и шесть симптомов,
   прежде всего настроение и ЖКТ [`herrmann-2015-sex-differences-withdrawal-symptoms`](../sources/herrmann-2015-sex-differences-withdrawal-symptoms.md, `cohort`).
-- 527 человек с хронической болью: лёгкая отмена 41%, средняя 34%, тяжёлая 25%;
+- 527 человек с хронической болью: лёгкая отмена 41 %, средняя 34 %, тяжёлая 25 %;
   устойчивость 0,58–0,87 за 2 года; молодой возраст — тяжелее [`coughlin-2021-progression-withdrawal-symptoms-people-using`](../sources/coughlin-2021-progression-withdrawal-symptoms-people-using.md, `cohort`).
 
 ### «Не опасна для жизни»: два Кокрейновских обзора
@@ -379,7 +379,7 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 | Что | Каннабис | Алкоголь |
 |---|---|---|
 | Опасность для жизни | «not life-threatening» в двух Кокрейновских обзорах; единичный случай статуса | «может быть опасной», требует мониторинга и бензодиазепинов по шкалам |
-| Смертность | не измерена; случаев мало | годовая 8,0% при делирии, 5,0% при отмене, 3,6% при зависимости; SMR при делирии 9,8 |
+| Смертность | не измерена; случаев мало | годовая 8,0 % при делирии, 5,0 % при отмене, 3,6 % при зависимости; SMR при делирии 9,8 |
 | Источник | [`nielsen-2019-pharmacotherapies-dependence`](../sources/nielsen-2019-pharmacotherapies-dependence.md, `meta`) [`bahji-2026-era-legalization-implications-addiction`](../sources/bahji-2026-era-legalization-implications-addiction.md, `review`) | [`ratner-2024-management-alcohol-withdrawal-syndrome`](../sources/ratner-2024-management-alcohol-withdrawal-syndrome.md, `review`) [`bramness-2023-mortality-alcohol-related-morbidity-patients`](../sources/bramness-2023-mortality-alcohol-related-morbidity-patients.md, `cohort`) |
 
 Прямое сравнение есть в одном обзоре: отмена каннабиса «generally less medically
@@ -389,8 +389,8 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 
 Алкогольные числа — не украшение таблицы: в норвежском регистре 33 107 человек с
 зависимостью, 1 784 с делирием и 700 с алкогольным психозом, и годовая
-смертность при делирии 8,0% [`bramness-2025-alcohol-induced-psychosis-delirium-tremens`](../sources/bramness-2025-alcohol-induced-psychosis-delirium-tremens.md, `cohort`). Делирий при алкогольной зависимости
-встречается примерно у 2% (в населении — меньше 1%) и «может привести к смерти»
+смертность при делирии 8,0 % [`bramness-2025-alcohol-induced-psychosis-delirium-tremens`](../sources/bramness-2025-alcohol-induced-psychosis-delirium-tremens.md, `cohort`). Делирий при алкогольной зависимости
+встречается примерно у 2 % (в населении — меньше 1 %) и «может привести к смерти»
 [`grover-2018-delirium-tremens-assessment-management`](../sources/grover-2018-delirium-tremens-assessment-management.md, `review`); судороги отмены — отдельная проблема, бензодиазепины снижают
 повторение приступа, фенитоин не эффективен [`koh-2021-prevention-alcohol-withdrawal-seizure-recurrence`](../sources/koh-2021-prevention-alcohol-withdrawal-seizure-recurrence.md, `review`).
 
@@ -416,12 +416,12 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
   **REM-отскоком** [`velzeboer-2025-sleep-architecture`](../sources/velzeboer-2025-sleep-architecture.md, `meta`).
 - 1 449 полисомнографий (записей сна в лаборатории; 151 ежедневный потребитель
   ≥1 года против 1 298 никогда не употреблявших): WASO (время бодрствования
-  после засыпания) +21% (6,7–37,2), эффективность −3,8%
+  после засыпания) +21 % (6,7–37,2), эффективность −3,8 %
   (−6,6…1,0), N1 (первая стадия сна) +2,8 п.п. (0,3–5,6), общее время сна
-  −3,3% (−6,3…0,3)
+  −3,3 % (−6,3…0,3)
   [`velzeboer-2026-chronic-sleep-architecture-cross-sectional`](../sources/velzeboer-2026-chronic-sleep-architecture-cross-sectional.md, `cohort`).
 - 177 взрослых: употребление меньше чем за 3 часа до сна — WASO 60,5 против
-  45,8 мин, RR 1,59 (1,22–2,05); стадия 1 15,2% против 12,3%; у частых
+  45,8 мин, RR 1,59 (1,22–2,05); стадия 1 15,2 % против 12,3 %; у частых
   (>20 дней в месяц) выше латентность REM и ниже эффективность [`althoff-2024-impact-proximal-sleep-cannabinoid-metabolites`](../sources/althoff-2024-impact-proximal-sleep-cannabinoid-metabolites.md, `cohort`).
 - 1 926 молодых: ≥20 дней в месяц без тревоги и депрессии — сон хуже,
   разница средних (MD) +1,66 (0,59–2,74); с тревогой или депрессией и исходно
@@ -459,7 +459,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 - Подростки, 153 человека: вознаграждение за чистые пробы (клиника и дом)
   повысило абстиненцию против MET/КПТ; полная программа для родителей добавки
   не дала [`stanger-2015-clinic-home-based-contingency-management`](../sources/stanger-2015-clinic-home-based-contingency-management.md, `rct`).
-- Взрослые, 127 человек: 75,5% против 57,1% проб без каннабиса (F=2,25;
+- Взрослые, 127 человек: 75,5 % против 57,1 % проб без каннабиса (F=2,25;
   p=0,02); авторы пишут, что добавление КПТ к вознаграждению ухудшило результат
   [`carroll-2012-combining-cognitive-behavioral-therapy`](../sources/carroll-2012-combining-cognitive-behavioral-therapy.md, `rct`).
 - Подростки, 109 человек: многомерная семейная терапия (MDFT) не превосходит
@@ -486,12 +486,12 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 - КБД, 82 участника: метаболит ТГК (THC-COOH) к креатинину −94,21 нг/мл
   (−161,83…−35,56), +0,48
   дня абстиненции в неделю (0,15–0,82); вероятность быть самой эффективной дозой
-  0,9995; 94% завершили, тяжёлых нежелательных явлений нет [`freeman-2020-cannabidiol-treatment-phase-double-blind`](../sources/freeman-2020-cannabidiol-treatment-phase-double-blind.md, `rct`).
+  0,9995; 94 % завершили, тяжёлых нежелательных явлений нет [`freeman-2020-cannabidiol-treatment-phase-double-blind`](../sources/freeman-2020-cannabidiol-treatment-phase-double-blind.md, `rct`).
 - AEF0117, сигнал-специфичный ингибитор каннабиноидного рецептора 1 типа (CB1): позитивные субъективные эффекты
-  каннабиса −19% и −38% против плацебо (P<0,04), самоадминистрирование снижено
+  каннабиса −19 % и −38 % против плацебо (P<0,04), самоадминистрирование снижено
   (P<0,05), отмену не провоцировал; фазы 1 и 2a [`haney-2023-signaling-specific-inhibition-sub-sub`](../sources/haney-2023-signaling-specific-inhibition-sub-sub.md, `rct`).
-- Дронабинол с лофексидином, 122 рандомизировано: 3 недели абстиненции 27,9%
-  против 29,5%, различий нет [`levin-2016-dronabinol-lofexidine-double-blind-placebo`](../sources/levin-2016-dronabinol-lofexidine-double-blind-placebo.md, `rct`).
+- Дронабинол с лофексидином, 122 рандомизировано: 3 недели абстиненции 27,9 %
+  против 29,5 %, различий нет [`levin-2016-dronabinol-lofexidine-double-blind-placebo`](../sources/levin-2016-dronabinol-lofexidine-double-blind-placebo.md, `rct`).
 
 Одно РКИ даёт вероятность 0,9995 для КБД, а пул 57 исследований — OR 2,91 с
 интервалом 0,45–27,98 [`freeman-2020-cannabidiol-treatment-phase-double-blind`](../sources/freeman-2020-cannabidiol-treatment-phase-double-blind.md, `rct`) [`halicka-2026-comparative-effectiveness-safety`](../sources/halicka-2026-comparative-effectiveness-safety.md, `meta`). Это не противоречие
@@ -500,8 +500,8 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 
 ### При психозе и депрессии
 
-- 103 пациента с CUD и депрессией, венлафаксин: улучшение настроения 63%
-  против 69% (p=0,49); абстиненция 11,8% против 36,5% (p<0,01; OR 4,51;
+- 103 пациента с CUD и депрессией, венлафаксин: улучшение настроения 63 %
+  против 69 % (p=0,49); абстиненция 11,8 % против 36,5 % (p<0,01; OR 4,51;
   1,53–13,3) — **хуже на препарате** [`levin-2013-double-blind-placebo-venlafaxine-extended`](../sources/levin-2013-double-blind-placebo-venlafaxine-extended.md, `rct`).
 - NESARC, 2 348 человек с БДР: различий в ремиссии нет; выше уровень
   употребления — больше депрессивных симптомов (ангедония, вес, сон,
@@ -509,7 +509,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 - CapOpus, 103 пациента: дней употребления отношение 0,76 (0,38–1,50), p=0,42;
   косяков 27,3 против 48,2 (p=0,06) [`hjorthoj-2013-specialized-psychosocial-treatment-plus`](../sources/hjorthoj-2013-specialized-psychosocial-treatment-plus.md, `rct`).
 - CIRCLE, 551 человек: время до неотложной психиатрической помощи HR 1,03
-  (0,76–1,40); госпитализированы 90 (33%) против 85 (30%) [`sheridan-2019-clinical-cost-effectiveness-contingency`](../sources/sheridan-2019-clinical-cost-effectiveness-contingency.md, `rct`).
+  (0,76–1,40); госпитализированы 90 (33 %) против 85 (30 %) [`sheridan-2019-clinical-cost-effectiveness-contingency`](../sources/sheridan-2019-clinical-cost-effectiveness-contingency.md, `rct`).
 - Мета испытаний при психозе и CUD одновременно: на частоту употребления эффекта нет,
   на количество и на позитивные симптомы есть, на негативные нет [`hjorthoj-2014-intervention-efficacy-trials-targeting`](../sources/hjorthoj-2014-intervention-efficacy-trials-targeting.md, `meta`).
 - Клозапин против прежнего антипсихотика, 31 пациент: примерно на 4,5 косяка в
@@ -517,7 +517,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
   функционирование без различий [`brunette-2011-clozapine-other-antipsychotics-patients`](../sources/brunette-2011-clozapine-other-antipsychotics-patients.md, `rct`).
 - 124 пациента с первым психозом: продолжение употребления не связано с
   симптоматической и функциональной ремиссией и с восстановлением; с социальными
-  ролями — 5,6% и 8,4% объяснённой дисперсии; с PANSS (шкалой симптомов
+  ролями — 5,6 % и 8,4 % объяснённой дисперсии; с PANSS (шкалой симптомов
   психоза) связи нет [`faber-2012-continued-outcome-first-episode-psychosis`](../sources/faber-2012-continued-outcome-first-episode-psychosis.md, `cohort`).
 
 ## Взаимодействия
@@ -560,17 +560,17 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 - Бупренорфин, 15 потребителей каннабиса против 17 без: концентрация в 2,7 раза
   выше (p<0,01), норбупренорфин 1,4 (p=0,07), отношение метаболит/родитель 0,98
   против 0,38 (p=0,02) [`vierke-2021-buprenorphine-interaction-patients-undergoing`](../sources/vierke-2021-buprenorphine-interaction-patients-undergoing.md, `cohort`).
-- Опиоидная заместительная терапия, n=2 315: 51% употребляли каннабис за месяц;
+- Опиоидная заместительная терапия, n=2 315: 51 % употребляли каннабис за месяц;
   OR 1,03 (0,87–1,23) для употребления опиоидов; ежедневное против случайного
-  0,61 (0,47–0,79); 75% не видят влияния на лечение [`rosic-2021-association-outcome-pharmacological-treatment`](../sources/rosic-2021-association-outcome-pharmacological-treatment.md, `cohort`).
-- Бензодиазепины, 146 человек: 30,1% прекратили после примерно 2 месяцев, 44,5%
-  после двух курсов, 45,2% к примерно 6 месяцам [`purcell-2019-reduction-benzodiazepine-patients-prescribed`](../sources/purcell-2019-reduction-benzodiazepine-patients-prescribed.md, `cohort`).
+  0,61 (0,47–0,79); 75 % не видят влияния на лечение [`rosic-2021-association-outcome-pharmacological-treatment`](../sources/rosic-2021-association-outcome-pharmacological-treatment.md, `cohort`).
+- Бензодиазепины, 146 человек: 30,1 % прекратили после примерно 2 месяцев, 44,5 %
+  после двух курсов, 45,2 % к примерно 6 месяцам [`purcell-2019-reduction-benzodiazepine-patients-prescribed`](../sources/purcell-2019-reduction-benzodiazepine-patients-prescribed.md, `cohort`).
 
 ### Что написано в инструкциях
 
 | Препарат | Что сказано про каннабис | Источник |
 |---|---|---|
-| Эпидиолекс (КБД) | слабый ингибитор CYP1A2, умеренный CYP2C19, индуктор и ингибитор CYP2B6, ингибитор UGT1A9; рифампин снижает КБД на ≈32% и 7-ОН-КБД на ≈63%; эверолимус внутрь ≈ в 2,5 раза; клобазам — рост N-десметилклобазама | [`dailymed-epidiolex-interactions`](../sources/dailymed-epidiolex-interactions.md, `review`) |
+| Эпидиолекс (КБД) | слабый ингибитор CYP1A2, умеренный CYP2C19, индуктор и ингибитор CYP2B6, ингибитор UGT1A9; рифампин снижает КБД на ≈32 % и 7-ОН-КБД на ≈63 %; эверолимус внутрь ≈ в 2,5 раза; клобазам — рост N-десметилклобазама | [`dailymed-epidiolex-interactions`](../sources/dailymed-epidiolex-interactions.md, `review`) |
 | Клозапин | слов «cannabis» и «marijuana» в инструкции **0**; названы курение табака, кофеин и класс CYP1A2 | [`dailymed-clozapine-interactions`](../sources/dailymed-clozapine-interactions.md, `review`) |
 
 Вторая инструкция важна именно тем, чего в ней нет: взаимодействие с каннабисом
@@ -584,14 +584,14 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
   24 после возобновления бензодиазепина [`al-soleiti-2026-clinical-characteristics-treatment`](../sources/al-soleiti-2026-clinical-characteristics-treatment.md, `case`).
   Это счёт случаев в литературе, а не распространённость; 12 часов —
   13 дней — срок до начала делирия.
-- Конверсия индуцированного психоза по веществу, одна методика: каннабис 34%
-  (25–46), галлюциногены 26% (14–43), амфетамины 22% (14–34), опиоиды 12%,
-  алкоголь 10%, седативные 9% [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`).
+- Конверсия индуцированного психоза по веществу, одна методика: каннабис 34 %
+  (25–46), галлюциногены 26 % (14–43), амфетамины 22 % (14–34), опиоиды 12 %,
+  алкоголь 10 %, седативные 9 % [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`).
 - Лечение психоза после амфетамина и каннабиса: 11 исследований по амфетамину
   (724 участника) и 4 по каннабису (1 872); превосходства какого-либо режима нет,
   данных по профилактике рецидива после отмены нет [`hall-2026-optimal-drug-dose-duration-antipsychotic`](../sources/hall-2026-optimal-drug-dose-duration-antipsychotic.md, `review`).
 - Метамфетамин: градиент от простых бредовых и тактильных галлюцинаций в
-  транзиторных случаях (насилие в 75,6%) до сложных полимодальных нарушений при
+  транзиторных случаях (насилие в 75,6 %) до сложных полимодальных нарушений при
   стойких [`ricci-2026-clinical-phenomenology-differential-diagnosis`](../sources/ricci-2026-clinical-phenomenology-differential-diagnosis.md, `review`).
   Это доля внутри отобранных случаев из обзора, а не частота насилия
   среди всех потребителей.
@@ -607,14 +607,14 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 
 | Что | Числа | Источники |
 |---|---|---|
-| Доля зависимых среди потребителей | 8–22% за жизнь (обзор) против 2–3% за 12 месяцев в населении — разные знаменатели | [`hoch-2025-overview-treatment-approaches-europe`](../sources/hoch-2025-overview-treatment-approaches-europe.md, `review`) [`bahji-2026-era-legalization-implications-addiction`](../sources/bahji-2026-era-legalization-implications-addiction.md, `review`) |
-| Вклад каннабиса в психозы | 24% первых психозов от «сканка» (Лондон, 2005–2011) против 10,3% случаев шизофрении от диагноза CUD (Онтарио, 2018–2022) — разные экспозиции, регионы и годы | [`di-forti-2015-proportion-patients-south-london-first`](../sources/di-forti-2015-proportion-patients-south-london-first.md, `case`) [`myran-2025-changes-incident-schizophrenia-diagnoses`](../sources/myran-2025-changes-incident-schizophrenia-diagnoses.md, `cohort`) |
+| Доля зависимых среди потребителей | 8–22 % за жизнь (обзор) против 2–3 % за 12 месяцев в населении — разные знаменатели | [`hoch-2025-overview-treatment-approaches-europe`](../sources/hoch-2025-overview-treatment-approaches-europe.md, `review`) [`bahji-2026-era-legalization-implications-addiction`](../sources/bahji-2026-era-legalization-implications-addiction.md, `review`) |
+| Вклад каннабиса в психозы | 24 % первых психозов от «сканка» (Лондон, 2005–2011) против 10,3 % случаев шизофрении от диагноза CUD (Онтарио, 2018–2022) — разные экспозиции, регионы и годы | [`di-forti-2015-proportion-patients-south-london-first`](../sources/di-forti-2015-proportion-patients-south-london-first.md, `case`) [`myran-2025-changes-incident-schizophrenia-diagnoses`](../sources/myran-2025-changes-incident-schizophrenia-diagnoses.md, `cohort`) |
 | Связь с депрессией | OR 1,29 (22 исследования, 2025) / OR 1,17 (14 исследований, 2014) / OR 1,37 (подростки, 2019) / RR 1,31 с интервалом, накрывающим 1 (2024) | [`churchill-2025-association-depression-updated`](../sources/churchill-2025-association-depression-updated.md, `meta`) [`lev-ran-2014-association-depression-longitudinal-studies`](../sources/lev-ran-2014-association-depression-longitudinal-studies.md, `meta`) [`gobbi-2019-association-adolescence-risk-depression-anxiety`](../sources/gobbi-2019-association-adolescence-risk-depression-anxiety.md, `meta`) [`burke-2024-associations-tobacco-incident-anxiety-mood`](../sources/burke-2024-associations-tobacco-incident-anxiety-mood.md, `meta`) |
 | Связь с тревогой | OR 2,14 у подростков (2024) против OR 1,25 с интервалом у порога (2021) и RR 1,10 не значимо (2024) | [`lowe-2024-adolescents-anxiety-symptoms`](../sources/lowe-2024-adolescents-anxiety-symptoms.md, `meta`) [`xue-2021-prospective-long-term-association-anxiety`](../sources/xue-2021-prospective-long-term-association-anxiety.md, `meta`) [`burke-2024-associations-tobacco-incident-anxiety-mood`](../sources/burke-2024-associations-tobacco-incident-anxiety-mood.md, `meta`) |
 | Причинность | МР шизофрении 1,37 и обратный поток «шизофрения → инициация» 1,10; МР депрессии нулевая; направление не установлено | [`vaucher-2018-risk-schizophrenia-mendelian-randomization`](../sources/vaucher-2018-risk-schizophrenia-mendelian-randomization.md, `meta`) [`gage-2017-assessing-causality-associations-schizophrenia`](../sources/gage-2017-assessing-causality-associations-schizophrenia.md, `cohort`) [`hodgson-2020-depression-self-harm-phenotypic-genetic`](../sources/hodgson-2020-depression-self-harm-phenotypic-genetic.md, `cohort`) |
 | Пик отмены | 1-й день (стационар, проспективно) против 2–6-го дня (амбулатория и обзор) | [`preuss-2010-withdrawal-severity-short-term-course`](../sources/preuss-2010-withdrawal-severity-short-term-course.md, `cohort`) [`budney-2003-time-course-significance-withdrawal`](../sources/budney-2003-time-course-significance-withdrawal.md, `cohort`) [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md, `review`) |
 | Опасность отмены | «not life-threatening» в двух Кокрейновских обзорах против единичного случая статуса и оговорки, что фраза фоновая | [`nielsen-2019-pharmacotherapies-dependence`](../sources/nielsen-2019-pharmacotherapies-dependence.md, `meta`) [`spiga-2025-pharmacotherapies`](../sources/spiga-2025-pharmacotherapies.md, `meta`) [`azhar-2026-status-epilepticus-lateralized-periodic`](../sources/azhar-2026-status-epilepticus-lateralized-periodic.md, `case`) [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md, `review`) |
-| Конверсия индуцированного психоза | 44,5% (535, ≥3 года, спектр) / 47,4% (6 788, до 20 лет) / 34% (мета) / 20% (мета) / 7% (317, 1,3 года) | [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`) [`starzer-2018-rates-predictors-conversion-schizophrenia`](../sources/starzer-2018-rates-predictors-conversion-schizophrenia.md, `cohort`) [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) [`javed-2026-prevalence-schizophrenia-spectrum-bipolar`](../sources/javed-2026-prevalence-schizophrenia-spectrum-bipolar.md, `meta`) [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`) |
+| Конверсия индуцированного психоза | 44,5 % (535, ≥3 года, спектр) / 47,4 % (6 788, до 20 лет) / 34 % (мета) / 20 % (мета) / 7 % (317, 1,3 года) | [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`) [`starzer-2018-rates-predictors-conversion-schizophrenia`](../sources/starzer-2018-rates-predictors-conversion-schizophrenia.md, `cohort`) [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) [`javed-2026-prevalence-schizophrenia-spectrum-bipolar`](../sources/javed-2026-prevalence-schizophrenia-spectrum-bipolar.md, `meta`) [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`) |
 | Потентность и психоз | ALSPAC: высокопотентный OR 2,15, любое употребление 1,45 не значимо; EU-GEI: ежедневное 3,2, высокопотентное 4,8; датская смола: рост ТГК без положительных связей в нескорректированных моделях | [`hines-2024-incident-psychotic-experiences-following-self`](../sources/hines-2024-incident-psychotic-experiences-following-self.md, `cohort`) [`di-forti-2019-contribution-variation-incidence-psychotic`](../sources/di-forti-2019-contribution-variation-incidence-psychotic.md, `case`) [`romer-2026-changes-potency-related-psychiatric-harms`](../sources/romer-2026-changes-potency-related-psychiatric-harms.md, `cohort`) |
 | Сон | субъективно лучше против объективного ухудшения по полисомнографии; Кокрейновский обзор: SMD −0,49 с интервалом через ноль | [`velzeboer-2025-sleep-architecture`](../sources/velzeboer-2025-sleep-architecture.md, `meta`) [`velzeboer-2026-chronic-sleep-architecture-cross-sectional`](../sources/velzeboer-2026-chronic-sleep-architecture-cross-sectional.md, `cohort`) [`varela-2026-medical-treatment-insomnia`](../sources/varela-2026-medical-treatment-insomnia.md, `meta`) |
 | Фармакотерапия | КБД: вероятность 0,9995 в одном РКИ против OR 2,91 (0,45–27,98) в пуле; сетевой мета-анализ (NMA) находит нзбилион и топирамат, систематический обзор (SR) — «каннабиноиды не повышают абстиненцию» | [`freeman-2020-cannabidiol-treatment-phase-double-blind`](../sources/freeman-2020-cannabidiol-treatment-phase-double-blind.md, `rct`) [`bahji-2021-pharmacotherapies-network`](../sources/bahji-2021-pharmacotherapies-network.md, `meta`) [`kondo-2020-pharmacotherapy-treatment`](../sources/kondo-2020-pharmacotherapy-treatment.md, `meta`) |
@@ -644,7 +644,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
   Psychiatry без кратких описаний, полный текст закрыт; аргументы сторон не прочитаны.
 - **Русскоязычные доли CUD и каннабис-индуцированного психоза**: `elibrary.ru`
   требует входа (302 → страница ошибки), CyberLeninka список результатов не
-  отдаёт (JS), Europe PMC `LANG:"rus"` — 62 записи, по теме 0. Числа 24% и 10,3%
+  отдаёт (JS), Europe PMC `LANG:"rus"` — 62 записи, по теме 0. Числа 24 % и 10,3 %
   — Лондон и Онтарио, на РФ не переносятся.
 - **Русскоязычные числа по отмене, сну, лечению и взаимодействиям**: те же
   источники, тот же результат; `bekhterev.ru` — 200 без формы поиска,
