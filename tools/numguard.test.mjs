@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { findViolations, unbackedNumbers, EDITED } from './numguard.mjs';
+import { findViolations, unbackedNumbers, allTopics, compareToBaseline, loadBaseline, BASELINE_LIMIT } from './numguard.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 
@@ -52,10 +52,36 @@ test('раздел «Не нашёл» не проверяется', () => {
   assert.ok(!v.some((x) => x.text.includes('результат поиска')));
 });
 
-test('живые отредактированные темы проходят стража', () => {
-  assert.ok(EDITED.length > 0);
-  for (const slug of EDITED) {
+test('живые темы проходят стража: новых нарушений нет', () => {
+  const baseline = loadBaseline();
+  const topics = allTopics();
+  assert.ok(topics.length >= 11);
+  let total = 0;
+  for (const [slug, entries] of Object.entries(baseline.topics)) {
+    total += entries.length;
     const raw = readFileSync(join(ROOT, 'topics', slug, 'ru.md'), 'utf8');
-    assert.deepEqual(findViolations(raw), [], slug);
+    const { fresh } = compareToBaseline(findViolations(raw), entries);
+    assert.deepEqual(fresh, [], slug);
   }
+  assert.equal(total, BASELINE_LIMIT);
+  assert.equal(baseline.limit, BASELINE_LIMIT);
 });
+
+test('новый блок вне baseline — свежее нарушение', () => {
+  const baseline = loadBaseline();
+  const raw = readFileSync(join(ROOT, 'topics', 'bipolar', 'ru.md'), 'utf8');
+  const entries = baseline.topics.bipolar;
+  const added = { line: 1, kind: 'p', numbers: ['91'], text: '91 % без карточки' };
+  const { fresh } = compareToBaseline([...findViolations(raw), added], entries);
+  assert.equal(fresh.length, 1);
+  assert.equal(fresh[0].text, '91 % без карточки');
+});
+
+test('сокращение baseline не падает и считается', () => {
+  const baseline = loadBaseline();
+  const entries = baseline.topics.bipolar;
+  const { fresh, resolved } = compareToBaseline([], entries);
+  assert.deepEqual(fresh, []);
+  assert.equal(resolved.length, entries.length);
+});
+
