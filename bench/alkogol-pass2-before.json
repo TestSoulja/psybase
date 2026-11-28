@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "measured_at": "2026-11-28T16:36:32.559Z",
+  "git_rev": "d4240e3",
+  "tools": {
+    "readability": "tools/readability.mjs --json",
+    "numbers": "tools/text-stats.mjs"
+  },
+  "methods": {
+    "numbers": "цифры с необязательной десятичной запятой/точкой; тысячи с пробелом склеиваются; диапазон даёт два числа; не считаются front-matter, блоки ```, inline-код, Markdown-ссылки и внешние URL; places — где стоит число: prose (абзацы и пункты до «## Источники»), tables, cards (после «## Источники»), headings; chart — блоки ```chart, они вне total (значения дублируют прозу дословно); prose + tables + cards + headings = total",
+    "chips": "ссылка `](../sources/<slug>.md)`; total — все вхождения, unique — различные слаги; before_sources — до заголовка «## Источники»",
+    "readability": "блоки, знаки и максимум — tools/readability.mjs --json; подпись чипа в замере = подпись страницы (автор-год, tools/chip-label.mjs)"
+  },
+  "check": null,
+  "topics": [
+    {
+      "slug": "alkogol",
+      "file": "topics/alkogol/ru.md",
+      "readability": {
+        "blocks": 368,
+        "paragraphs": 46,
+        "items": 322,
+        "words": 6589,
+        "chars": 47829,
+        "max": 532,
+        "long": 0
+      },
+      "source_links": {
+        "total": 381,
+        "unique": 156,
+        "before_sources_total": 225,
+        "before_sources_unique": 156
+      },
+      "numbers": {
+        "total": 1002,
+        "unique": 527,
+        "places": {
+          "prose": 863,
+          "tables": 136,
+          "cards": 0,
+          "headings": 3,
+          "chart": 5
+        },
+        "chart_in_total": false,
+        "prose_chars": 45464,
+        "per_1000_prose": 18.98,
+        "table_share": 0.1357
+      }
+    }
+  ]
+}
