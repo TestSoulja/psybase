@@ -839,9 +839,11 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 - **Смертность нелеченого делирия из первичного исследования** — «до 20 %, при
   лечении 1 %» стоит в обзоре [`kaye-2024-delirium-tremens-clinical-studies`](../sources/kaye-2024-delirium-tremens-clinical-studies.md, `review`) без ссылки на первоисточник, в
   утверждение не поставлено.
-- **Кривая восстановления сна после прекращения** — есть точки «первые
-  недели», «через полгода», «позже полугода», но не график «когда сон
-  возвращается к норме».
+- **Кривая восстановления сна после прекращения** — есть отдельные точки:
+  первые 30 дней ([`koob-2020-alcohol-sleep-disturbances-feed-forward`](../sources/koob-2020-alcohol-sleep-disturbances-feed-forward.md, `review`)),
+  6 месяцев ([`perney-2018-insomnia-alcohol-dependent-patients-prevalence`](../sources/perney-2018-insomnia-alcohol-dependent-patients-prevalence.md, `meta`)),
+  4–6 месяцев и дольше ([`bahji-2022-neurobiology-symptomatology-post-acute-alcohol`](../sources/bahji-2022-neurobiology-symptomatology-post-acute-alcohol.md, `review`)),
+  но не график «когда сон возвращается к норме».
 - **Доля людей с высокой тревогой после прекращения в населении** — 5 %
   ([`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`)) — выборка лечащихся, не население.
 - **Русскоязычные числа о сне и тревоге при отмене** — [`poluektov-2015-sleep-alcoholism`](../sources/poluektov-2015-sleep-alcoholism.md, `review`) — обзор
@@ -852,8 +854,10 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   стационар по тяжести»; конкретных учреждений и номеров в них нет.
 - **РКИ при ПРЛ + алкоголь с первичным алкогольным исходом и достаточной
   мощностью** — только динамическая децентрированная психотерапия (DDP),
-  тридцать человек, MBT-feasibility (сорок шесть, нулевой результат) и обзор
-  17 исследований, где ДПТ помогает «в некоторых, но не всех».
+  30 человек ([`gregory-2008-psychodynamic-psychotherapy-occurring`](../sources/gregory-2008-psychodynamic-psychotherapy-occurring.md, `rct`)),
+  MBT-feasibility, 46 человек ([`philips-2018-mentalization-based-treatment-concurrent`](../sources/philips-2018-mentalization-based-treatment-concurrent.md, `rct`),
+  нулевой результат) и обзор 17 исследований, где ДПТ помогает «в некоторых, но
+  не всех».
 - **Лекарственное РКИ при ПРЛ + AUD** — единственная работа — открытое
   исследование налмефена без сравнения ([`martin-blanco-2017-nalmefene-patients-comorbid-borderline`](../sources/martin-blanco-2017-nalmefene-patients-comorbid-borderline.md, `case`), 25 → 18).
 - **Доли попыток суицида «ПРЛ + AUD против ПРЛ» с 95 % ДИ из когорты** —
@@ -868,7 +872,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   долю «любого расстройства личности», ПРЛ отдельно не выделено; NESARC после
   поправок ослабляет связь ПРЛ–AUD и долю не даёт.
 - **Мощные РКИ при БАР + алкоголь** — все найденные малы, десятки человек, в
-  основном нулевые, длительность до трёх месяцев.
+  основном нулевые, длительность — несколько месяцев.
 - **Разбивка по n для подгрупп «зависимость» и «злоупотребление» в мета по
   БАР** ([`pozzolo-2023-alcohol-patients-bipolar`](../sources/pozzolo-2023-alcohol-patients-bipolar.md, `meta`)) — полный текст закрыт, в кратком описании статьи только проценты.
 - **Русскоязычные данные первичного звена** — eLibrary без сессии недоступен;

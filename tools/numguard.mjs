@@ -63,7 +63,7 @@ export const BASELINE_PATH = join(ROOT, 'docs', 'plans', 'numguard-baseline.json
 export const BASELINE_LIMIT = 0;
 
 /** Общий счёт трёх разделов: 13. Тоже не растёт, но лимитом долга не является. */
-export const BASELINE_TOTAL = 13;
+export const BASELINE_TOTAL = 12;
 
 /**
  * Предел «непроверяемых» блоков: чип есть, у карточки поле `numbers:` не
@@ -77,8 +77,8 @@ export const BASELINE_BUCKETS = ['podpisat', 'card', 'not_number'];
 
 /**
  * Разделы «Не нашёл» и «Источники» страж проверяет с 28.11.2026 наравне с телом:
- * блок без чипа — нарушение. Здесь остаётся только сверка числа с карточкой
- * (`numberOutcomes`): в этих разделах чип ставится на работу, а не на число.
+ * блок без чипа — нарушение. Чип здесь ставится на работу, а не на число;
+ * сверки числа с карточкой в этих разделах нет — `numberOutcomes` их пропускает.
  */
 const EXEMPT_SECTIONS = new Set(['Не нашёл', 'Источники']);
 
@@ -105,6 +105,14 @@ export const EXEMPTIONS = [
   { name: 'CD', re: /\bCD\d{5,6}\b/g, sectionsOnly: true }, // Кокрейн: CD013305
   { name: 'шкалы', re: /\b(?:HCL|MDQ|BSDS|MADRS|YMRS|AUDIT|PHQ|GAD)-?\d+\b/g, sectionsOnly: true }, // HCL-32
   { name: 'пересмотр', re: /\b\d{1,2}-го пересмотра/g, sectionsOnly: true }, // 11-го пересмотра МКБ
+  {
+    // Определение классификации, а не замер: «4-дневный пункт» DSM,
+    // «порог в четыре дня», «хотя бы один эпизод» в определении. Карточки у DSM
+    // нет (403), поэтому срок и счёт эпизодов снимаются явно и с причиной
+    // в docs/exemptions.md.
+    name: 'срок критерия',
+    re: /(?<!\p{L})(?:\d{1,2}-|(?:одно|двух|трёх|четырёх|пяти|шести|семи|восьми|девяти|десяти|одиннадцати|двенадцати)-?)(?:дневн|недельн|месячн)\w*|(?<!\p{L})порог(?:а|у|ом|е)?\s+в\s+четыре\s+дня|(?<!\p{L})один(?:ого)?\s+(?:или более\s+)?(?:гипоманиакальн|депрессивн|маниакальн)\w*\s+эпизод\w*|(?<!\p{L})был ли в жизни хотя бы один эпизод\w*/giu,
+  },
   { name: '112', re: /\b112\b/g },
   { name: '18+', re: /\b18\+/g },
   { name: 'HTTP', re: /\b(?:200|203|301|302|403|404|429|500|502|503)\b/g },
@@ -130,21 +138,96 @@ function sectionAt(lines, line) {
   return title;
 }
 
-/** Числа блока, которые не объяснены послаблениями. `section` включает
- *  послабления, действующие только в «Не нашёл» и «Источники». */
-export function unbackedNumbers(text, section = null) {
+/** Текст блока без послаблений: `section` включает шаблоны, действующие
+ *  только в «Не нашёл» и «Источники». */
+function stripExemptions(text, section = null) {
   let s = String(text);
   const inSection = section !== null && EXEMPT_SECTIONS.has(section);
   for (const e of EXEMPTIONS) {
     if (e.sectionsOnly && !inSection) continue;
     s = s.replace(e.re, ' ');
   }
+  return s;
+}
+
+/** Числа блока, которые не объяснены послаблениями. */
+export function unbackedNumbers(text, section = null) {
+  let s = stripExemptions(text, section);
   let previous;
   do {
     previous = s;
     s = s.replace(/(\d)[ \u00A0\u202F](?=\d{3}(?!\d))/g, '$1');
   } while (s !== previous);
   return s.match(/\d+(?:[.,]\d+)?/g) ?? [];
+}
+
+/**
+ * Числительные словом рядом с единицей замера: «тридцать человек», «два
+ * процента», «сорок шесть». Это тот же замер, что и цифрой, и карточка ему
+ * нужна та же. «Работ»/«исследований» рядом с числительным — счётчик выдачи,
+ * не замер: снимается отдельно (см. docs/exemptions.md).
+ */
+const SPOKEN_NUMERALS = [
+  'один','одна','одно','одного','одной','одному','одним','одном','одну',
+  'два','две','двух','двум','двумя',
+  'три','трёх','трех','трём','трем','тремя',
+  'четыре','четырёх','четырех','четырём','четырем','четырьмя',
+  'пять','пяти','пятью','шесть','шести','шестью','семь','семи','семью',
+  'восемь','восьми','восемью','девять','девяти','девятью',
+  'десять','десяти','десятью','одиннадцать','одиннадцати','одиннадцатью',
+  'двенадцать','двенадцати','двенадцатью','тринадцать','тринадцати','тринадцатью',
+  'четырнадцать','четырнадцати','четырнадцатью','пятнадцать','пятнадцати','пятнадцатью',
+  'шестнадцать','шестнадцати','шестнадцатью','семнадцать','семнадцати','семнадцатью',
+  'восемнадцать','восемнадцати','восемнадцатью','девятнадцать','девятнадцати','девятнадцатью',
+  'двадцать','двадцати','двадцатью','тридцать','тридцати','тридцатью',
+  'сорок','сорока','пятьдесят','пятидесяти','пятьюдесятью','шестьдесят','шестидесяти','шестьюдесятью',
+  'семьдесят','семидесяти','семьюдесятью','восемьдесят','восьмидесяти','восемьюдесятью',
+  'девяносто','девяноста','сто','ста','двести','двухсот','двумстам','двумястами','двухстах',
+  'триста','трёхсот','трёхстам','тремястами','трёхстах','четыреста','четырёхсот','четырёмстам','четырьмястами','четырёхстах',
+  'пятьсот','пятисот','пятистам','пятьюстами','пятистах','шестьсот','шестисот','шестистам','шестьюстами','шестистах',
+  'семьсот','семисот','семистам','семьюстами','семистах','восемьсот','восьмисот','восьмистам','восемьюстами','восьмистах',
+  'девятьсот','девятисот','девятистам','девятьюстами','девятистах',
+  'тысяча','тысячи','тысяче','тысячу','тысячей','тысяч','тысячам','тысячами','тысячах',
+  'полтора','полторы','полутора',
+].join('|');
+const SPOKEN_UNITS =
+  'человек|человека|людей|пациент(?:ов|а|ы|ам|ами|ах)?|участник(?:ов|а|и|ам|ами|ах)?|процент(?:ов|а|ы|ам|ами|ах)?|недел(?:ь|и|ю|ей|ям|ями|ях)|месяц(?:ев|а|ы|ам|ами|ах)?|лет|год(?:а|у|ом|ы|ов|ам|ами|ах)?|дн(?:я|ей|ю|ям|ями|ях)|день|балл(?:ов|а|ы|ам|ами|ах)?|эпизод(?:ов|а|ы|ам|ами|ах)?|случа(?:й|я|ев|ям|ями|ях)';
+const SPOKEN_TENS =
+  'двадцать|тридцать|сорок|пятьдесят|шестьдесят|семьдесят|восемьдесят|девяносто|сто|двести|триста|четыреста|пятьсот|шестьсот|семьсот|восемьсот|девятьсот';
+const SPOKEN_RE = new RegExp(
+  `(?<!\\p{L})(?:${SPOKEN_NUMERALS})(?:\\s+(?:\\p{L}+)){0,2}?\\s*(?:${SPOKEN_UNITS})(?!\\p{L})`,
+  'giu',
+);
+const SPOKEN_PAIR_RE = new RegExp(
+  `(?<!\\p{L})(?:${SPOKEN_TENS})\\s+(?:один|одна|одно|два|две|три|четыре|пять|шесть|семь|восемь|девять)(?!\\p{L})`,
+  'giu',
+);
+const COUNTER_AFTER = /^\s+(?:\p{L}+\s+){0,2}(?:работ|исследовани|запис)/iu;
+
+/** Числительные словом без карточки: [{phrase, index}] в одном блоке. */
+export function spokenNumbers(text, section = null) {
+  const s = stripExemptions(text, section);
+  const main = [...s.matchAll(SPOKEN_RE)].map((m) => ({
+    phrase: m[0].replace(/\s+/g, ' ').trim(),
+    start: m.index,
+    end: m.index + m[0].length,
+  }));
+  const out = [];
+  for (const m of main) {
+    // «двадцать одна работа», «сорок шесть исследований» — счётчик выдачи.
+    if (COUNTER_AFTER.test(s.slice(m.end))) continue;
+    out.push(m.phrase);
+  }
+  for (const m of s.matchAll(SPOKEN_PAIR_RE)) {
+    const start = m.index;
+    const end = start + m[0].length;
+    // «сорок шесть участников»: составное числительное уже покрыто основным
+    // шаблоном вместе с единицей, второй раз его не считаем.
+    if (main.some((x) => start >= x.start && end <= x.end)) continue;
+    if (COUNTER_AFTER.test(s.slice(end))) continue;
+    out.push(m[0].replace(/\s+/g, ' ').trim());
+  }
+  return [...new Set(out)];
 }
 
 /** Числа блока в нормализованном виде: `12,8` → `12.8`, `1 912` → `1912`. */
@@ -267,7 +350,7 @@ export function findViolations(raw) {
   const violations = [];
   for (const unit of parseUnits(text)) {
     const section = sectionAt(lines, unit.line);
-    const numbers = unbackedNumbers(unit.text, section);
+    const numbers = [...unbackedNumbers(unit.text, section), ...spokenNumbers(unit.text, section)];
     if (!numbers.length) continue;
     if (chipSlugs(unit.text).length) continue;
     violations.push({
@@ -396,15 +479,15 @@ export function exemptionReport() {
       const hits = EXEMPTIONS.filter(
         (e) =>
           (!e.sectionsOnly || inSection) &&
-          (unit.text.match(new RegExp(e.re.source, 'g')) ?? []).some((x) => /\d/.test(x)),
+          (unit.text.match(new RegExp(e.re.source, e.re.flags)) ?? []).some((x) => /\d/.test(x)),
       );
       if (!hits.length) continue;
       const first = hits[0].name;
       const cell = per.get(first);
       cell.all++;
-      cell.numbers += (unit.text.match(new RegExp(hits[0].re.source, 'g')) ?? []).filter((x) =>
-        /\d/.test(x),
-      ).length;
+      cell.numbers += (
+        unit.text.match(new RegExp(hits[0].re.source, hits[0].re.flags)) ?? []
+      ).filter((x) => /\d/.test(x)).length;
       if (inSection) section++;
       else {
         body++;
@@ -542,6 +625,27 @@ function main() {
         `остались нарушениями ${r.partial} (в теле ${r.bodyPartial}), ` +
         `в теле ${r.body} = ${r.bodyFully} + ${r.bodyPartial}; ` +
         `в «Не нашёл»/«Источники» ${r.section}`,
+    );
+    return;
+  }
+  if (process.argv.includes('--spoken')) {
+    let total = 0;
+    let withChip = 0;
+    const rows = [];
+    for (const slug of allTopics()) {
+      const raw = readFileSync(join(TOPICS, slug, 'ru.md'), 'utf8');
+      const lines = raw.split(/\r?\n/);
+      for (const unit of parseUnits(raw)) {
+        const hits = spokenNumbers(unit.text, sectionAt(lines, unit.line));
+        if (!hits.length) continue;
+        total++;
+        if (chipSlugs(unit.text).length) withChip++;
+        else rows.push(`✖ ${slug}:${unit.line} — ${hits.join(', ')}`);
+      }
+    }
+    for (const r of rows) console.log(r);
+    console.log(
+      `чисел словом: блоков ${total}; с чипом ${withChip}; без чипа ${total - withChip}`,
     );
     return;
   }

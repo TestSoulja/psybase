@@ -5,6 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   findViolations,
+  spokenNumbers,
   unbackedNumbers,
   allTopics,
   compareToBaseline,
@@ -85,6 +86,57 @@ slug: test
     [9],
   );
   assert.deepEqual(v[0].numbers, ['921']);
+});
+
+test('числительное словом — тот же замер: «двадцать процентов» без чипа — нарушение', () => {
+  const raw = `---
+slug: test
+---
+
+## Что это
+
+Эффект был у двадцати процентов участников.
+
+Эффект был у двадцати процентов участников [a](../sources/a-2020.md, \`meta\`).
+`;
+  const v = findViolations(raw);
+  assert.deepEqual(
+    v.map((x) => x.line),
+    [7],
+  );
+  assert.deepEqual(v[0].numbers, ['двадцати процентов']);
+});
+
+test('«ни одной записи» — не число: нарушения нет', () => {
+  const raw = `---
+slug: test
+---
+
+## Не нашёл
+
+Поиск не дал ни одной записи.
+`;
+  assert.deepEqual(findViolations(raw), []);
+});
+
+test('счётчик работ и исследований — не замер, а выдача поиска', () => {
+  assert.deepEqual(spokenNumbers('Четыре работы, четыре разных ответа.'), []);
+  assert.deepEqual(spokenNumbers('обзор 17 исследований'), []);
+  assert.deepEqual(spokenNumbers('тридцать человек в группе'), ['тридцать человек']);
+  assert.deepEqual(spokenNumbers('сорок шесть участников'), ['сорок шесть участников']);
+  assert.deepEqual(spokenNumbers('до трёх месяцев'), ['трёх месяцев']);
+  assert.deepEqual(spokenNumbers('двадцать одна работа'), []);
+});
+
+test('в живых темах нет числительных словом без чипа', () => {
+  const live = [];
+  for (const slug of allTopics()) {
+    const raw = readFileSync(join(ROOT, 'topics', slug, 'ru.md'), 'utf8');
+    for (const unit of findViolations(raw)) {
+      for (const n of unit.numbers) if (/\p{L}/u.test(n)) live.push(`${slug}:${unit.line} ${n}`);
+    }
+  }
+  assert.deepEqual(live, []);
 });
 
 test('numbers: поле карточки — необязательное и нормализованное', () => {
