@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "measured_at": "2026-11-28T10:54:13.342Z",
+  "git_rev": "2721b9d",
+  "tools": {
+    "readability": "tools/readability.mjs --json",
+    "numbers": "tools/text-stats.mjs"
+  },
+  "methods": {
+    "numbers": "цифры с необязательной десятичной запятой/точкой; тысячи с пробелом склеиваются; диапазон даёт два числа; не считаются front-matter, блоки ```, inline-код, Markdown-ссылки и внешние URL",
+    "chips": "ссылка `](../sources/<slug>.md)`; total — все вхождения, unique — различные слаги; before_sources — до заголовка «## Источники»",
+    "readability": "блоки, знаки и максимум — tools/readability.mjs --json; подпись чипа в замере = подпись страницы (автор-год, tools/chip-label.mjs)"
+  },
+  "check": {
+    "command": "npm run check",
+    "exit": 0,
+    "tail": [
+      "✔ статья глоссария находится по точному термину (0.2026ms)",
+      "✔ термин без статьи в глоссарии — ошибка (0.1526ms)",
+      "✔ повтор термина в списке — ошибка (0.1568ms)",
+      "✔ живые файлы: список терминов и глоссарий сходятся (0.4691ms)",
+      "ℹ tests 17",
+      "ℹ suites 0",
+      "ℹ pass 17",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 64.0995"
+    ]
+  },
+  "topics": [
+    {
+      "slug": "alkogol",
+      "file": "topics/alkogol/ru.md",
+      "readability": {
+        "blocks": 368,
+        "paragraphs": 46,
+        "items": 322,
+        "words": 6589,
+        "chars": 47829,
+        "max": 532,
+        "long": 0
+      },
+      "source_links": {
+        "total": 381,
+        "unique": 156,
+        "before_sources_total": 225,
+        "before_sources_unique": 156
+      },
+      "numbers": {
+        "total": 1002,
+        "unique": 527
+      }
+    }
+  ]
+}
