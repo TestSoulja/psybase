@@ -7,9 +7,12 @@
  * проверить, откуда она, и `npm run check` падает.
  *
  * Проверяются все темы. Долг тем, которые ещё не проходили редактуру, заморожен
- * в `docs/plans/numguard-baseline.json`: по теме — блоки и их номера. Новое
- * нарушение валит проверку; baseline разрешено только сокращать. Предел
- * `limit` не даёт дописать в baseline новое нарушение: попытка сразу падает.
+ * в `docs/plans/numguard-baseline.json` в трёх разделах:
+ *   - `podpisat` — карточка есть и число в ней есть: лечится чипом;
+ *   - `card` — источник назван, но карточка числа не содержит: лечится карточкой;
+ *   - `not_number` — не измерение: код, номер гайдлайна, год, HTTP.
+ * Лимит `limit` считается только по `podpisat`; общий счёт тоже не растёт,
+ * чтобы новое нарушение нельзя было спрятать в другой раздел.
  *
  * Послабления — только там, где цифра не является измерением:
  *   - раздел «Не нашёл»: числа описывают сам поиск (коды ответов, PMID,
@@ -36,11 +39,17 @@ const TOPICS = join(ROOT, 'topics');
 export const BASELINE_PATH = join(ROOT, 'docs', 'plans', 'numguard-baseline.json');
 
 /**
- * Предел baseline: текущий долг 42 блока. Число в коде, а не только в файле,
- * чтобы дописать новое нарушение в JSON было недостаточно — проверка упадёт.
- * Уменьшать можно: предел опускается вместе с baseline в одной правке.
+ * Предел долга: 23 блока в разделе «подписать». Число в коде, а не только в
+ * файле, чтобы дописать новое нарушение в JSON было недостаточно — проверка
+ * упадёт. Уменьшать можно: предел опускается вместе с baseline в одной правке.
  */
-export const BASELINE_LIMIT = 42;
+export const BASELINE_LIMIT = 23;
+
+/** Общий счёт трёх разделов: 42. Тоже не растёт, но лимитом долга не является. */
+export const BASELINE_TOTAL = 42;
+
+/** Разделы baseline в порядке отчёта. */
+export const BASELINE_BUCKETS = ['podpisat', 'card', 'not_number'];
 
 /** Разделы, где числа не являются утверждением о мире. */
 const EXEMPT_SECTIONS = new Set(['Не нашёл', 'Источники']);
@@ -115,13 +124,45 @@ export function allTopics() {
     .sort();
 }
 
-/** Замороженный долг: {schema, limit, total, topics: {slug: [{line, text}]}}. */
+/**
+ * Замороженный долг: {schema, limit, total, counts, buckets: {podpisat, card,
+ * not_number}, где каждый раздел — {slug: [{line, text, why?}]}}.
+ *
+ * `flattenBaseline` сводит три раздела в один список записей с меткой `bucket`:
+ * сверка нарушений не зависит от того, в каком разделе долг записан.
+ */
 export function loadBaseline(path = BASELINE_PATH) {
   const data = JSON.parse(readFileSync(path, 'utf8'));
-  if (!data.topics || typeof data.topics !== 'object') {
-    throw new Error(`baseline без поля topics: ${path}`);
+  if (!data.buckets || typeof data.buckets !== 'object') {
+    throw new Error(`baseline без поля buckets: ${path}`);
+  }
+  for (const b of BASELINE_BUCKETS) {
+    if (!data.buckets[b] || typeof data.buckets[b] !== 'object') {
+      throw new Error(`baseline без раздела ${b}: ${path}`);
+    }
   }
   return data;
+}
+
+/** Плоский список записей baseline: тема → [{line, text, bucket}]. */
+export function flattenBaseline(baseline) {
+  const byTopic = {};
+  for (const bucket of BASELINE_BUCKETS) {
+    for (const [slug, entries] of Object.entries(baseline.buckets[bucket])) {
+      byTopic[slug] = byTopic[slug] ?? [];
+      for (const e of entries) byTopic[slug].push({ ...e, bucket });
+    }
+  }
+  return byTopic;
+}
+
+/** Счёт по разделу: {podpisat, card, not_number}. */
+export function bucketCounts(baseline) {
+  const counts = {};
+  for (const bucket of BASELINE_BUCKETS) {
+    counts[bucket] = Object.values(baseline.buckets[bucket]).reduce((n, a) => n + a.length, 0);
+  }
+  return counts;
 }
 
 /**
@@ -165,19 +206,24 @@ function checkTopic(slug) {
 function main() {
   const list = process.argv.includes('--list');
   const baseline = loadBaseline();
-  const baseTopics = baseline.topics ?? {};
-  const baseCount = Object.values(baseTopics).reduce((n, a) => n + a.length, 0);
+  const baseTopics = flattenBaseline(baseline);
+  const counts = bucketCounts(baseline);
+  const baseCount = BASELINE_BUCKETS.reduce((n, b) => n + counts[b], 0);
 
   if (baseline.limit !== BASELINE_LIMIT) {
     console.log(`✖ baseline: limit ${baseline.limit} ≠ пределу в коде ${BASELINE_LIMIT}`);
     process.exit(1);
   }
-  if (baseCount !== baseline.total) {
-    console.log(`✖ baseline: total ${baseline.total} ≠ записей ${baseCount}`);
+  if (counts.podpisat !== baseline.limit) {
+    console.log(`✖ baseline: в «подписать» ${counts.podpisat}, а лимит ${baseline.limit}`);
     process.exit(1);
   }
-  if (baseCount > BASELINE_LIMIT) {
-    console.log(`✖ baseline вырос: ${baseCount} > ${BASELINE_LIMIT}; в baseline нельзя добавлять нарушения`);
+  if (baseCount !== baseline.total || baseline.total !== BASELINE_TOTAL) {
+    console.log(`✖ baseline: total ${baseline.total} ≠ записей ${baseCount} ≠ пределу ${BASELINE_TOTAL}`);
+    process.exit(1);
+  }
+  if (counts.podpisat > BASELINE_LIMIT) {
+    console.log(`✖ baseline вырос: «подписать» ${counts.podpisat} > ${BASELINE_LIMIT}; в baseline нельзя добавлять нарушения`);
     process.exit(1);
   }
 
@@ -192,8 +238,12 @@ function main() {
     freshTotal += fresh.length;
     resolvedTotal += resolved.length;
     if (list) {
+      const byText = new Map((baseTopics[slug] ?? []).map((e) => [e.text, e.bucket]));
       for (const v of known) {
-        console.log(`· ${slug}:${v.line} (${v.kind}) — baseline: ${v.numbers.slice(0, 6).join(', ')}`);
+        const bucket = byText.get(v.text) ?? '?';
+        console.log(
+          `· ${slug}:${v.line} (${v.kind}) [${bucket}] — baseline: ${v.numbers.slice(0, 6).join(', ')}`,
+        );
       }
     }
     for (const v of fresh) {
@@ -201,7 +251,7 @@ function main() {
       console.log(`✖ ${slug}:${v.line} (${v.kind}) — ${nums}: ${v.text}`);
     }
     if (resolved.length) {
-      const lines = resolved.map((e) => e.line).join(', ');
+      const lines = resolved.map((e) => `${e.line}[${e.bucket}]`).join(', ');
       console.log(`· ${slug}: baseline можно сократить на ${resolved.length} (${lines})`);
     }
   }
@@ -212,7 +262,9 @@ function main() {
   }
   console.log(
     `✔ темы под стражем: ${topics.length}; новых нарушений 0; ` +
-      `baseline ${baseCount}${resolvedTotal ? `, можно сократить на ${resolvedTotal}` : ''}` +
+      `baseline ${counts.podpisat} подписать + ${counts.card} не подтверждено + ` +
+      `${counts.not_number} не число = ${baseCount}` +
+      `${resolvedTotal ? `, можно сократить на ${resolvedTotal}` : ''}` +
       `${knownTotal ? `; известный долг ${knownTotal}` : ''}`,
   );
 }
