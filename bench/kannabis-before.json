@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "measured_at": "2026-11-28T18:17:44.709Z",
+  "file": "topics/kannabis/ru.md",
+  "text_sha256": "4c4ddcd8007fc70a650adce35ffb7328af45d0c4d257de5d6c268c476c09111c",
+  "readability": {
+    "blocks": 271,
+    "paragraphs": 33,
+    "items": 238,
+    "words": 4400,
+    "chars": 32677,
+    "max": 438,
+    "long": 0
+  },
+  "numbers": {
+    "total": 951,
+    "unique": 492,
+    "places": {
+      "prose": 808,
+      "tables": 140,
+      "cards": 0,
+      "headings": 3,
+      "chart": 11
+    },
+    "chart_in_total": false,
+    "prose_chars": 30975,
+    "per_1000_prose": 26.09,
+    "table_share": 0.1472
+  },
+  "source_links": {
+    "total": 304,
+    "unique": 118,
+    "before_sources_total": 186,
+    "before_sources_unique": 118
+  },
+  "git_rev": "82f282e",
+  "dirty": true
+}

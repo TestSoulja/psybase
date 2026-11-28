@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "measured_at": "2026-11-28T18:06:05.535Z",
+  "file": "topics/bipolar/ru.md",
+  "text_sha256": "ff717ef8546fd3829da327a2bd72e61874091144b59413f5b406f7104bffaf0d",
+  "readability": {
+    "blocks": 361,
+    "paragraphs": 128,
+    "items": 233,
+    "words": 7000,
+    "chars": 50321,
+    "max": 529,
+    "long": 0
+  },
+  "numbers": {
+    "total": 1097,
+    "unique": 661,
+    "places": {
+      "prose": 831,
+      "tables": 260,
+      "cards": 0,
+      "headings": 6,
+      "chart": 16
+    },
+    "chart_in_total": false,
+    "prose_chars": 47836,
+    "per_1000_prose": 17.37,
+    "table_share": 0.237
+  },
+  "source_links": {
+    "total": 411,
+    "unique": 177,
+    "before_sources_total": 234,
+    "before_sources_unique": 177
+  },
+  "git_rev": "7f0bbd4",
+  "dirty": true
+}
