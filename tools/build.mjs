@@ -10,6 +10,7 @@ import { tmpdir } from 'node:os';
 import { frontMatter, splitSections, topicStats, homeStats, LEVELS } from './stats.mjs';
 import { classifyCitations, readResearchPmids } from './citations.mjs';
 import { buildFingerprint } from './build-fingerprint.mjs';
+import { buildChipLabels } from './chip-label.mjs';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const BASE = '/psybase/'; // единственная константа адреса
 const SITE = 'https://testsoulja.github.io' + BASE;
@@ -21,6 +22,9 @@ const SOURCES = join(ROOT, 'sources');
 const APP = join(ROOT, 'for-app');
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Подписи чипов считаются один раз по всему корпусу: `wang-2026`, а не полный
+// слаг. Полный слаг остаётся в `title` и на карточке источника.
+let chipLabels = new Map();
 function closingParen(s, open) {
   let depth = 0;
   for (let i = open; i < s.length; i++) {
@@ -40,6 +44,10 @@ function anchor(label, raw) {
   const badge = level ? ` <span class="badge badge-${esc(level)}">${esc(level)}</span>` : '';
   const src = href.match(/^\.\.\/sources\/([a-z0-9-]+)\.md$/);
   if (src) {
+    // Текст ссылки в Markdown — ключ (слаг), а не подпись: подпись одна на всю
+    // базу. Годless-слаги остаются полными, остальные — `автор-год`.
+    const plain = String(label).replace(/^`|`$/g, '');
+    const shown = chipLabels.get(src[1]) ?? plain;
     // Пометка типа — ссылка на страницу карточки: из темы видно не только
     // «какой это дизайн», но и откуда взято. Без карточки пометка остаётся
     // текстом, чтобы не вести в 404.
@@ -49,7 +57,7 @@ function anchor(label, raw) {
         : level
           ? ` <span class="badge badge-${esc(level)}">${esc(level)}</span>`
           : '';
-    return `<span class="src" data-src="${src[1]}">${label}</span>${badgeLink}`;
+    return `<span class="src" data-src="${src[1]}" title="${esc(src[1])}">${shown}</span>${badgeLink}`;
   }
   if (/^https?:\/\//.test(href)) return `<a href="${esc(href)}" rel="noopener">${label}</a>${badge}`;
   if (href.startsWith(BASE) || href.startsWith('/')) return `<a href="${esc(href)}">${label}</a>${badge}`;
@@ -621,7 +629,7 @@ function citation(card) {
 }
 function cite(html, cards) {
   return html.replace(/<li>(?:(?!<\/li>)[\s\S])*?<\/li>/g, (li) =>
-    li.replace(/<span class="src" data-src="([a-z0-9-]+)">[\s\S]*?<\/span>/g, (m, slug) => {
+    li.replace(/<span class="src" data-src="([a-z0-9-]+)"[^>]*>[\s\S]*?<\/span>/g, (m, slug) => {
       const card = cards.get(slug);
       return card ? `${m}${citation(card)}` : m;
     }),
@@ -668,14 +676,14 @@ function page({ lang, slug, title, updated, sections, cards, hasPair, stats, typ
       // навигации, и карточка открывается с пометки типа.
       const inner = isSources
         ? cite(html, cards).replace(
-            /<span class="src" data-src="([a-z0-9-]+)">([\s\S]*?)<\/span>(?: <span class="badge[^"]*">[a-z]+<\/span>)?/g,
+            /<span class="src" data-src="([a-z0-9-]+)"[^>]*>([\s\S]*?)<\/span>(?: <span class="badge[^"]*">[a-z]+<\/span>)?/g,
             (m, id, label) => {
               const card = cards.get(id);
               const type = card?.type ? String(card.type) : '';
               const badge = type
                 ? ` <span class="badge badge-${esc(type)}">${esc(type)}</span>`
                 : '';
-              return `<a class="src" href="${sourceHref(id)}">${label}</a>${badge}`;
+              return `<a class="src" href="${sourceHref(id)}" title="${esc(id)}">${chipLabels.get(id) ?? label}</a>${badge}`;
             },
           )
         : html;
@@ -730,6 +738,7 @@ function build() {
   rmSync(DIST, { recursive: true, force: true });
   mkdirSync(DIST, { recursive: true });
   const cards = loadCards();
+  chipLabels = buildChipLabels(cards.keys());
   const readCounts = readStats(cards);
   const readSummary = `Основа чтения названа у ${readCounts.named} из ${cards.size}; у ${readCounts.unknown} не записана`;
   const dirs = readdirSync(TOPICS).filter((d) => statSync(join(TOPICS, d)).isDirectory());

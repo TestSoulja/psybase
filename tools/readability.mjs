@@ -24,10 +24,23 @@ import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { buildChipLabels } from './chip-label.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const TOPICS = join(ROOT, 'topics');
+const SOURCES = join(ROOT, 'sources');
 const LIMIT = 600;
+let CHIP_LABELS = null;
+function chipLabels() {
+  if (!CHIP_LABELS) {
+    CHIP_LABELS = buildChipLabels(
+      readdirSync(SOURCES)
+        .filter((f) => f.endsWith('.md'))
+        .map((f) => f.slice(0, -3)),
+    );
+  }
+  return CHIP_LABELS;
+}
 
 function parseUnits(text) {
   const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
@@ -91,11 +104,18 @@ function parseUnits(text) {
   return units;
 }
 
-// Ссылка → её подпись. URL с одной парой скобок (DOI, страницы) не обрывает
-// разбор на первой «)». `**` и обратные кавычки остаются: это и есть
-// договорённость замера, записанная в STATUS.md.
+// Ссылка → её видимая подпись. Чип источника на странице показывает
+// `автор-год` (build.mjs, chip-label.mjs), а не полный слаг: замер должен
+// считать то же, что читатель видит на странице. Остальные ссылки — по подписи.
+// URL с одной парой скобок (DOI, страницы) не обрывает разбор на первой «)».
+// `**` и обратные кавычки остаются: это и есть договорённость замера,
+// записанная в STATUS.md.
 function visible(text) {
   return text
+    .replace(
+      /\[([^\]]*)\]\(\.\.\/sources\/([a-z0-9-]+)\.md(?:,\s*`[a-z]+`)?\)/g,
+      (m, label, id) => chipLabels().get(id) ?? label,
+    )
     .replace(/\[([^\]]*)\]\((?:[^()]|\([^()]*\))*\)/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
