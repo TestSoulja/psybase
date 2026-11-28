@@ -24,14 +24,14 @@ age: 18+
 
 | Код | Что означает | Срок |
 |---|---|---|
-| QE10 | опасное употребление: риск повышен, но вреда ещё нет; формальная граница «пью много, но не болезнь», рубрика отнесена к главе 24, а не к психическим расстройствам | — |
-| 6C40.1 | вредный паттерн: вред уже есть | не менее 12 месяцев при эпизодическом пьянстве и не менее 1 месяца при непрерывном |
-| 6C40.2 | зависимость: нарушенный контроль, приоритет употребления над другими занятиями, продолжение вопреки вреду; толерантность и отмена «возможны, но не обязательны» | 12 месяцев или 3 месяца при ежедневном питье |
-| 6C40.4–6C40.43 | отмена — с судорогами и перцептивными нарушениями | — |
-| 6C40.22 | ремиссия: воздержание | 1–12 месяцев |
-| 6C40.23 | сокращение с допустимым питьём, если критерии зависимости не выполняются | больше 12 месяцев |
-| 6C40.24 | воздержание | 12 месяцев и больше |
-| 6C40.70, 6C40.71 | алкоголь-индуцированные расстройства настроения и тревоги — во время или вскоре после опьянения либо отмены | — |
+| QE10 | опасное употребление: риск повышен, но вреда ещё нет; формальная граница «пью много, но не болезнь», рубрика отнесена к главе 24, а не к психическим расстройствам | — [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
+| 6C40.1 | вредный паттерн: вред уже есть | не менее 12 месяцев при эпизодическом пьянстве и не менее 1 месяца при непрерывном [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
+| 6C40.2 | зависимость: нарушенный контроль, приоритет употребления над другими занятиями, продолжение вопреки вреду; толерантность и отмена «возможны, но не обязательны» | 12 месяцев или 3 месяца при ежедневном питье [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
+| 6C40.4–6C40.43 | отмена — с судорогами и перцептивными нарушениями | — [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
+| 6C40.22 | ремиссия: воздержание | 1–12 месяцев [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
+| 6C40.23 | сокращение с допустимым питьём, если критерии зависимости не выполняются | больше 12 месяцев [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
+| 6C40.24 | воздержание | 12 месяцев и больше [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
+| 6C40.70, 6C40.71 | алкоголь-индуцированные расстройства настроения и тревоги — во время или вскоре после опьянения либо отмены | — [`icd-11-mms-2025`](../sources/icd-11-mms-2025.md, `review`) |
 
 Фиксированного срока в месяцах для «существенного периода» в тексте нет.
 
@@ -59,12 +59,12 @@ DSM-5 свёл «злоупотребление» и «зависимость» 
 
 | Система | Доля зависимости |
 |---|---:|
-| МКБ-11 | 10,6% |
-| МКБ-10 | 4,0% |
-| DSM-IV | 4,3% |
-| DSM-III-R | 7,5% |
-| DSM-III | 12,3% |
-| DSM-5 | 14,3% |
+| МКБ-11 | 10,6 % |
+| МКБ-10 | 4,0 % |
+| DSM-IV | 4,3 % |
+| DSM-III-R | 7,5 % |
+| DSM-III | 12,3 % |
+| DSM-5 | 14,3 % |
 
 В клинике переход МКБ-10 → МКБ-11 прошёл почти без потерь: 190 из 233 —
 зависимость по обеим, вредное употребление — 36 против 26. Согласие κ 0,97 и
@@ -74,12 +74,13 @@ DSM-5 свёл «злоупотребление» и «зависимость» 
 ### Что меняет DSM-5 и чего не различает шкала
 
 Переход на DSM-5 расширяет диагноз в сторону более мягких случаев. Одна волна
-NSDUH (национального опроса о здоровье; замер 2020, США): 10,1% по DSM-5
-против 5,4% по DSM-IV при неизменном питье
+NSDUH (национального опроса о здоровье; замер 2020, США): 10,1 % по DSM-5
+против 5,4 % по DSM-IV при неизменном питье; обе доли — от одной и той же
+выборки
 [`bailey-2025-implications-shift-dsm-alcohol-prevalence`](../sources/bailey-2025-implications-shift-dsm-alcohol-prevalence.md, `cohort`).
-В австралийской выборке 18–21 года (RADAR) 18,4% отвечали DSM-5 за жизнь и
-16,8% — зависимости по МКБ-11. Толерантность отмечали 50,3%, а без неё доли
-падали до 11,0% и 7,1%
+В австралийской выборке 18–21 года (RADAR) 18,4 % отвечали DSM-5 за жизнь и
+16,8 % — зависимости по МКБ-11. Толерантность отмечали 50,3 %, а без неё доли
+падали до 11,0 % и 7,1 %
 [`slade-2021-dsm-icd-alcohol-criteria-young`](../sources/slade-2021-dsm-icd-alcohol-criteria-young.md, `cohort`).
 
 Один критерий может весить больше остальных. В лёгкой и средней AUD
@@ -113,14 +114,14 @@ aHR — во сколько раз быстрее событие после по
 
 | Что измерено | Число | Где и когда | Источник |
 |---|---|---|---|
-| AUD по DSM-5 за год | **10,1%** (по DSM-IV — 5,4%) | США, NSDUH, замер 2020 | [`bailey-2025-implications-shift-dsm-alcohol-prevalence`](../sources/bailey-2025-implications-shift-dsm-alcohol-prevalence.md, `cohort`) |
-| AUD за жизнь, 18–21 год | **18,4%** DSM-5, **16,8%** МКБ-11 | Австралия, RADAR | [`slade-2021-dsm-icd-alcohol-criteria-young`](../sources/slade-2021-dsm-icd-alcohol-criteria-young.md, `cohort`) |
-| Накопленная заболеваемость к 42 годам | **58,0%** (52,3–63,8) | Австралия, 1 943 человека, 21→42 | [`kerr-2025-natural-history-dsm-alcohol-late`](../sources/kerr-2025-natural-history-dsm-alcohol-late.md, `cohort`) |
-| Ремиссия за тот же период | **67,0%** (61,1–73,0); стойкие симптомы 11–13% | там же | [`kerr-2025-natural-history-dsm-alcohol-late`](../sources/kerr-2025-natural-history-dsm-alcohol-late.md, `cohort`) |
-| Возраст большинства ремиссий | **29–35 лет** — 43,9% (34,5–53,3) | там же | [`kerr-2025-natural-history-dsm-alcohol-late`](../sources/kerr-2025-natural-history-dsm-alcohol-late.md, `cohort`) |
-| Стойкое расстройство, воздержание, бессимптомное пьянство высокого риска | **34,2% / 16,0% / 21,5%** | США, NESARC-III, 7 785 человек с AUD до прошлого года | [`fan-2019-prevalence-correlates-past-year-recovery`](../sources/fan-2019-prevalence-correlates-past-year-recovery.md, `cohort`) |
+| AUD по DSM-5 за год | **10,1 %** (по DSM-IV — 5,4 %) | США, NSDUH, замер 2020 | [`bailey-2025-implications-shift-dsm-alcohol-prevalence`](../sources/bailey-2025-implications-shift-dsm-alcohol-prevalence.md, `cohort`) |
+| AUD за жизнь, 18–21 год | **18,4 %** DSM-5, **16,8 %** МКБ-11 | Австралия, RADAR | [`slade-2021-dsm-icd-alcohol-criteria-young`](../sources/slade-2021-dsm-icd-alcohol-criteria-young.md, `cohort`) |
+| Накопленная заболеваемость к 42 годам | **58,0 %** (52,3–63,8) | Австралия, 1 943 человека, 21→42 | [`kerr-2025-natural-history-dsm-alcohol-late`](../sources/kerr-2025-natural-history-dsm-alcohol-late.md, `cohort`) |
+| Ремиссия за тот же период | **67,0 %** (61,1–73,0); стойкие симптомы 11–13 % | там же | [`kerr-2025-natural-history-dsm-alcohol-late`](../sources/kerr-2025-natural-history-dsm-alcohol-late.md, `cohort`) |
+| Возраст большинства ремиссий | **29–35 лет** — 43,9 % (34,5–53,3) | там же | [`kerr-2025-natural-history-dsm-alcohol-late`](../sources/kerr-2025-natural-history-dsm-alcohol-late.md, `cohort`) |
+| Стойкое расстройство, воздержание, бессимптомное пьянство высокого риска | **34,2 % / 16,0 % / 21,5 %** | США, NESARC-III, 7 785 человек с AUD до прошлого года | [`fan-2019-prevalence-correlates-past-year-recovery`](../sources/fan-2019-prevalence-correlates-past-year-recovery.md, `cohort`) |
 | Восстановились без лечения | около **четверти** | там же | [`fan-2019-prevalence-correlates-past-year-recovery`](../sources/fan-2019-prevalence-correlates-past-year-recovery.md, `cohort`) |
-| Лечились: среди воздерживающихся / среди пьющих без симптомов | **43,2% / 12,3%** | там же | [`fan-2019-prevalence-correlates-past-year-recovery`](../sources/fan-2019-prevalence-correlates-past-year-recovery.md, `cohort`) |
+| Лечились: среди воздерживающихся / среди пьющих без симптомов | **43,2 % / 12,3 %** | там же | [`fan-2019-prevalence-correlates-past-year-recovery`](../sources/fan-2019-prevalence-correlates-past-year-recovery.md, `cohort`) |
 
 У NESARC-III в записи не указан год замера — это ограничение записи, а не
 свойство данных. Австралийская когорта даёт другую картину, чем американская
@@ -152,14 +153,14 @@ MR (менделевская рандомизация) — оценка прич
 - Другая работа по менделевской рандомизации противоречит сама себе. «Пить»
   снижало риск большого депрессивного расстройства (OR 0,71; 0,54–0,93), а
   частота питья его повышала (1,09; 1,00–1,18; в многофакторной модели 1,13;
-  1,04–1,23). Через индекс ожирения шло 37,5% эффекта частоты
+  1,04–1,23). Через индекс ожирения шло 37,5 % эффекта частоты
   [`feng-2024-risk-major-depressive-increases-increasing`](../sources/feng-2024-risk-major-depressive-increases-increasing.md, `meta`).
   OR — во сколько раз выше шанс события.
 - Umbrella-обзор 88 MR-работ (630 исследований, до 2 433 011 участников) нашёл
   30 «устойчивых» связей, среди них большое депрессивное расстройство, 98
-  вероятных, 15 предположительных и 487 (77%) недостаточных
+  вероятных, 15 предположительных и 487 (77 %) недостаточных
   [`kassaw-2026-mendelian-randomization-evidence-alcohol`](../sources/kassaw-2026-mendelian-randomization-evidence-alcohol.md, `meta`).
-  Числа 30, 98, 15 и 487 — сколько связей в каждой категории, а 77% — их
+  Числа 30, 98, 15 и 487 — сколько связей в каждой категории, а 77 % — их
   доля от всех.
 - В All of Us наблюдательная связь была сильной (OR 3,29 по ПТСР у тяжёлых
   пьющих, OR 8,88 при алкогольном расстройстве), а MR дала ≈ 1,0 для
@@ -199,8 +200,8 @@ MR (менделевская рандомизация) — оценка прич
   ангедония (потеря удовольствия) и суицидальные мысли. Генетических вариантов
   выше порога нет
   [`farre-2020-alcohol-induced-depression-clinical-biological`](../sources/farre-2020-alcohol-induced-depression-clinical-biological.md, `cohort`).
-- 100 покушавшихся против 100 контролей: индуцированная депрессия — у 60%
-  против 35%, независимая — у 13% против 3%. OR 3,73 (1,84–7,58) и 10,38
+- 100 покушавшихся против 100 контролей: индуцированная депрессия — у 60 %
+  против 35 %, независимая — у 13 % против 3 %. OR 3,73 (1,84–7,58) и 10,38
   (2,48–43,49); атрибутивная доля (доля случаев, связанных с фактором) 0,44 и
   0,12
   [`conner-2014-substance-induced-depression-independent`](../sources/conner-2014-substance-induced-depression-independent.md, `case`).
@@ -209,11 +210,11 @@ MR (менделевская рандомизация) — оценка прич
 
 | Где считали | Доля индуцированной депрессии | Источник |
 |---|---|---|
-| Население США, N = 43 093 | **0,26%**; БДР без расстройства употребления — 7,41%, с ним — 5,82% | [`blanco-2012-differences-major-depressive-without-occurring`](../sources/blanco-2012-differences-major-depressive-without-occurring.md, `cohort`) |
-| Люди с расстройством употребления в населении против лечащихся | **< 1%** против **> 25%** за жизнь | [`mchugh-2019-alcohol-depressive`](../sources/mchugh-2019-alcohol-depressive.md, `review`) |
-| 100 стационарных мужчин | **59%** эпизодов индуцированные (PRISM) | [`sapkota-2022-depressive-symptoms-early-alcohol-opioid`](../sources/sapkota-2022-depressive-symptoms-early-alcohol-opioid.md, `cohort`) |
+| Население США, N = 43 093 | **0,26 %**; БДР без расстройства употребления — 7,41 %, с ним — 5,82 % | [`blanco-2012-differences-major-depressive-without-occurring`](../sources/blanco-2012-differences-major-depressive-without-occurring.md, `cohort`) |
+| Люди с расстройством употребления в населении против лечащихся | **< 1 %** против **> 25 %** за жизнь | [`mchugh-2019-alcohol-depressive`](../sources/mchugh-2019-alcohol-depressive.md, `review`) |
+| 100 стационарных мужчин | **59 %** эпизодов индуцированные (PRISM) | [`sapkota-2022-depressive-symptoms-early-alcohol-opioid`](../sources/sapkota-2022-depressive-symptoms-early-alcohol-opioid.md, `cohort`) |
 | 95 пациентов, повтор через год | больше **четверти** «индуцированных» переклассифицированы в независимую депрессию | [`ramsey-2004-discriminating-substance-induced-independent`](../sources/ramsey-2004-discriminating-substance-induced-independent.md, `cohort`) |
-| 2 121 человек, повтор через 3 года | **> 95%** имели независимое БДР; индуцированное «крайне редко» | [`magidson-2013-prospective-substance-induced-independent`](../sources/magidson-2013-prospective-substance-induced-independent.md, `cohort`) |
+| 2 121 человек, повтор через 3 года | **> 95 %** имели независимое БДР; индуцированное «крайне редко» | [`magidson-2013-prospective-substance-induced-independent`](../sources/magidson-2013-prospective-substance-induced-independent.md, `cohort`) |
 
 ### Сколько это длится
 
@@ -222,13 +223,13 @@ MR (менделевская рандомизация) — оценка прич
 
 | Выборка | Что нашли | Что значит | Источник |
 |---|---|---|---|
-| 1 005 человек, еженедельный PHQ-9 | депрессия шла тремя траекториями — низкая 70%, высокая 24%, устойчивая 6%; тревога — 73% / 22% / 5% | проценты — доли участников в каждой траектории, а не доли недель или симптомов | [`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`) |
-| К 4 неделям воздержания | ремиссия у 51 из 102 (50,0%); сохранение ремиссии предсказывало питьё «чтобы справиться с негативным аффектом» (подшкала ≥ 8: чувствительность 86,8%, PPV 73,3%) | чувствительность — доля тех, у кого признак верно предсказал сохранение ремиссии, PPV — доля сохранений среди тех, на кого он указал | [`kurihara-2024-drinking-behavior-patterns-may-associated`](../sources/kurihara-2024-drinking-behavior-patterns-may-associated.md, `cohort`) |
+| 1 005 человек, еженедельный PHQ-9 | депрессия шла тремя траекториями — низкая 70 %, высокая 24 %, устойчивая 6 %; тревога — 73 % / 22 % / 5 % | проценты — доли участников в каждой траектории, а не доли недель или симптомов | [`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`) |
+| К 4 неделям воздержания | ремиссия у 51 из 102 (50,0 %); сохранение ремиссии предсказывало питьё «чтобы справиться с негативным аффектом» (подшкала ≥ 8: чувствительность 86,8 %, PPV 73,3 %) | чувствительность — доля тех, у кого признак верно предсказал сохранение ремиссии, PPV — доля сохранений среди тех, на кого он указал | [`kurihara-2024-drinking-behavior-patterns-may-associated`](../sources/kurihara-2024-drinking-behavior-patterns-may-associated.md, `cohort`) |
 | n = 250, 18 месяцев | индуцированная депрессия предсказывала употребление после выписки (HR 4,7 для алкоголя), независимая — рецидив зависимости у достигших устойчивой ремиссии (HR 2,3) | HR — отношение частот исходов в единицу времени; группы — индуцированная депрессия против независимой | [`samet-2013-independent-substance-induced-major-depressive`](../sources/samet-2013-independent-substance-induced-major-depressive.md, `cohort`) |
-| За 12 месяцев | 88% имели подавленное настроение ≥ 1 недели и 57% — большой эпизод; тип депрессии на старте исход не различал, прошлый независимый эпизод повышал риск | сравнение — независимая депрессия против индуцированной | [`nunes-2006-independent-substance-induced-major-depressive`](../sources/nunes-2006-independent-substance-induced-major-depressive.md, `cohort`) |
+| За 12 месяцев | 88 % имели подавленное настроение ≥ 1 недели и 57 % — большой эпизод; тип депрессии на старте исход не различал, прошлый независимый эпизод повышал риск | сравнение — независимая депрессия против индуцированной | [`nunes-2006-independent-substance-induced-major-depressive`](../sources/nunes-2006-independent-substance-induced-major-depressive.md, `cohort`) |
 
 Формулировки «депрессия проходит за пару недель» и «депрессия проходит за
-месяц» одинаково неверны: у большинства симптомы падают быстро, но у 5–6%
+месяц» одинаково неверны: у большинства симптомы падают быстро, но у 5–6 %
 они держатся весь курс, а у части эпизод оказывается независимым
 [`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`).
 
@@ -277,10 +278,10 @@ MR (менделевская рандомизация) — оценка прич
 
 | Что измерено | Выборка | Числа | Что значит | Источник |
 |---|---|---|---|---|
-| AUD за жизнь, мета-анализ | 15 статей, 15 603 человека | **55,28%** (48,62–61,85) | 55,28% — объединённая распространённость AUD за жизнь | [`silva-2026-prevalence-alcohol-individuals-borderline`](../sources/silva-2026-prevalence-alcohol-individuals-borderline.md, `meta`) |
-| Зависимость и злоупотребление по отдельности | 5 исследований, n = 1 063; 4 исследования, n = 2 516 | зависимость **44,59%** (22,61–67,73), злоупотребление **18,84%** (11,08–28,06) | 44,59% и 18,84% — оценки по разным наборам, поэтому с общей долей не складываются; это не арифметическая ошибка | [`silva-2026-prevalence-alcohol-individuals-borderline`](../sources/silva-2026-prevalence-alcohol-individuals-borderline.md, `meta`) |
-| AUD за 12 месяцев в клинике | 126 пациентов | злоупотребление 22,2%, зависимость 17,5%; любое — 51 человек (40,5%), в описании статьи — 40,1% | в медкартах злоупотребление фиксировали в 3,5 раза реже | [`nabel-2025-unseen-dualities-underdiagnosis-substance`](../sources/nabel-2025-unseen-dualities-underdiagnosis-substance.md, `cohort`) |
-| ПРЛ у лечившихся от расстройства употребления | 1 205 человек | у 172 (14,3%) | 172 — числитель доли, 14,3% посчитана внутри этой выборки | [`wapp-2015-risk-factors-borderline-personality-treatment`](../sources/wapp-2015-risk-factors-borderline-personality-treatment.md, `cohort`) |
+| AUD за жизнь, мета-анализ | 15 статей, 15 603 человека | **55,28 %** (48,62–61,85) | 55,28 % — объединённая распространённость AUD за жизнь | [`silva-2026-prevalence-alcohol-individuals-borderline`](../sources/silva-2026-prevalence-alcohol-individuals-borderline.md, `meta`) |
+| Зависимость и злоупотребление по отдельности | 5 исследований, n = 1 063; 4 исследования, n = 2 516 | зависимость **44,59 %** (22,61–67,73), злоупотребление **18,84 %** (11,08–28,06) | 44,59 % и 18,84 % — оценки по разным наборам, поэтому с общей долей не складываются; это не арифметическая ошибка | [`silva-2026-prevalence-alcohol-individuals-borderline`](../sources/silva-2026-prevalence-alcohol-individuals-borderline.md, `meta`) |
+| AUD за 12 месяцев в клинике | 126 пациентов | злоупотребление 22,2 %, зависимость 17,5 %; любое — 51 человек (40,5 %), в описании статьи — 40,1 % | в медкартах злоупотребление фиксировали в 3,5 раза реже | [`nabel-2025-unseen-dualities-underdiagnosis-substance`](../sources/nabel-2025-unseen-dualities-underdiagnosis-substance.md, `cohort`) |
+| ПРЛ у лечившихся от расстройства употребления | 1 205 человек | у 172 (14,3 %) | 172 — числитель доли, 14,3 % посчитана внутри этой выборки | [`wapp-2015-risk-factors-borderline-personality-treatment`](../sources/wapp-2015-risk-factors-borderline-personality-treatment.md, `cohort`) |
 
 - Эрратум к этой работе правит только раздел о финансировании; ни одно число
   не менялось [`erratum-2026-prevalence-alcohol-use-disorders`](../sources/erratum-2026-prevalence-alcohol-use-disorders.md, `unsure`).
@@ -293,9 +294,9 @@ MR (менделевская рандомизация) — оценка прич
 
 | Что | 290 ПРЛ | 72 других расстройства личности |
 |---|---:|---:|
-| Ремиссии AUD | 64–91% | 80–100% |
-| Рецидивы | 24–63% | 46–70% |
-| Новые случаи | 5–27% | 2–10% |
+| Ремиссии AUD | 64–91 % | 80–100 % |
+| Рецидивы | 24–63 % | 46–70 % |
+| Новые случаи | 5–27 % | 2–10 % |
 
 Суицидальный риск и импульсивность:
 
@@ -304,12 +305,12 @@ MR (менделевская рандомизация) — оценка прич
   [`yen-2021-association-borderline-personality-criteria`](../sources/yen-2021-association-borderline-personality-criteria.md, `cohort`).
   OR — сила связи критериев ПРЛ с попыткой суицида после поправки на
   AUD, расстройства употребления и ПТСР.
-- 424 мужчины с AUD в лечении: попытка за жизнь у 36,6%; выше при жестоком
+- 424 мужчины с AUD в лечении: попытка за жизнь у 36,6 %; выше при жестоком
   обращении в детстве, ПРЛ и высокой импульсивности [`mocambique-2025-hierarchical-associated-factors-lifetime`](../sources/mocambique-2025-hierarchical-associated-factors-lifetime.md, `cohort`).
-  Доля 36,6% — распространённость попыток среди обследованных, а связи с
+  Доля 36,6 % — распространённость попыток среди обследованных, а связи с
   жестоким обращением, ПРЛ и импульсивностью — оценки внутри этой выборки.
 - 79 женщин с ПРЛ, 221 эпизод самоповреждения: алкоголь перед эпизодом в
-  47 случаях (21,96%), хотя бы раз — у 27 участниц; алкоголь связан с
+  47 случаях (21,96 %), хотя бы раз — у 27 участниц; алкоголь связан с
   импульсивностью эпизода (b = 1,16; p = 0,041), но не с болью и не с
   медицинской тяжестью [`nance-2025-alcohol-prior-episodes-nonsuicidal-self`](../sources/nance-2025-alcohol-prior-episodes-nonsuicidal-self.md, `cohort`).
 - 21 человек с ПРЛ + AUD против 17 с ПРЛ без расстройств употребления: у
@@ -335,12 +336,12 @@ MR (менделевская рандомизация) — оценка прич
 
 | Что измерено | Выборка | Числа | Что значит | Источник |
 |---|---|---|---|---|
-| AUD при БАР, мета-анализ | 20 исследований из 12 стран, 32 886 человек (17 923 женщины, 13 963 мужчины) | AUD **29,12%**, зависимость **15,87%**, злоупотребление **18,74%** | объединённые доли по 20 исследованиям из 12 стран, а не сравнение групп | [`pozzolo-2023-alcohol-patients-bipolar`](../sources/pozzolo-2023-alcohol-patients-bipolar.md, `meta`) |
-| Зависимость в амбулаторной выборке | Япония, 2 392 пациента | 5,7% (7,6% у мужчин, 3,1% у женщин) | связана с БАР-I, манией, мужским полом и суицидальными мыслями; связи посчитаны внутри выборки | [`tokumitsu-2024-real-world-clinical-determinants-alcohol`](../sources/tokumitsu-2024-real-world-clinical-determinants-alcohol.md, `cohort`) |
+| AUD при БАР, мета-анализ | 20 исследований из 12 стран, 32 886 человек (17 923 женщины, 13 963 мужчины) | AUD **29,12 %**, зависимость **15,87 %**, злоупотребление **18,74 %** | объединённые доли по 20 исследованиям из 12 стран, а не сравнение групп | [`pozzolo-2023-alcohol-patients-bipolar`](../sources/pozzolo-2023-alcohol-patients-bipolar.md, `meta`) |
+| Зависимость в амбулаторной выборке | Япония, 2 392 пациента | 5,7 % (7,6 % у мужчин, 3,1 % у женщин) | связана с БАР-I, манией, мужским полом и суицидальными мыслями; связи посчитаны внутри выборки | [`tokumitsu-2024-real-world-clinical-determinants-alcohol`](../sources/tokumitsu-2024-real-world-clinical-determinants-alcohol.md, `cohort`) |
 | Впервые возникшая зависимость | Тайвань, 21 791 человек с БАР | у 1 261; отношение заболеваемости (aIRR) 9,20 против общей популяции | aIRR — во сколько раз выше заболеваемость, чем в общей популяции | [`hsu-2023-incidence-risk-factors-alcohol-dependence`](../sources/hsu-2023-incidence-risk-factors-alcohol-dependence.md, `cohort`) |
-| Злоупотребление за жизнь | 376 впервые диагностированных БАР против 200 контролей | любым веществом 43%, алкоголь 19%, наркотики 38%; мужской пол OR 2,86 (1,82–4,55) | проценты — доли группы БАР, OR — шанс у мужчин против женщин | [`stanislaus-2026-lifetime-comorbid-substance-misuse`](../sources/stanislaus-2026-lifetime-comorbid-substance-misuse.md, `cohort`) |
-| Попытки суицида | 29 исследований, 31 294 человека | 6 308 (20,1%); pooled OR 1,96 (1,56–2,47) при сопутствующем расстройстве употребления | pooled OR — шанс попытки при сопутствующем расстройстве против его отсутствия | [`carra-2014-attempted-suicide-people-occurring-bipolar`](../sources/carra-2014-attempted-suicide-people-occurring-bipolar.md, `meta`) |
-| AUD и попытка суицида | NESARC, 43 093 человека; из 1 643 с БАР | 54% имели AUD за жизнь; aOR 2,25 (1,61–3,14) | aOR — связь AUD с попыткой у людей с БАР, а не разница долей | [`oquendo-2010-increased-risk-suicidal-behavior-comorbid`](../sources/oquendo-2010-increased-risk-suicidal-behavior-comorbid.md, `cohort`) |
+| Злоупотребление за жизнь | 376 впервые диагностированных БАР против 200 контролей | любым веществом 43 %, алкоголь 19 %, наркотики 38 %; мужской пол OR 2,86 (1,82–4,55) | проценты — доли группы БАР, OR — шанс у мужчин против женщин | [`stanislaus-2026-lifetime-comorbid-substance-misuse`](../sources/stanislaus-2026-lifetime-comorbid-substance-misuse.md, `cohort`) |
+| Попытки суицида | 29 исследований, 31 294 человека | 6 308 (20,1 %); объединённое OR 1,96 (1,56–2,47) при сопутствующем расстройстве употребления | объединённое OR — шанс попытки при сопутствующем расстройстве против его отсутствия | [`carra-2014-attempted-suicide-people-occurring-bipolar`](../sources/carra-2014-attempted-suicide-people-occurring-bipolar.md, `meta`) |
+| AUD и попытка суицида | NESARC, 43 093 человека; из 1 643 с БАР | 54 % имели AUD за жизнь; aOR 2,25 (1,61–3,14) | aOR — связь AUD с попыткой у людей с БАР, а не разница долей | [`oquendo-2010-increased-risk-suicidal-behavior-comorbid`](../sources/oquendo-2010-increased-risk-suicidal-behavior-comorbid.md, `cohort`) |
 | Суицидальные мысли | 565 БАР-I, 162 БАР-II, 61 NOS | — | нарушения из-за алкоголя и веществ предсказывали рост мыслей на следующем замере | [`smith-2025-alcohol-substance-differentially-impact`](../sources/smith-2025-alcohol-substance-differentially-impact.md, `cohort`) |
 
 - БАР + AUD против БАР: больше аддиктологической помощи и назначений
@@ -371,7 +372,7 @@ MR (менделевская рандомизация) — оценка прич
   тяжёлого постоянного питья; диагноз и лечение часто запаздывают до
   драматических симптомов [`jesse-2017-alcohol-withdrawal-syndrome-mechanisms`](../sources/jesse-2017-alcohol-withdrawal-syndrome-mechanisms.md, `review`).
 - Судороги отмены возникают обычно через 6–48 часов после прекращения питья;
-  алкоголь — крупный провокатор эпилептического статуса (9–25% случаев);
+  алкоголь — крупный провокатор эпилептического статуса (9–25 % случаев);
   бензодиазепины и антиконвульсанты снижают риск судорог, антипсихотики его
   повышают; лоразепам эффективен, фенитоин — нет [`hillbom-2003-seizures-alcohol-dependent-patients`](../sources/hillbom-2003-seizures-alcohol-dependent-patients.md, `review`).
   Сроки 6–48 часов относятся к судорогам отмены, а снижение и повышение
@@ -394,12 +395,12 @@ MR (менделевская рандомизация) — оценка прич
 
 | Что измерено | Число | Источник |
 |---|---|---|
-| 1 648 зависимых: делирий и/или судороги когда-либо | **211 (12,8%)**; больше эпизодов отмены и больше выпитого за сутки | [`schuckit-1995-histories-withdrawal-convulsions-delirium`](../sources/schuckit-1995-histories-withdrawal-convulsions-delirium.md, `cohort`) |
-| Фоновая фраза обзора: отмену переживает примерно половина, у 20% тяжёлая | **без ссылки** — не измерение этой работы; частота делирия выросла с 2 671,8 до 3 405,6 на миллион госпитализаций (2010–2019) | [`laswi-2022-trends-alcohol-withdrawal-delirium-last`](../sources/laswi-2022-trends-alcohol-withdrawal-delirium-last.md, `cohort`) |
-| 98 мужчин с отменой | лёгкая **59%**, средняя **34%**, тяжёлая **7%**; судороги 14%, ОРИТ 4% | [`salehi-2026-clinical-characteristics-outcomes-adult`](../sources/salehi-2026-clinical-characteristics-outcomes-adult.md, `cohort`) |
-| 49 125 госпитализаций с отменой (2018–2022) | умерли **менее 1%**, в ОРИТ 11%, на ИВЛ (искусственной вентиляции лёгких) 2% | [`desai-2024-attributes-outcomes-hospitalized-patients`](../sources/desai-2024-attributes-outcomes-hospitalized-patients.md, `cohort`) |
-| 199 человек после судорог отмены | рецидив **11%**, медиана 470,5 дня; смертность **2,9% в год** — в 13 раз выше населения | [`sansone-2024-long-term-outcome-alcohol-withdrawal`](../sources/sansone-2024-long-term-outcome-alcohol-withdrawal.md, `cohort`) |
-| 36 287 человек, Норвегия, 2009–2015 | годовая смертность: делирий **8,0%**, отмена **5,0%**, зависимость **3,6%**; SMR 9,8 / 7,8 / 7,0; от внешних причин 26,9 (21,7–33,4) | [`bramness-2023-mortality-alcohol-related-morbidity-patients`](../sources/bramness-2023-mortality-alcohol-related-morbidity-patients.md, `cohort`) |
+| 1 648 зависимых: делирий и/или судороги когда-либо | **211 (12,8 %)**; больше эпизодов отмены и больше выпитого за сутки | [`schuckit-1995-histories-withdrawal-convulsions-delirium`](../sources/schuckit-1995-histories-withdrawal-convulsions-delirium.md, `cohort`) |
+| Фоновая фраза обзора: отмену переживает примерно половина, у 20 % тяжёлая | **без ссылки** — не измерение этой работы; частота делирия выросла с 2 671,8 до 3 405,6 на миллион госпитализаций (2010–2019) | [`laswi-2022-trends-alcohol-withdrawal-delirium-last`](../sources/laswi-2022-trends-alcohol-withdrawal-delirium-last.md, `cohort`) |
+| 98 мужчин с отменой | лёгкая **59 %**, средняя **34 %**, тяжёлая **7 %**; судороги 14 %, ОРИТ 4 % | [`salehi-2026-clinical-characteristics-outcomes-adult`](../sources/salehi-2026-clinical-characteristics-outcomes-adult.md, `cohort`) |
+| 49 125 госпитализаций с отменой (2018–2022) | умерли **менее 1 %**, в ОРИТ 11 %, на ИВЛ (искусственной вентиляции лёгких) 2 % | [`desai-2024-attributes-outcomes-hospitalized-patients`](../sources/desai-2024-attributes-outcomes-hospitalized-patients.md, `cohort`) |
+| 199 человек после судорог отмены | рецидив **11 %**, медиана 470,5 дня; смертность **2,9 % в год** — в 13 раз выше населения | [`sansone-2024-long-term-outcome-alcohol-withdrawal`](../sources/sansone-2024-long-term-outcome-alcohol-withdrawal.md, `cohort`) |
+| 36 287 человек, Норвегия, 2009–2015 | годовая смертность: делирий **8,0 %**, отмена **5,0 %**, зависимость **3,6 %**; SMR 9,8 / 7,8 / 7,0; от внешних причин 26,9 (21,7–33,4) | [`bramness-2023-mortality-alcohol-related-morbidity-patients`](../sources/bramness-2023-mortality-alcohol-related-morbidity-patients.md, `cohort`) |
 
 ```chart
 type: bar
@@ -417,9 +418,9 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 | Мета-анализ | 15 исследований | прежний делирий предсказывал новый (OR 2,58; 1,41–4,7), прежние судороги — новые (OR 2,8; 1,09–7,19); ниже были тромбоциты (разница средних, MD, −45,64/мм³) и калий (MD −0,26 мэкв/л); пол и болезни печени не предсказывали | [`goodson-2014-predictors-severe-alcohol-withdrawal-syndrome`](../sources/goodson-2014-predictors-severe-alcohol-withdrawal-syndrome.md, `meta`) |
 | 284 госпитализированных | — | возраст 60 лет и старше повышал шанс делирия (aOR 4,7; 1,5–15,0); сравнение — с пациентами младше этого возраста | [`kraemer-1997-impact-age-severity-course-complications`](../sources/kraemer-1997-impact-age-severity-course-complications.md, `cohort`) |
 | 147 эпизодов с делирием против 156 без | — | 1–2 судороги — OR 2,2 (1,2–3,8), 3 и больше — OR 2,6 (1,04–6,8); систолическое артериальное давление (САД) выше 150 — OR 1,9; температура выше 38 °C — OR 1,9; AUC модели 0,679 | [`monte-2009-risk-factors-delirium-tremens-patients`](../sources/monte-2009-risk-factors-delirium-tremens-patients.md, `cohort`) |
-| 97 пациентов с судорогами отмены | — | делирий развился у 34 (35,1%); предикторы — низкие тромбоциты и высокий гомоцистеин; это связи внутри выборки | [`kim-2015-clinical-predictors-delirium-tremens-patients`](../sources/kim-2015-clinical-predictors-delirium-tremens-patients.md, `cohort`) |
+| 97 пациентов с судорогами отмены | — | делирий развился у 34 (35,1 %); предикторы — низкие тромбоциты и высокий гомоцистеин; это связи внутри выборки | [`kim-2015-clinical-predictors-delirium-tremens-patients`](../sources/kim-2015-clinical-predictors-delirium-tremens-patients.md, `cohort`) |
 | 394 пациента | — | шанс тяжёлой отмены — OR 5,4 при поступлении по скорой, 3,5 при прежнем делирии, 2,2 при жёсткой печени (на границе значимости); это оценки связи, а не разница долей | [`zellner-2025-emergency-admission-previous-delirium-tremens`](../sources/zellner-2025-emergency-admission-previous-delirium-tremens.md, `cohort`) |
-| 779 госпитализированных | — | суицидальные действия за 2 года у 90 (11,5%); тяжёлая отмена в анамнезе предсказывала их сильнее прежней попытки — aHR 2,38 (1,38–4,10) против 1,84 (1,14–1,96); жизнь в одиночку 0,47 | [`vansteene-2026-severe-alcohol-withdrawal-symptoms-risk`](../sources/vansteene-2026-severe-alcohol-withdrawal-symptoms-risk.md, `cohort`) |
+| 779 госпитализированных | — | суицидальные действия за 2 года у 90 (11,5 %); тяжёлая отмена в анамнезе предсказывала их сильнее прежней попытки — aHR 2,38 (1,38–4,10) против 1,84 (1,14–1,96); жизнь в одиночку 0,47 | [`vansteene-2026-severe-alcohol-withdrawal-symptoms-risk`](../sources/vansteene-2026-severe-alcohol-withdrawal-symptoms-risk.md, `cohort`) |
 
 ### Русскоязычные данные
 
@@ -431,29 +432,28 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   значимы гипонатриемия, тромбоцитопения и тахикардия; это специализированная
   выборка, а не популяция [`utkin-2021-clinical-metabolic-predictors-delirium-tremens`](../sources/utkin-2021-clinical-metabolic-predictors-delirium-tremens.md, `cohort`).
 - 14-дневное лечение отмены, HARS ежедневно: препараты ускоряли исчезновение
-  отдельных пунктов тревоги на 25–50%, но ни один не изменил самоопросник
+  отдельных пунктов тревоги на 25–50 %, но ни один не изменил самоопросник
   ZSRAS [`volchegorskii-2021-oxypyridine-succinic-acid-derivatives`](../sources/volchegorskii-2021-oxypyridine-succinic-acid-derivatives.md, `rct`).
 
 ## Сон и тревога
 
-Сон — одна из главных причин, по которым люди начинают пить регулярно, и одна
-из первых функций, которые алкоголь ломает. Тревога идёт по тому же кругу.
-Главное: алкоголь ухудшает сон, а бессонница и тревога связаны с продолжением
-питья.
+Сон и питьё связаны, но «сон — причина» из этих данных не следует: наблюдения
+показывают связь, а не её направление. Алкоголь ухудшает сон, а бессонница и
+тревога связаны с продолжением питья.
 
 - Мета-анализ 27 исследований: алкоголь задерживает и сокращает REM уже при
   малой дозе (≤ 0,50 г/кг, около двух порций), с дозой хуже; засыпание
   сокращалось только при высокой дозе (≥ 0,85 г/кг, около пяти порций)
   [`gardiner-2025-alcohol-subsequent-sleep-healthy-adults`](../sources/gardiner-2025-alcohol-subsequent-sleep-healthy-adults.md, `meta`).
 - 11 когорт: обычное питьё связано с ростом расстройств сна, OR 1,37
-  (1,22–1,54); тяжёлое — нет, OR 1,22 (0,94–1,60), I² 81,1%; что алкоголь
+  (1,22–1,54); тяжёлое — нет, OR 1,22 (0,94–1,60), I² 81,1 %; что алкоголь
   улучшает сон, не показано [`hu-2020-alcohol-consumption-incidence-sleep-cohort`](../sources/hu-2020-alcohol-consumption-incidence-sleep-cohort.md, `meta`).
   OR — связи обычного и тяжёлого питья с расстройствами сна в
   мета-анализе когорт; I² — неоднородность между ними.
-- 1 121 подросток 15–18 лет: 8,6% (96) за месяц пили алкоголь или каннабис как
-  снотворное; за 6 месяцев доля выросла с 6,3% до 9,5%
+- 1 121 подросток 15–18 лет: 8,6 % (96) за месяц пили алкоголь или каннабис как
+  снотворное; за 6 месяцев доля выросла с 6,3 % до 9,5 %
   [`sancho-domingo-2025-alcohol-cannabis-sleep-aids`](../sources/sancho-domingo-2025-alcohol-cannabis-sleep-aids.md, `cohort`).
-  Доля 8,6% — за месяц, а 6,3% и 9,5% — та же доля в начале и конце
+  Доля 8,6 % — за месяц, а 6,3 % и 9,5 % — та же доля в начале и конце
   полугодия.
 - Обзор 22 исследований (6 152 человека): похмелье связано с ростом
   негативного аффекта — тревоги, стресса, депрессии; избегающее совладание и
@@ -469,15 +469,15 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   6-й ночи эффект исчез; после 6 ночей предлечения участники чаще сами наливали
   себе алкоголь (n = 24) [`roehrs-2018-insomnia-path-alcoholism-tolerance-development`](../sources/roehrs-2018-insomnia-path-alcoholism-tolerance-development.md, `unsure`). Это лабораторный эксперимент с
   рандомизацией дозы, а не клиническое РКИ, поэтому уровень — `unsure`.
-- 14,3% из 1 533 женщин-ветеранов пили алкоголь как снотворное; бессонница
+- 14,3 % из 1 533 женщин-ветеранов пили алкоголь как снотворное; бессонница
   повышала шанс этого (OR 1,03; 1,01–1,06), ПТСР — сильнее (OR 2,11;
   1,49–2,97), а такое питьё было связано с ежедневным употреблением
   (OR 8,46; 4,00–17,87) [`schweizer-2019-alcohol-sleep-aid-unhealthy-drinking`](../sources/schweizer-2019-alcohol-sleep-aid-unhealthy-drinking.md, `cohort`).
   OR — связи бессонницы, ПТСР и ежедневного питья с использованием
   алкоголя как снотворного в поперечном опросе.
-- Бессонница у зависимых встречается в диапазоне 36–91%; в 12 РКИ — у 59,8%
-  (58,1–61,4) из 3 508; за 6 месяцев индекс бессонницы снизился на 26% на
-  плацебо и на 45% на акампросате [`perney-2018-insomnia-alcohol-dependent-patients-prevalence`](../sources/perney-2018-insomnia-alcohol-dependent-patients-prevalence.md, `meta`).
+- Бессонница у зависимых встречается в диапазоне 36–91 %; в 12 РКИ — у 59,8 %
+  (58,1–61,4) из 3 508; за 6 месяцев индекс бессонницы снизился на 26 % на
+  плацебо и на 45 % на акампросате [`perney-2018-insomnia-alcohol-dependent-patients-prevalence`](../sources/perney-2018-insomnia-alcohol-dependent-patients-prevalence.md, `meta`).
 - Пост-острая отмена (состояние после острой фазы отмены; 27 исследований): в основном негативный аффект —
   тревога, дисфория (подавленность и раздражение), ангедония, нарушения сна, — который может держаться
   4–6 месяцев и дольше и связан с возвратом к питью [`bahji-2022-neurobiology-symptomatology-post-acute-alcohol`](../sources/bahji-2022-neurobiology-symptomatology-post-acute-alcohol.md, `review`).
@@ -489,9 +489,9 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   Это сводка продольных исследований с разным направлением связи;
   часть выборок удобные или клинические, одно — репрезентативное для США.
 - Тревога после прекращения тоже идёт траекториями, а не прямой: у 1 005
-  человек 73% / 22% / 5% по уровню тревоги, у большинства она падала до низкой
-  ко 2-й неделе, 5% оставались высокими весь курс [`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`).
-  Доли 73% / 22% / 5% — участники по уровню тревоги, а не баллы
+  человек 73 % / 22 % / 5 % по уровню тревоги, у большинства она падала до низкой
+  ко 2-й неделе, 5 % оставались высокими весь курс [`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`).
+  Доли 73 % / 22 % / 5 % — участники по уровню тревоги, а не баллы
   шкалы.
 - «Алкоголь-индуцированное тревожное расстройство» (6C40.71): тревога во время
   или вскоре после опьянения либо отмены, выраженнее обычной для человека; не
@@ -523,20 +523,19 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   предварительной абстиненции (воздержания) (взвешенная разница средних, WMD, −2,0; −3,52…−0,48) [`murphy-2022-extended-release-naltrexone-alcohol`](../sources/murphy-2022-extended-release-naltrexone-alcohol.md, `meta`).
   Это разница в днях питья и тяжёлого питья в месяц по РКИ; отдельная
   оценка — для группы без предварительной абстиненции.
-- 22 РКИ (2 649 против 2 587): возврат к любому питью на 6 месяцев RR 0,83
-  (0,78–0,89) — это акампросат; налтрексон в той же работе: 27 РКИ
-  (2 253 против 1 946), возврат к питью около 3 месяцев RR 0,92 (0,86–1,00)
+- 27 РКИ (2 253 против 1 946): возврат к питью около 3 месяцев RR 0,92
+  (0,86–1,00) — налтрексон; акампросат в той же работе — ниже, в его разделе
   [`donoghue-2015-efficacy-acamprosate-naltrexone-treatment`](../sources/donoghue-2015-efficacy-acamprosate-naltrexone-treatment.md, `meta`).
 - 64 РКИ: акампросат сильнее удерживает трезвость, налтрексон сильнее снижает
   тяжёлое питьё и тягу [`maisel-2013-naltrexone-acamprosate-treating-alcohol-when`](../sources/maisel-2013-naltrexone-acamprosate-treating-alcohol-when.md, `meta`).
 - Сетевой мета-анализ 32 РКИ (6 036, неабстинентные): налмефен SMD −0,19
   (−0,29…−0,10), топирамат −0,77 (−1,12…−0,42), баклофен −1,00
   (−1,80…−0,19), а налтрексон и акампросат без эффекта; риск неполных данных
-  в 26 из 32 работ (81%) [`palpacuer-2018-pharmacologically-drinking-treatment`](../sources/palpacuer-2018-pharmacologically-drinking-treatment.md, `meta`).
+  в 26 из 32 работ (81 %) [`palpacuer-2018-pharmacologically-drinking-treatment`](../sources/palpacuer-2018-pharmacologically-drinking-treatment.md, `meta`).
 - Инструкция: «не является аверсивной терапией и не вызывает
   дисульфирам-подобной реакции при приёме этанола»; в разделе клинических
-  испытаний — 104 пациента: воздержание 51% против 23%, рецидив 31% против
-  60%; безопасность у 865, включая психиатрические сопутствующие состояния
+  испытаний — 104 пациента: воздержание 51 % против 23 %, рецидив 31 % против
+  60 %; безопасность у 865, включая психиатрические сопутствующие состояния
   [`dailymed-naltrexone-alcohol-2026-09`](../sources/dailymed-naltrexone-alcohol-2026-09.md, `review`).
   Это доли воздержания и рецидива в двух группах раздела клинических
   испытаний инструкции.
@@ -549,6 +548,9 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 Главное: акампросат помогает удерживать воздержание, но результаты расходятся:
 мета-анализы видят эффект, COMBINE — нет.
 
+- 22 РКИ (2 649 против 2 587): возврат к любому питью на 6 месяцев RR 0,83
+  (0,78–0,89) — акампросат; налтрексон в той же работе — в его разделе
+  [`donoghue-2015-efficacy-acamprosate-naltrexone-treatment`](../sources/donoghue-2015-efficacy-acamprosate-naltrexone-treatment.md, `meta`).
 - 24 РКИ, 6 915 человек: любой приём алкоголя RR 0,86 (0,81–0,91), NNT 9,09
   (6,66–14,28), накопленная абстиненция MD 10,94 (5,08–16,81), диарея RD 0,11
   (0,09–0,13) [`rosner-2010-acamprosate-alcohol-dependence`](../sources/rosner-2010-acamprosate-alcohol-dependence.md, `meta`).
@@ -563,7 +565,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   избыток побочных эффектов.
 - **Расхождение:** COMBINE, 1 383 человека — акампросат не дал эффекта ни сам,
   ни в комбинациях; налтрексон снижал риск тяжёлого дня HR 0,72
-  (97,5% ДИ 0,53–0,98), процент дней воздержания 80,6 / 79,2 / 77,1 против
+  (97,5 % ДИ 0,53–0,98), процент дней воздержания 80,6 / 79,2 / 77,1 против
   75,1 [`anton-2006-combined-pharmacotherapies-behavioral`](../sources/anton-2006-combined-pharmacotherapies-behavioral.md, `rct`).
 - Инструкция: показание — поддержание воздержания у уже абстинентных;
   эффективность не показана у не прошедших детоксикацию и не достигших
@@ -585,7 +587,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 
 - 22 исследования: общий g 0,58 (0,35–0,82); значимо только в открытых
   (g 0,70; 0,46–0,93), в слепых — нет; против налтрексона g 0,77
-  (0,52–1,02); 89% мужчин [`skinner-2014-disulfiram-efficacy-treatment-alcohol`](../sources/skinner-2014-disulfiram-efficacy-treatment-alcohol.md, `meta`).
+  (0,52–1,02); 89 % мужчин [`skinner-2014-disulfiram-efficacy-treatment-alcohol`](../sources/skinner-2014-disulfiram-efficacy-treatment-alcohol.md, `meta`).
 - 11 РКИ, 1 527 человек: значимый эффект в 6 исследованиях, в основном
   коротких; на 12 месяцах — лишь 3 [`jorgensen-2011-efficacy-disulfiram-treatment-alcohol`](../sources/jorgensen-2011-efficacy-disulfiram-treatment-alcohol.md, `review`).
   Это счёт исследований со значимым эффектом дисульфирама, а не
@@ -620,7 +622,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 Главное: психосоциальные вмешательства повышают шанс воздержания, а на частоту
 и количество питья влияют слабо.
 
-- 13 исследований в мета-части, 2 575 человек, 71,5% мужчин: воздержание
+- 13 исследований в мета-части, 2 575 человек, 71,5 % мужчин: воздержание
   RR 1,28 (1,07–1,53), NNT 9; на частоту и количество питья не влияет
   (g −0,10) [`ghosh-2024-effectiveness-psychosocial-interventions`](../sources/ghosh-2024-effectiveness-psychosocial-interventions.md, `meta`).
   RR — воздержание, NNT — число пролеченных на один исход, g — эффект
@@ -631,8 +633,8 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 - КПТ против «специфической» терапии не превосходит — разницы нет ни по
   частоте, ни по количеству на поздних точках [`magill-2019-cognitive-behavioral-therapy-alcohol-other`](../sources/magill-2019-cognitive-behavioral-therapy-alcohol-other.md, `meta`).
 - Препарат + психосоциальное вмешательство против одного психосоциального:
-  21 РКИ, 4 746 человек; тяжёло пьющих абсолютная разница (AD) −10% (−18…−2), RR 0,86 (0,76–0,97),
-  умеренная достоверность; непрерывное воздержание +5% (1–11), RR 1,17
+  21 РКИ, 4 746 человек; тяжёло пьющих абсолютная разница (AD) −10 % (−18…−2), RR 0,86 (0,76–0,97),
+  умеренная достоверность; непрерывное воздержание +5 % (1–11), RR 1,17
   (1,02–1,34), низкая [`minozzi-2025-combined-pharmacological-psychosocial`](../sources/minozzi-2025-combined-pharmacological-psychosocial.md, `meta`).
 - Цели лечения: 22 исследования (5 РКИ), 4 204 человека — в РКИ
   контролируемое питьё против абстиненции OR 1,32 (0,51–3,39), в
@@ -654,7 +656,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   различий нет; внутри группы миртазапина депрессия снижалась со 2-й недели
   [`cornelius-2016-mirtazapine-comorbid-major-depression`](../sources/cornelius-2016-mirtazapine-comorbid-major-depression.md, `rct`).
 - Кетамин + налтрексон против кетамина и против мидазолама: 65
-  рандомизированы, 58 получили; ремиссия депрессии больше 80% **во всех
+  рандомизированы, 58 получили; ремиссия депрессии больше 80 % **во всех
   группах**, различий по депрессии и алкоголю нет, антидепрессивный эффект
   кетамина держался дольше [`yoon-2025-antidepressant-efficacy-ketamine-plus-naltrexone`](../sources/yoon-2025-antidepressant-efficacy-ketamine-plus-naltrexone.md, `rct`).
 - REGASSA, 540 из 945: после лечения депрессии распределение AUDIT **не
@@ -674,7 +676,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 - РКИ, 30 человек: динамическая децентрированная психотерапия против обычного
   лечения в общине, год — улучшение парасуицида, злоупотребления алкоголем,
   потребности в институциональной помощи, депрессии и симптомов ПРЛ;
-  удержание 67–73%; величин эффекта в кратком описании статьи нет [`gregory-2008-psychodynamic-psychotherapy-occurring`](../sources/gregory-2008-psychodynamic-psychotherapy-occurring.md, `rct`).
+  удержание 67–73 %; величин эффекта в кратком описании статьи нет [`gregory-2008-psychodynamic-psychotherapy-occurring`](../sources/gregory-2008-psychodynamic-psychotherapy-occurring.md, `rct`).
 - РКИ выполнимости, 46 человек: терапия на основе ментализации (MBT) + лечение расстройства употребления
   против только лечения, 18 месяцев — **ни по одному исходу различий нет**;
   попыток суицида 0 против 4 (p = 0,06) [`philips-2018-mentalization-based-treatment-concurrent`](../sources/philips-2018-mentalization-based-treatment-concurrent.md, `rct`).
@@ -702,9 +704,9 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 
 | Испытание | Выборка | Что показало | Источник |
 |---|---|---|---|
-| Акампросат | 33 человека, 23 (69,7%) завершили | по питью разницы нет; post-hoc: тяжесть употребления по шкале общего клинического впечатления (CGI) на 7–8 неделе ниже | [`tolliver-2012-double-blind-placebo-clinical-acamprosate`](../sources/tolliver-2012-double-blind-placebo-clinical-acamprosate.md, `rct`) |
+| Акампросат | 33 человека, 23 (69,7 %) завершили | по питью разницы нет; post-hoc: тяжесть употребления по шкале общего клинического впечатления (CGI) на 7–8 неделе ниже | [`tolliver-2012-double-blind-placebo-clinical-acamprosate`](../sources/tolliver-2012-double-blind-placebo-clinical-acamprosate.md, `rct`) |
 | Кветиапин | 90 человек | по напиткам и настроению разницы нет; вес +2,9 lb (фунта) против −2,0 на 6 неделе (p = 0,03), акатизия +0,40 против −0,52 (p = 0,04) | [`brown-2014-double-blind-placebo-quetiapine-patients`](../sources/brown-2014-double-blind-placebo-quetiapine-patients.md, `rct`) |
-| Топирамат | 12 человек | завершили 2/5 (40%) против 5/7 (71%), меньше улучшения, плохая переносимость, набор провален | [`sylvia-2016-placebo-proof-concept-adjunctive-topiramate`](../sources/sylvia-2016-placebo-proof-concept-adjunctive-topiramate.md, `rct`) |
+| Топирамат | 12 человек | завершили 2/5 (40 %) против 5/7 (71 %), меньше улучшения, плохая переносимость, набор провален | [`sylvia-2016-placebo-proof-concept-adjunctive-topiramate`](../sources/sylvia-2016-placebo-proof-concept-adjunctive-topiramate.md, `rct`) |
 | Интегрированная групповая терапия | 62 человека (31/31) | меньше дней употребления во время лечения и наблюдения, но больше депрессивных и маниакальных симптомов | [`weiss-2007-integrated-group-therapy-group-drug`](../sources/weiss-2007-integrated-group-therapy-group-drug.md, `rct`) |
 | NAC в кроссовере | 54 включено, 49 в анализе | доля дней тяжёлого питья (%HDD) 31,86 против 40,94 (p = 0,015; SMD 0,33), депрессия без разницы | [`prisciandaro-2026-glutamate-gaba-targeted-drugs-occurring`](../sources/prisciandaro-2026-glutamate-gaba-targeted-drugs-occurring.md, `rct`) |
 
@@ -721,19 +723,19 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   (выраженная расторможенность); нарушение памяти 53/100, 8 убийств и
   12 смертей [`menkes-2014-interaction-antidepressants-alcohol-signal`](../sources/menkes-2014-interaction-antidepressants-alcohol-signal.md, `case`).
 - Антипсихотики: синдром Вернике–Корсакова (WKS) 1 149 и алкогольная деменция 2 432; препараты покупали
-  35,9% и 38,5%; скорректированная смертность ниже у пользователей — HR 0,85
+  35,9 % и 38,5 %; скорректированная смертность ниже у пользователей — HR 0,85
   (0,72–0,99) и 0,73 (0,65–0,81) [`palm-2023-antipsychotic-mortality-persons-alcohol-related`](../sources/palm-2023-antipsychotic-mortality-persons-alcohol-related.md, `cohort`).
   HR сравнивает пользователей антипсихотиков с теми, кто их не
   принимал.
 - Бензодиазепины и опиоиды, смертность: 399 230 смертей с опиоидами за
-  1999–2017; бензодиазепины 8,7% → 21,0%, алкоголь 12,4% → 14,7%; связь с
+  1999–2017; бензодиазепины 8,7 % → 21,0 %, алкоголь 12,4 % → 14,7 %; связь с
   распространённостью запойного пьянства по штатам r = 0,34 (P = 0,02)
   [`tori-2020-alcohol-benzodiazepine-involvement-opioid`](../sources/tori-2020-alcohol-benzodiazepine-involvement-opioid.md, `cohort`).
 - Бензодиазепины: 118 208 смертей от передозировки 2000–2019; опиоиды
-  сопутствовали в 83,5%; 9% не содержали опиоидов, кокаина, стимуляторов,
-  барбитуратов или алкоголя; суицид 8,5% против 36,2%; смертность 0,46 → 3,55
+  сопутствовали в 83,5 %; 9 % не содержали опиоидов, кокаина, стимуляторов,
+  барбитуратов или алкоголя; суицид 8,5 % против 36,2 %; смертность 0,46 → 3,55
   (2017) → 2,96 (2019) на 100 тыс. [`kleinman-2022-benzodiazepine-involved-overdose-deaths-usa`](../sources/kleinman-2022-benzodiazepine-involved-overdose-deaths-usa.md, `cohort`).
-- Опиоиды: 1 848 пациентов на хронической опиоидной терапии — 12–13%
+- Опиоиды: 1 848 пациентов на хронической опиоидной терапии — 12–13 %
   сообщали об алкоголе в течение 2 часов после приёма опиоида, одинаково при
   наличии и отсутствии расстройства употребления (SUD) в анамнезе [`saunders-2012-concurrent-alcohol-sedatives-persons`](../sources/saunders-2012-concurrent-alcohol-sedatives-persons.md, `cohort`).
 - Опиоиды: сочетанное употребление алкоголя и опиоидов — aOR 1,61
@@ -745,8 +747,8 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   40 лет падение систолического больше при том же уровне ацетальдегида
   [`beyeler-1985-disulfiram-alcohol-reaction-factors`](../sources/beyeler-1985-disulfiram-alcohol-reaction-factors.md, `case`).
 - Дисульфирам-алкогольная реакция: 79 пациентов приёмного отделения —
-  «вероятно/возможно» 54,4%, «сомнительно/нет» 45,6%; не распознана или
-  распознана с задержкой в 44,2%; один умер; согласие оценщиков κ 0,71
+  «вероятно/возможно» 54,4 %, «сомнительно/нет» 45,6 %; не распознана или
+  распознана с задержкой в 44,2 %; один умер; согласие оценщиков κ 0,71
   (0,64–0,79) [`segher-2020-recognition-disulfiram-ethanol-reaction`](../sources/segher-2020-recognition-disulfiram-ethanol-reaction.md, `cohort`).
 - Русскоязычный обзор: у бензодиазепинов — повышение абсорбции диазепама и
   снижение метаболизма, угнетение ЦНС, амнезия, агрессия; у трициклических
@@ -780,8 +782,8 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 | Депрессия, осложнённая алкоголизмом | 89 пациентов | тяжелее, чаще тревожно-меланхолическая, с худшим исходом и склонностью к затяжному течению; это описание 89 пациентов, связи — внутри выборки | [`ivanets-2017-clinical-characteristics-depression-patients`](../sources/ivanets-2017-clinical-characteristics-depression-patients.md, `cohort`) |
 | Сочетание зависимости и аффективного расстройства | 95 пациентов (74 с зависимостью, 21 с зависимостью и аффективным расстройством) | при сочетании выше риск суицидального поведения, больше госпитализаций, выше тревога | [`galkin-2020-clinical-electrophysiological-parameters`](../sources/galkin-2020-clinical-electrophysiological-parameters.md, `cohort`) |
 | Пять СИОЗС | 175 пациентов | депрессия снижалась на 7-й день у флувоксамина, на 14-й у сертралина, пароксетина и циталопрама, на 30-й у флуоксетина; частые эффекты — бессонница и тревога | [`vinnikova-2021-fluvoxamine-treatment-depressive-alcohol`](../sources/vinnikova-2021-fluvoxamine-treatment-depressive-alcohol.md, `rct`) |
-| Налтрексон и вариант гена | 100 русскоязычных пациентов славянского происхождения, 180 дней | у носителей 9R/10R (варианта гена дофаминового транспортёра SLC6A3) ремиссия 153,7 ± 33,1 дня (p = 0,047), завершение 81,8% (p = 0,048), шкала тяжести зависимости (PACS) −7,3 ± 2,1 (p < 0,001); рецидив OR 0,49 (0,24–0,99; p = 0,048); генотипы 63/33/4 | [`miroshkin-2025-slc6a3-vntr-naltrexone`](../sources/miroshkin-2025-slc6a3-vntr-naltrexone.md, `cohort`) |
-| ПРЛ и алкогольная зависимость | 66 человек (52 мужчины, 14 женщин), группы 24/42 | возраст 29,3 ± 2,1; 1-я стадия 2,9 ± 2,6 против 4,5 ± 3,2 года; изменённые формы опьянения 45,8% против 19,0%; тяжёлая отмена 70,8% против 50,0%; семейный алкогольный и суицидальный анамнез по 16,6% | [`klimenko-2019-suicidalnye-povedenie-prl`](../sources/klimenko-2019-suicidalnye-povedenie-prl.md, `cohort`) |
+| Налтрексон и вариант гена | 100 русскоязычных пациентов славянского происхождения, 180 дней | у носителей 9R/10R (варианта гена дофаминового транспортёра SLC6A3) ремиссия 153,7 ± 33,1 дня (p = 0,047), завершение 81,8 % (p = 0,048), шкала тяжести зависимости (PACS) −7,3 ± 2,1 (p < 0,001); рецидив OR 0,49 (0,24–0,99; p = 0,048); генотипы 63/33/4 | [`miroshkin-2025-slc6a3-vntr-naltrexone`](../sources/miroshkin-2025-slc6a3-vntr-naltrexone.md, `cohort`) |
+| ПРЛ и алкогольная зависимость | 66 человек (52 мужчины, 14 женщин), группы 24/42 | возраст 29,3 ± 2,1; 1-я стадия 2,9 ± 2,6 против 4,5 ± 3,2 года; изменённые формы опьянения 45,8 % против 19,0 %; тяжёлая отмена 70,8 % против 50,0 %; семейный алкогольный и суицидальный анамнез по 16,6 % | [`klimenko-2019-suicidalnye-povedenie-prl`](../sources/klimenko-2019-suicidalnye-povedenie-prl.md, `cohort`) |
 
 ## Что не доказано
 
@@ -791,18 +793,18 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 | Что | Числа | Источники |
 |---|---|---|
 | Причинность алкоголь → депрессия | «устойчивая» связь в umbrella MR / MR ≈ 1,0 в All of Us / депрессия → алкоголь и «умеренное питьё облегчает» | [`kassaw-2026-mendelian-randomization-evidence-alcohol`](../sources/kassaw-2026-mendelian-randomization-evidence-alcohol.md, `meta`) [`cornell-2026-estimating-causal-alcohol-consumption`](../sources/cornell-2026-estimating-causal-alcohol-consumption.md, `cohort`) [`wang-2026-causal-interplay-depression-alcohol-adolescence`](../sources/wang-2026-causal-interplay-depression-alcohol-adolescence.md, `cohort`) |
-| Доля индуцированной депрессии | 0,26% населения / < 1% депрессий у людей с расстройством употребления в населении и > 25% за жизнь в лечении / 59% эпизодов у стационарных мужчин | [`blanco-2012-differences-major-depressive-without-occurring`](../sources/blanco-2012-differences-major-depressive-without-occurring.md, `cohort`) [`mchugh-2019-alcohol-depressive`](../sources/mchugh-2019-alcohol-depressive.md, `review`) [`sapkota-2022-depressive-symptoms-early-alcohol-opioid`](../sources/sapkota-2022-depressive-symptoms-early-alcohol-opioid.md, `cohort`) |
-| Срок исчезновения индуцированной депрессии | 3–4 недели / 50,0% к 4 неделям / 0 эпизодов к 6–8 неделям у 88 завершивших / 6% «устойчивой» траектории | [`mchugh-2019-alcohol-depressive`](../sources/mchugh-2019-alcohol-depressive.md, `review`) [`kurihara-2024-drinking-behavior-patterns-may-associated`](../sources/kurihara-2024-drinking-behavior-patterns-may-associated.md, `cohort`) [`sapkota-2022-depressive-symptoms-early-alcohol-opioid`](../sources/sapkota-2022-depressive-symptoms-early-alcohol-opioid.md, `cohort`) [`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`) |
+| Доля индуцированной депрессии | 0,26 % населения / < 1 % депрессий у людей с расстройством употребления в населении и > 25 % за жизнь в лечении / 59 % эпизодов у стационарных мужчин | [`blanco-2012-differences-major-depressive-without-occurring`](../sources/blanco-2012-differences-major-depressive-without-occurring.md, `cohort`) [`mchugh-2019-alcohol-depressive`](../sources/mchugh-2019-alcohol-depressive.md, `review`) [`sapkota-2022-depressive-symptoms-early-alcohol-opioid`](../sources/sapkota-2022-depressive-symptoms-early-alcohol-opioid.md, `cohort`) |
+| Срок исчезновения индуцированной депрессии | 3–4 недели / 50,0 % к 4 неделям / 0 эпизодов к 6–8 неделям у 88 завершивших / 6 % «устойчивой» траектории | [`mchugh-2019-alcohol-depressive`](../sources/mchugh-2019-alcohol-depressive.md, `review`) [`kurihara-2024-drinking-behavior-patterns-may-associated`](../sources/kurihara-2024-drinking-behavior-patterns-may-associated.md, `cohort`) [`sapkota-2022-depressive-symptoms-early-alcohol-opioid`](../sources/sapkota-2022-depressive-symptoms-early-alcohol-opioid.md, `cohort`) [`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`) |
 | Эффект антидепрессанта при депрессии + AUD | d = 0,38 (14 РКИ, 848) / 0,25 при независимой и 0,08 при индуцированной | [`nunes-2004-treatment-depression-patients-alcohol-other`](../sources/nunes-2004-treatment-depression-patients-alcohol-other.md, `meta`) [`foulds-2015-depression-patients-alcohol-outcomes`](../sources/foulds-2015-depression-patients-alcohol-outcomes.md, `meta`) |
 | Налтрексон | RR 0,92 по возврату к питью и «превосходства не показал» по общему потреблению против «сильнее по тяжёлому питью» и −2,0 дня в месяц у пролонгированной формы — разные исходы и формы | [`donoghue-2015-efficacy-acamprosate-naltrexone-treatment`](../sources/donoghue-2015-efficacy-acamprosate-naltrexone-treatment.md, `meta`) [`palpacuer-2018-pharmacologically-drinking-treatment`](../sources/palpacuer-2018-pharmacologically-drinking-treatment.md, `meta`) [`maisel-2013-naltrexone-acamprosate-treating-alcohol-when`](../sources/maisel-2013-naltrexone-acamprosate-treating-alcohol-when.md, `meta`) [`murphy-2022-extended-release-naltrexone-alcohol`](../sources/murphy-2022-extended-release-naltrexone-alcohol.md, `meta`) |
 | Акампросат | сетевые мета-анализы дают эффект, COMBINE — ноль | [`jonas-2014-pharmacotherapy-adults-alcohol-outpatient`](../sources/jonas-2014-pharmacotherapy-adults-alcohol-outpatient.md, `meta`) [`anton-2006-combined-pharmacotherapies-behavioral`](../sources/anton-2006-combined-pharmacotherapies-behavioral.md, `rct`) [`palpacuer-2018-pharmacologically-drinking-treatment`](../sources/palpacuer-2018-pharmacologically-drinking-treatment.md, `meta`) |
-| Доля AUD при ПРЛ | 55,28% за жизнь (мета, 15 603) / 40,1% за 12 месяцев (51 из 126) — разные окна, не усреднять | [`silva-2026-prevalence-alcohol-individuals-borderline`](../sources/silva-2026-prevalence-alcohol-individuals-borderline.md, `meta`) [`nabel-2025-unseen-dualities-underdiagnosis-substance`](../sources/nabel-2025-unseen-dualities-underdiagnosis-substance.md, `cohort`) |
-| Алкогольная зависимость при БАР | 15,87% (мета, 32 886) / 5,7% (2 392 амбулаторных) / 19% алкогольного злоупотребления за жизнь (376) | [`pozzolo-2023-alcohol-patients-bipolar`](../sources/pozzolo-2023-alcohol-patients-bipolar.md, `meta`) [`tokumitsu-2024-real-world-clinical-determinants-alcohol`](../sources/tokumitsu-2024-real-world-clinical-determinants-alcohol.md, `cohort`) [`stanislaus-2026-lifetime-comorbid-substance-misuse`](../sources/stanislaus-2026-lifetime-comorbid-substance-misuse.md, `cohort`) |
+| Доля AUD при ПРЛ | 55,28 % за жизнь (мета, 15 603) / 40,1 % за 12 месяцев (51 из 126) — разные окна, не усреднять | [`silva-2026-prevalence-alcohol-individuals-borderline`](../sources/silva-2026-prevalence-alcohol-individuals-borderline.md, `meta`) [`nabel-2025-unseen-dualities-underdiagnosis-substance`](../sources/nabel-2025-unseen-dualities-underdiagnosis-substance.md, `cohort`) |
+| Алкогольная зависимость при БАР | 15,87 % (мета, 32 886) / 5,7 % (2 392 амбулаторных) / 19 % алкогольного злоупотребления за жизнь (376) | [`pozzolo-2023-alcohol-patients-bipolar`](../sources/pozzolo-2023-alcohol-patients-bipolar.md, `meta`) [`tokumitsu-2024-real-world-clinical-determinants-alcohol`](../sources/tokumitsu-2024-real-world-clinical-determinants-alcohol.md, `cohort`) [`stanislaus-2026-lifetime-comorbid-substance-misuse`](../sources/stanislaus-2026-lifetime-comorbid-substance-misuse.md, `cohort`) |
 | Импульсивность при ПРЛ + AUD | группа с AUD импульсивнее / различий между ПРЛ и ПРЛ + AUD нет / самоотчёт завышает | [`wilson-2006-impulsivity-suicidality-alcohol-adolescents`](../sources/wilson-2006-impulsivity-suicidality-alcohol-adolescents.md, `cohort`) [`boog-2022-borderline-personality-without-alcohol-comparing`](../sources/boog-2022-borderline-personality-without-alcohol-comparing.md, `cohort`) [`maraz-2016-two-faceted-nature-impulsivity-patients`](../sources/maraz-2016-two-faceted-nature-impulsivity-patients.md, `cohort`) |
-| Употребление как предиктор попытки | 36,6% попыток у 424 мужчин с AUD, ПРЛ повышает / «слабый или пренебрежимый» предиктор среди самоповреждающихся | [`mocambique-2025-hierarchical-associated-factors-lifetime`](../sources/mocambique-2025-hierarchical-associated-factors-lifetime.md, `cohort`) [`victor-2014-correlates-suicide-attempts-self-injurers`](../sources/victor-2014-correlates-suicide-attempts-self-injurers.md, `meta`) |
+| Употребление как предиктор попытки | 36,6 % попыток у 424 мужчин с AUD, ПРЛ повышает / «слабый или пренебрежимый» предиктор среди самоповреждающихся | [`mocambique-2025-hierarchical-associated-factors-lifetime`](../sources/mocambique-2025-hierarchical-associated-factors-lifetime.md, `cohort`) [`victor-2014-correlates-suicide-attempts-self-injurers`](../sources/victor-2014-correlates-suicide-attempts-self-injurers.md, `meta`) |
 | AUD как модератор психотерапии ПРЛ | положительный, β −0,34 / повышенный отсев из лечения зависимости при ПРЛ | [`pereira-2026-treatment-moderators-symptom-severity`](../sources/pereira-2026-treatment-moderators-symptom-severity.md, `meta`) [`arntz-2023-dropout-psychological-treatment-borderline`](../sources/arntz-2023-dropout-psychological-treatment-borderline.md, `meta`) |
-| Смертность при отмене | менее 1% среди 49 125 леченых госпитализаций / «до 20% без лечения» из обзора без ссылки | [`desai-2024-attributes-outcomes-hospitalized-patients`](../sources/desai-2024-attributes-outcomes-hospitalized-patients.md, `cohort`) [`kaye-2024-delirium-tremens-clinical-studies`](../sources/kaye-2024-delirium-tremens-clinical-studies.md, `review`) |
-| Частота делирия и судорог | 12,8% совместно у 1 648 зависимых / 35,1% делирия после судорог у 97 / 7% тяжёлой отмены у 98 мужчин | [`schuckit-1995-histories-withdrawal-convulsions-delirium`](../sources/schuckit-1995-histories-withdrawal-convulsions-delirium.md, `cohort`) [`kim-2015-clinical-predictors-delirium-tremens-patients`](../sources/kim-2015-clinical-predictors-delirium-tremens-patients.md, `cohort`) [`salehi-2026-clinical-characteristics-outcomes-adult`](../sources/salehi-2026-clinical-characteristics-outcomes-adult.md, `cohort`) |
+| Смертность при отмене | менее 1 % среди 49 125 леченых госпитализаций / «до 20 % без лечения» из обзора без ссылки | [`desai-2024-attributes-outcomes-hospitalized-patients`](../sources/desai-2024-attributes-outcomes-hospitalized-patients.md, `cohort`) [`kaye-2024-delirium-tremens-clinical-studies`](../sources/kaye-2024-delirium-tremens-clinical-studies.md, `review`) |
+| Частота делирия и судорог | 12,8 % совместно у 1 648 зависимых / 35,1 % делирия после судорог у 97 / 7 % тяжёлой отмены у 98 мужчин | [`schuckit-1995-histories-withdrawal-convulsions-delirium`](../sources/schuckit-1995-histories-withdrawal-convulsions-delirium.md, `cohort`) [`kim-2015-clinical-predictors-delirium-tremens-patients`](../sources/kim-2015-clinical-predictors-delirium-tremens-patients.md, `cohort`) [`salehi-2026-clinical-characteristics-outcomes-adult`](../sources/salehi-2026-clinical-characteristics-outcomes-adult.md, `cohort`) |
 
 Отдельно: критерии МКБ-11 в первичном тексте не содержат счёта «два из трёх»
 центральных признаков — физиологические признаки «могут также присутствовать»
@@ -833,14 +835,14 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   нерелевантное.
 - **Раздельная частота судорог и делирия у зависимых в популяционной когорте**
   — есть только совместная доля 211/1 648 «делирий и/или судороги»
-  ([`schuckit-1995-histories-withdrawal-convulsions-delirium`](../sources/schuckit-1995-histories-withdrawal-convulsions-delirium.md, `cohort`)) и фоновая фраза «20% тяжёлых» без ссылки ([`laswi-2022-trends-alcohol-withdrawal-delirium-last`](../sources/laswi-2022-trends-alcohol-withdrawal-delirium-last.md, `cohort`)).
-- **Смертность нелеченого делирия из первичного исследования** — «до 20%, при
-  лечении 1%» стоит в обзоре [`kaye-2024-delirium-tremens-clinical-studies`](../sources/kaye-2024-delirium-tremens-clinical-studies.md, `review`) без ссылки на первоисточник, в
+  ([`schuckit-1995-histories-withdrawal-convulsions-delirium`](../sources/schuckit-1995-histories-withdrawal-convulsions-delirium.md, `cohort`)) и фоновая фраза «20 % тяжёлых» без ссылки ([`laswi-2022-trends-alcohol-withdrawal-delirium-last`](../sources/laswi-2022-trends-alcohol-withdrawal-delirium-last.md, `cohort`)).
+- **Смертность нелеченого делирия из первичного исследования** — «до 20 %, при
+  лечении 1 %» стоит в обзоре [`kaye-2024-delirium-tremens-clinical-studies`](../sources/kaye-2024-delirium-tremens-clinical-studies.md, `review`) без ссылки на первоисточник, в
   утверждение не поставлено.
 - **Кривая восстановления сна после прекращения** — есть точки «первые
-  30 дней», «−26% за 6 месяцев», «4–6 месяцев и дольше», но не график «когда
+  30 дней», «−26 % за 6 месяцев», «4–6 месяцев и дольше», но не график «когда
   сон возвращается к норме».
-- **Доля людей с высокой тревогой после прекращения в населении** — 5%
+- **Доля людей с высокой тревогой после прекращения в населении** — 5 %
   ([`gopaldas-2025-subgroups-anxiety-depression-trajectories`](../sources/gopaldas-2025-subgroups-anxiety-depression-trajectories.md, `cohort`)) — выборка лечащихся, не население.
 - **Русскоязычные числа о сне и тревоге при отмене** — [`poluektov-2015-sleep-alcoholism`](../sources/poluektov-2015-sleep-alcoholism.md, `review`) — обзор
   без чисел; первичных русских когорт по бессоннице при отмене в
@@ -854,7 +856,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   всех».
 - **Лекарственное РКИ при ПРЛ + AUD** — единственная работа — открытое
   исследование налмефена без сравнения ([`martin-blanco-2017-nalmefene-patients-comorbid-borderline`](../sources/martin-blanco-2017-nalmefene-patients-comorbid-borderline.md, `case`), 25 → 18).
-- **Доли попыток суицида «ПРЛ + AUD против ПРЛ» с 95% ДИ из когорты** —
+- **Доли попыток суицида «ПРЛ + AUD против ПРЛ» с 95 % ДИ из когорты** —
   [`wilson-2006-impulsivity-suicidality-alcohol-adolescents`](../sources/wilson-2006-impulsivity-suicidality-alcohol-adolescents.md, `cohort`) даёт 21 против 17 без чисел, [`mocambique-2025-hierarchical-associated-factors-lifetime`](../sources/mocambique-2025-hierarchical-associated-factors-lifetime.md, `cohort`) — только мужчины
   с AUD без группы сравнения по ПРЛ.
 - **РКИ лечения депрессии, где ПРЛ было бы стратификатором или модератором** —

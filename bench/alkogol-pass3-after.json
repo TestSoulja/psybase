@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "measured_at": "2026-11-28T17:56:51.868Z",
+  "git_rev": "263663a + рабочее дерево",
+  "file": "topics/alkogol/ru.md",
+  "text_sha256": "bae0a943ad1ea8e431d8355dc1fdaa4ab2a235a3d0561433d9259c1200b55c02",
+  "readability": {
+    "blocks": 338,
+    "paragraphs": 48,
+    "items": 290,
+    "words": 5567,
+    "chars": 40158,
+    "max": 437,
+    "long": 0
+  },
+  "numbers": {
+    "total": 1002,
+    "unique": 527,
+    "places": {
+      "prose": 602,
+      "tables": 397,
+      "cards": 0,
+      "headings": 3,
+      "chart": 5
+    },
+    "chart_in_total": false,
+    "prose_chars": 37793,
+    "per_1000_prose": 15.93,
+    "table_share": 0.3962
+  },
+  "source_links": {
+    "total": 392,
+    "unique": 156,
+    "before_sources_total": 236,
+    "before_sources_unique": 156
+  }
+}
