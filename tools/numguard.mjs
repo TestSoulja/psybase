@@ -359,6 +359,7 @@ export function exemptionReport() {
   let section = 0;
   let multiple = 0;
   let fully = 0;
+  let bodyFully = 0;
   const examples = new Map();
   for (const slug of allTopics()) {
     const raw = readFileSync(join(TOPICS, slug, 'ru.md'), 'utf8').replace(/^\uFEFF/, '');
@@ -384,12 +385,27 @@ export function exemptionReport() {
         cell.body++;
       }
       if (hits.length > 1) multiple++;
-      if (!unbackedNumbers(unit.text).length) fully++;
+      if (!unbackedNumbers(unit.text).length) {
+        fully++;
+        if (!inSection) bodyFully++;
+      }
       if (!examples.has(first)) examples.set(first, `${slug}:${unit.line}`);
     }
   }
   total = [...per.values()].reduce((n, v) => n + v.all, 0);
-  return { per, total, body, section, multiple, fully, examples, names: EXEMPTIONS.map((e) => e.name) };
+  return {
+    per,
+    total,
+    body,
+    section,
+    multiple,
+    fully,
+    partial: total - fully,
+    bodyFully,
+    bodyPartial: body - bodyFully,
+    examples,
+    names: EXEMPTIONS.map((e) => e.name),
+  };
 }
 
 
@@ -497,7 +513,9 @@ function main() {
     }
     console.log(
       `итого\t${r.total}\t${r.body}\t\tодним шаблоном ${r.total - r.multiple}, ` +
-        `несколькими ${r.multiple}; полностью снято ${r.fully}; ` +
+        `несколькими ${r.multiple}; снято целиком ${r.fully} (в теле ${r.bodyFully}), ` +
+        `остались нарушениями ${r.partial} (в теле ${r.bodyPartial}), ` +
+        `в теле ${r.body} = ${r.bodyFully} + ${r.bodyPartial}; ` +
         `в «Не нашёл»/«Источники» ${r.section}`,
     );
     return;
