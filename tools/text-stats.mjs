@@ -171,6 +171,8 @@ const payload = {
   methods: {
     numbers: NUMBER_METHOD,
     chips: CHIP_METHOD,
+    readability:
+      'блоки, знаки и максимум — tools/readability.mjs --json; подпись чипа в замере = подпись страницы (автор-год, tools/chip-label.mjs)',
   },
   check: runCheck ? check() : null,
   topics,

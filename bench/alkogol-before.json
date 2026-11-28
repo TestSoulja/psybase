@@ -1,31 +1,32 @@
 {
   "schema": 1,
-  "measured_at": "2026-11-28T10:37:57.417Z",
-  "git_rev": "d3a6ecc",
+  "measured_at": "2026-11-28T10:49:45.802Z",
+  "git_rev": "518917e",
   "tools": {
     "readability": "tools/readability.mjs --json",
     "numbers": "tools/text-stats.mjs"
   },
   "methods": {
     "numbers": "цифры с необязательной десятичной запятой/точкой; тысячи с пробелом склеиваются; диапазон даёт два числа; не считаются front-matter, блоки ```, inline-код, Markdown-ссылки и внешние URL",
-    "chips": "ссылка `](../sources/<slug>.md)`; total — все вхождения, unique — различные слаги; before_sources — до заголовка «## Источники»"
+    "chips": "ссылка `](../sources/<slug>.md)`; total — все вхождения, unique — различные слаги; before_sources — до заголовка «## Источники»",
+    "readability": "блоки, знаки и максимум — tools/readability.mjs --json; подпись чипа в замере = подпись страницы (автор-год, tools/chip-label.mjs)"
   },
   "check": {
     "command": "npm run check",
     "exit": 0,
     "tail": [
-      "✔ карточка только из for-app попадает в appOnly и не в researchOnly (0.1ms)",
-      "✔ карточка с PMID, который есть в research/, попадает в researchOnly (0.0588ms)",
-      "✔ карточка без тем, for-app и research попадает в nowhere (0.0652ms)",
-      "✔ карточка без PMID и без ссылок попадает в nowhere (ветка стража) (0.0502ms)",
-      "ℹ tests 6",
+      "✔ карточка только из for-app попадает в appOnly и не в researchOnly (0.1041ms)",
+      "✔ карточка с PMID, который есть в research/, попадает в researchOnly (0.0602ms)",
+      "✔ карточка без тем, for-app и research попадает в nowhere (0.0604ms)",
+      "✔ карточка без PMID и без ссылок попадает в nowhere (ветка стража) (0.0497ms)",
+      "ℹ tests 12",
       "ℹ suites 0",
-      "ℹ pass 6",
+      "ℹ pass 12",
       "ℹ fail 0",
       "ℹ cancelled 0",
       "ℹ skipped 0",
       "ℹ todo 0",
-      "ℹ duration_ms 63.6612"
+      "ℹ duration_ms 69.1203"
     ]
   },
   "topics": [
@@ -37,8 +38,8 @@
         "paragraphs": 31,
         "items": 322,
         "words": 6351,
-        "chars": 58552,
-        "max": 576,
+        "chars": 46174,
+        "max": 532,
         "long": 0
       },
       "source_links": {
