@@ -1,7 +1,6 @@
 {
   "schema": 1,
   "measured_at": "2026-11-28T17:56:51.866Z",
-  "git_rev": "263663a",
   "file": "topics/alkogol/ru.md",
   "text_sha256": "37b5e44de59ccdb6b288a700731e0930f3731f01768c41690da2b40ff9c59422",
   "readability": {
@@ -33,5 +32,7 @@
     "unique": 156,
     "before_sources_total": 227,
     "before_sources_unique": 156
-  }
+  },
+  "git_rev": "263663a",
+  "dirty": false
 }

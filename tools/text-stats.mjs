@@ -119,6 +119,16 @@ function gitRev() {
   return res.status === 0 ? res.stdout.trim() : null;
 }
 
+// Рабочее дерево отдельным полем: git_rev — только sha, иначе «sha + дерево»
+// нельзя ни сравнить, ни перепроверить.
+function gitDirty() {
+  const res = spawnSync('git', ['status', '--porcelain'], {
+    cwd: ROOT,
+    encoding: 'utf8',
+  });
+  return res.status === 0 ? res.stdout.trim().length > 0 : null;
+}
+
 const args = process.argv.slice(2);
 let out = null;
 let runCheck = false;
@@ -200,6 +210,7 @@ const payload = {
   schema: 1,
   measured_at: new Date().toISOString(),
   git_rev: gitRev(),
+  dirty: gitDirty(),
   tools: {
     readability: 'tools/readability.mjs --json',
     numbers: 'tools/text-stats.mjs',

@@ -147,8 +147,9 @@
 
 Задание владельца: только эти находки; новые числа — ноль; таблицы и `chart` не
 переписывать. Замер до — `bench/alkogol-pass3-before.json` (`263663a`,
-`text_sha256 37b5e44d…`), после — `bench/alkogol-pass3-after.json`
-(`text_sha256 bae0a943…`, рабочее дерево на `263663a`).
+`dirty: false`, `text_sha256 37b5e44d…`), после — `bench/alkogol-pass3-after.json`
+(`263663a`, `dirty: true`, `text_sha256 bae0a943…`; содержимое соответствует
+`6930089`).
 
 | Что | До | После | Вывод |
 |---|---:|---:|---|

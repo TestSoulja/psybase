@@ -1,7 +1,6 @@
 {
   "schema": 1,
   "measured_at": "2026-11-28T16:36:32.559Z",
-  "git_rev": "d4240e3",
   "tools": {
     "readability": "tools/readability.mjs --json",
     "numbers": "tools/text-stats.mjs"
@@ -47,5 +46,7 @@
         "table_share": 0.1357
       }
     }
-  ]
+  ],
+  "git_rev": "d4240e3",
+  "dirty": false
 }
