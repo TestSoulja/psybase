@@ -36,11 +36,11 @@ const TOPICS = join(ROOT, 'topics');
 export const BASELINE_PATH = join(ROOT, 'docs', 'plans', 'numguard-baseline.json');
 
 /**
- * Предел baseline: текущий долг 57 блоков. Число в коде, а не только в файле,
+ * Предел baseline: текущий долг 42 блока. Число в коде, а не только в файле,
  * чтобы дописать новое нарушение в JSON было недостаточно — проверка упадёт.
  * Уменьшать можно: предел опускается вместе с baseline в одной правке.
  */
-export const BASELINE_LIMIT = 57;
+export const BASELINE_LIMIT = 42;
 
 /** Разделы, где числа не являются утверждением о мире. */
 const EXEMPT_SECTIONS = new Set(['Не нашёл', 'Источники']);
