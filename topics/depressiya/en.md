@@ -125,8 +125,9 @@ by "pulling yourself together"
   association, not causation. The HR cannot be transferred to a single phrase.
 - **How long an episode lasts "without treatment" is barely measured today.**
   Untreated cohorts are historical, and "untreated" is mixed with "treated, but
-  inadequately" (adequately treated 21.7%). The numbers 12 and 16 weeks come from
-  different populations and different definitions of remission.
+  inadequately": by the study's criteria, adequate treatment was received by a
+  minority. The time frames named by different studies come from different
+  populations and different definitions of remission.
 - **The absolute "322 million"** on the WHO page stands next to the 2023
   percentages and is not consistent with them: it is an inherited figure from an
   older source. The percentages are taken; the absolute is not quoted as "now".

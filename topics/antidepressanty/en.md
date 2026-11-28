@@ -162,8 +162,9 @@ the fact, not by following people forward): 12-month data were available for
 
 ## What is not proven
 
-- **Long term.** The largest studies cover the acute phase, about 8 weeks. What
-  happens to the effect after a year is not in these sources.
+- **Long term.** The largest studies cover the acute phase, a few weeks. What
+  happens to the effect after a year is not in these sources
+  [`cipriani-2018-21-antidepressants`](../sources/cipriani-2018-21-antidepressants.md, `meta`).
 - **"Placebo works too" is not fully refuted.** Both are true: the drugs beat
   placebo, and in mild and moderate depression the difference is below the
   threshold of clinical significance. The two statements stand side by side;
