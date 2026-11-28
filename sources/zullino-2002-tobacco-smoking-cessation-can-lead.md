@@ -7,6 +7,8 @@ read: abstract
 year: 2002
 title: Tobacco and cannabis smoking cessation can lead to intoxication with clozapine or olanzapine.
 taken: Клозапин и оланзапин, 2 случая: спутанность на клозапине после прекращения табака и каннабиса (рост плазменных уровней), экстрапирамидные симптомы на оланзапине при снижении курения; сравнение: нет — описание двух случаев
+numbers:
+  taken: [2]
 accessed: 2026-11-26
 ---
 

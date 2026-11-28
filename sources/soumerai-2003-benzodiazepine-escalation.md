@@ -7,6 +7,8 @@ read: abstract
 year: 2003
 title: Lack of relationship between long-term use of benzodiazepines and escalation to high dosages.
 taken: New Jersey Medicaid, 2 440 получателей бензодиазепинов: эскалация к высокой дозе у 1,6 %; медианная суточная доза оставалась стабильной два года непрерывного приёма; выборка — все получатели, не только паническое расстройство
+numbers:
+  taken: [1.6, 2440]
 accessed: 2026-11-26
 ---
 

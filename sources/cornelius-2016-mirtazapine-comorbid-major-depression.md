@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Mirtazapine in comorbid major depression and an alcohol use disorder: A double-blind placebo-controlled pilot trial.
 taken: Миртазапин против плацебо, 12 недель, все получали MET: между группами различий нет ни по депрессии, ни по потреблению, ни по тяге; внутри группы миртазапина депрессия снижалась со 2-й недели
+numbers:
+  taken: [2, 12]
 accessed: 2026-11-25
 ---
 

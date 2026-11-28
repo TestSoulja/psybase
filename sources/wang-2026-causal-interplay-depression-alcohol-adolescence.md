@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: The causal interplay between depression and alcohol use from adolescence to young adulthood: a Mendelian randomization study.
 taken: MR у 2 110 подростков: депрессия предсказывала будущие проблемы с алкоголем (β 0,058 и 0,142); авторы заключают, что «умеренное употребление может облегчать депрессивные симптомы», особенно у девушек — Европа; сравнение: нет — MR, оценка по генетическому инструменту
+numbers:
+  taken: [0.058, 0.142, 2110]
 accessed: 2026-11-25
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Association Between Continued Cannabis Use and Risk of Relapse in First-Episode Psychosis: A Quasi-Experimental Investigation Within an Observational Study.
 taken: 220 пациентов с первым эпизодом, 2 года: в периоды употребления шанс рецидива OR 1,13 (1,03–1,24); смена паттерна — OR 1,07 (1,02–1,13)
+numbers:
+  taken: [1.02, 1.03, 1.07, 1.13, 1.24, 2, 220]
 accessed: 2026-11-26
 ---
 

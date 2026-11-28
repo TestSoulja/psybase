@@ -7,6 +7,8 @@ read: abstract
 year: 2019
 title: "Decreased need for sleep as an endophenotype of bipolar disorder: an actigraphy study."
 taken: "43 ребёнка и подростка от родителей с БАР против 42 контролей, актиграфия не меньше 14 дней: у потомков короче сон в свободные дни (d=0,56), ниже эффективность (d=0,47) и социальный джетлаг (d=0,5)"
+numbers:
+  taken: [0.47, 0.5, 0.56, 14, 42, 43]
 accessed: 2026-11-27
 ---
 

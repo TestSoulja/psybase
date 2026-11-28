@@ -7,6 +7,8 @@ read: abstract
 year: 2011
 title: Treatment of adolescents with a cannabis use disorder: main findings of a randomized controlled trial comparing multidimensional family therapy and cognitive behavioral therapy in The Netherlands.
 taken: Подростки, 109 человек: MDFT не превосходит КПТ ни по одному исходу, удержание выше в MDFT
+numbers:
+  taken: [109]
 accessed: 2026-11-26
 ---
 

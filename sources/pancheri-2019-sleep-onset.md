@@ -7,6 +7,8 @@ read: abstract
 year: 2019
 title: "A systematic review on sleep alterations anticipating the onset of bipolar disorder."
 taken: "16 исследований: нарушения сна появляются за год и более до начала БАР, часто в детстве и подростковом возрасте; сниженная потребность во сне предшествует мании, бессонница — любому эпизоду, гиперсомния — депрессии"
+numbers:
+  taken: [16]
 accessed: 2026-11-27
 ---
 

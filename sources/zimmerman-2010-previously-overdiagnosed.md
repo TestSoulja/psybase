@@ -7,6 +7,8 @@ read: abstract
 year: 2010
 title: "Psychiatric diagnoses in patients previously overdiagnosed with bipolar disorder."
 taken: "82 пациента с неподтверждённым БАР против 528: у 82,9% большое депрессивное расстройство, ПРЛ 24,4% против 6,1%; у гипердиагностированных больше коморбидности"
+numbers:
+  taken: [6.1, 24.4, 82, 82.9, 528]
 accessed: 2026-11-27
 ---
 

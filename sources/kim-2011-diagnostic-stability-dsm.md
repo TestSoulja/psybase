@@ -7,6 +7,8 @@ read: abstract
 year: 2011
 title: The Diagnostic Stability of DSM-IV Diagnoses: An Examination of Major Depressive Disorder, Bipolar I Disorder, and Schizophrenia in Korean Patients.
 taken: 56 пациентов с БАР-I, Корея, 2 года: 93,5% (1-й год), 89,3% (2-й)
+numbers:
+  taken: [1, 2, 56, 89.3, 93.5]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

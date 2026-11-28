@@ -7,6 +7,8 @@ read: abstract
 year: 2023
 title: What are the treatment remission, response and extent of improvement rates after up to four trials of antidepressant therapies in real-world depressed patients? A reanalysis of the STAR*D study's patient-level data with fidelity to the original research protocol
 taken: повторный анализ данных STAR*D по исходному протоколу: накопленная ремиссия 35,0 % против 67 % в отчёте 2006 года; отчёт 2006 года считал не по протокольной HRSD, а по не слепой клинической шкале и включал 99 человек, ремитировавших на старте, и 125 — на входе в следующий шаг
+numbers:
+  taken: [35, 67, 99, 125]
 accessed: 2026-11-27
 ---
 

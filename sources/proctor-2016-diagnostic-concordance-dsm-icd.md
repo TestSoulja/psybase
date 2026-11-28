@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Diagnostic Concordance between DSM-5 and ICD-10 Cannabis Use Disorders.
 taken: 7 672 заключённых: DSM-5 «средняя» расщепляется — примерно половина получает МКБ-10-зависимость, половина вредное употребление
+numbers:
+  taken: [7672]
 accessed: 2026-11-26
 ---
 

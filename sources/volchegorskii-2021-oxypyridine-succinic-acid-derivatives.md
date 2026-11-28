@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: [An effect of 3-oxypyridine and succinic acid derivatives on the time of reduction of anxiety and depression symptoms in alcohol withdrawal treatment].
 taken: 14-дневное лечение отмены, HARS ежедневно: препараты ускоряли исчезновение отдельных пунктов тревоги на 25–50%, но ни один не изменил самоопросник ZSRAS
+numbers:
+  taken: [14, 25, 50]
 accessed: 2026-11-25
 ---
 

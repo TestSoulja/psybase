@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Lithium vs. valproate vs. olanzapine vs. quetiapine as maintenance monotherapy for bipolar disorder: a population-based UK cohort study using electronic health records.
 taken: Когорта по электронным картам, 5 089 человек (литий 1 505, вальпроат 1 173, оланзапин 1 366, кветиапин 1 075): 75% неудач монотерапии к 2,05 года (1,63–2,51) на литии против 0,76 (0,64–0,84) на кветиапине, 0,98 (0,84–1,18) на вальпроате, 1,13 (1,00–1,31) на оланзапине; превосходство сохранялось после propensity-сопоставления
+numbers:
+  taken: [0.64, 0.76, 0.84, 0.98, 1, 1.13, 1.18, 1.31, 1.63, 2.05, 2.51, 75, 1075, 1173, 1366, 1505, 5089]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

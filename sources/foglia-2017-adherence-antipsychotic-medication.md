@@ -7,6 +7,8 @@ read: abstract
 year: 2017
 title: Cannabis use and adherence to antipsychotic medication: a systematic review and meta-analysis.
 taken: Нонадгерентность, 15 наблюдений, n=3678: OR 2,46 (потребители против непотребителей, n=3055); текущие против непотребителей 5,79 (n=175), против бывших 5,5 (n=192); бывшие против непотребителей 1,12 (n=187)
+numbers:
+  taken: [1.12, 2.46, 5.5, 5.79, 15, 175, 187, 192, 3055, 3678]
 accessed: 2026-11-26
 ---
 

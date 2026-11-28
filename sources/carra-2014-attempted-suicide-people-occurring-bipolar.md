@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: Attempted suicide in people with co-occurring bipolar and substance use disorders: systematic review and meta-analysis.
 taken: При БАР коморбидные AUD повышали шанс попытки: pooled OR 1,96 (1,56–2,47); 29 исследований, 31 294 человека, попытки у 6 308 (20,1%)
+numbers:
+  taken: [1.56, 1.96, 2.47, 20.1, 29, 6308, 31294]
 accessed: 2026-11-25
 ---
 

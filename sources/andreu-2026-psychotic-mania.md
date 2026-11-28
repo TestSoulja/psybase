@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: "Psychotic or Not, Mania Hurts: A 5-Year Cohort Study With a Spotlight on the Non-Psychotic Subtype and Mixed Features."
 taken: "277 госпитализаций с манией: психотические симптомы у 73,6%; психоз не предсказывал исходы за 3 года; непсихотическая мания связана с депрессивной полярностью, смешанными чертами и суицидальным поведением"
+numbers:
+  taken: [3, 73.6, 277]
 accessed: 2026-11-27
 ---
 

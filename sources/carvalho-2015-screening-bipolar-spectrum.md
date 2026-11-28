@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: Screening for bipolar spectrum disorders: A comprehensive meta-analysis of accuracy studies.
 taken: 53 исследования, N=21 542, психиатрические службы: HCL-32 81% / 67%, MDQ 66% / 79%, BSDS 69% / 86%; HCL-32 точнее MDQ для БАР-II (P=0,018); MDQ при пороге 7 в первичном звене и общей популяции — чувствительность 43%, специфичность 95%
+numbers:
+  taken: [0.018, 7, 32, 43, 53, 66, 67, 69, 79, 81, 86, 95, 21542]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

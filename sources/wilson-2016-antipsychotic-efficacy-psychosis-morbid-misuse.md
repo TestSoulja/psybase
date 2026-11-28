@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: Antipsychotic efficacy in psychosis with co-morbid cannabis misuse: A systematic review.
 taken: 22 исследования, 1543 пациента (761 с CUD): чётких различий между антипсихотиками нет, превосходство клозапина не подтверждено
+numbers:
+  taken: [22, 761, 1543]
 accessed: 2026-11-26
 ---
 

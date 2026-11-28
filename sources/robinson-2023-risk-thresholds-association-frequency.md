@@ -7,6 +7,8 @@ read: abstract
 year: 2023
 title: Risk-thresholds for the association between frequency of cannabis use and the development of psychosis: a systematic review and meta-analysis.
 taken: 10 исследований, 7390 человек: риск психоза растёт с частотой — RR еженедельно 1,35 (1,19–1,52), ежедневно 1,76 (1,47–2,12); ежемесячно 1,10 (0,97–1,25) и реже — не значимо
+numbers:
+  taken: [0.97, 1.1, 1.19, 1.25, 1.35, 1.47, 1.52, 1.76, 2.12, 10, 7390]
 accessed: 2026-11-26
 ---
 

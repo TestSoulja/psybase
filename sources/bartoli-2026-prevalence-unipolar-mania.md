@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: Prevalence of unipolar mania in bipolar I disorder: a systematic review and meta-analysis of observational studies.
 taken: Униполярная мания (мания без депрессии в анамнезе) — 21,1% (15,5–27,4%) среди 17 716 человек с БАР-I; 26 исследований, 35 выборок; оценка зависит от географии (p = 0,020) и качества исследования (p = 0,014)
+numbers:
+  taken: [0.014, 0.02, 15.5, 21.1, 26, 27.4, 35, 17716]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

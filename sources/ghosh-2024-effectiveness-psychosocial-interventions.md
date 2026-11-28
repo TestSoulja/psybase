@@ -7,6 +7,8 @@ read: abstract
 year: 2024
 title: Effectiveness of psychosocial interventions for alcohol use disorder: a systematic review and meta-analysis update.
 taken: Психотерапия: 13 исследований в мета-части, 2575 человек, 71,5% мужчин; воздержание RR 1,28 (1,07–1,53), NNT 9; на частоту и количество питья не влияет (g −0,10)
+numbers:
+  taken: [0.1, 1.07, 1.28, 1.53, 9, 13, 71.5, 2575]
 accessed: 2026-11-25
 ---
 

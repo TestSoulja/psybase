@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: Predictors of severe alcohol withdrawal syndrome: a systematic review and meta-analysis.
 taken: Мета-анализ 15 исследований: прежний делирий предсказывал новый (OR 2,58; 1,41–4,7), прежние судороги — новые (OR 2,8; 1,09–7,19); ниже были тромбоциты (MD −45,64/мм³) и калий (MD −0,26 мэкв/л); пол и болезни печени не предсказывали
+numbers:
+  taken: [0.26, 1.09, 1.41, 2.58, 2.8, 4.7, 7.19, 15, 45.64]
 accessed: 2026-11-25
 ---
 

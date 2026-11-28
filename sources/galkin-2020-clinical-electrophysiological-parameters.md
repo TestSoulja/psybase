@@ -7,6 +7,8 @@ read: abstract
 year: 2020
 title: [Clinical and electrophysiological parameters of alcohol dependence and its comorbidity with affective disorders].
 taken: 95 пациентов (74 с зависимостью, 21 с зависимостью и аффективным расстройством): при сочетании выше риск суицидального поведения, больше госпитализаций, выше тревога
+numbers:
+  taken: [21, 74, 95]
 accessed: 2026-11-25
 ---
 

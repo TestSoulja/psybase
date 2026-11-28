@@ -7,6 +7,8 @@ read: abstract
 year: 2011
 title: A randomized trial of clozapine vs. other antipsychotics for cannabis use disorder in patients with schizophrenia.
 taken: Клозапин против прежнего антипсихотика, 31 пациент: ≈4,5 косяка в неделю меньше, t=−1,77; p=0,086; ES ≈0,6; симптомы и функционирование без различий
+numbers:
+  taken: [0.086, 0.6, 1.77, 4.5, 31]
 accessed: 2026-11-26
 ---
 

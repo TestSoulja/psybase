@@ -7,6 +7,8 @@ read: abstract
 year: 2019
 title: Clinical and cost-effectiveness of contingency management for cannabis use in early psychosis: the CIRCLE randomised clinical trial.
 taken: CIRCLE, 551 человек: время до неотложной психиатрической помощи HR 1,03 (0,76–1,40); госпитализированы 90 (33%) против 85 (30%)
+numbers:
+  taken: [0.76, 1.03, 1.4, 30, 33, 85, 90, 551]
 accessed: 2026-11-26
 ---
 

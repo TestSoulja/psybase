@@ -7,6 +7,8 @@ read: abstract
 year: 2019
 title: A systematic review into the incidence, severity and duration of antidepressant withdrawal effects — are guidelines evidence-based?
 taken: 24 исследования; частота отмены 27–86 %, взвешенное среднее 56 %; 46 % испытавших назвали тяжесть крайней; средняя длительность в четырёх работах — 5 дней, 10 дней, 43 дня, 79 недель; 7 из 10 исследований длительности противоречат тезису руководств о самоограничении за 1–2 недели
+numbers:
+  taken: [1, 2, 5, 7, 10, 24, 27, 43, 46, 56, 79, 86]
 accessed: 2026-11-25
 ---
 

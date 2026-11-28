@@ -6,6 +6,8 @@ read: page
 year: 2026
 title: A Comparison Between DSM–IV and DSM–5 — памятка NIAAA
 taken: DSM-5: ≥2 из 11 критериев за 12 месяцев, тяжесть 2–3 / 4–5 / ≥6; DSM-IV: 1 из 4 («злоупотребление») и 3 из 7 («зависимость»); юридический критерий удалён, craving добавлен
+numbers:
+  taken: [1, 2, 3, 4, 5, 6, 7, 11, 12]
 accessed: 2026-11-25
 ---
 

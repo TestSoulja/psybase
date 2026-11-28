@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: Clinic- and home-based contingency management plus parent training for adolescent cannabis use disorders.
 taken: Подростки, 153 человека: CM (клиника+дом) повысил абстиненцию против MET/CBT, полная программа для родителей добавки не дала
+numbers:
+  taken: [153]
 accessed: 2026-11-26
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2023
 title: Predictors of diagnostic conversion from major depression to bipolar disorder: a Swedish national longitudinal study.
 taken: население Швеции, регистры, 13 лет: 5,84% (5,72–5,96); семейный генетический риск HR 2,73 (2,43–3,08), стационар 2,64 (2,44–2,84), психотическая депрессия 2,58 (2,14–3,11)
+numbers:
+  taken: [2.14, 2.43, 2.44, 2.58, 2.64, 2.73, 2.84, 3.08, 3.11, 5.72, 5.84, 5.96, 13]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

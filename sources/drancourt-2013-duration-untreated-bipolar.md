@@ -7,6 +7,8 @@ read: abstract
 year: 2013
 title: Duration of untreated bipolar disorder: missed opportunities on the long road to optimal treatment.
 taken: 501 пациент: DUB (первый аффективный эпизод → первый нормотимик) — среднее 9,6 (SD 9,7), медиана 6; медиана при гипоманиакальном начале 14,5, депрессивном 13, маниакальном 8 лет
+numbers:
+  taken: [6, 8, 9.6, 9.7, 13, 14.5, 501]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

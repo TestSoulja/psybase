@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: Predicting Conversion From Unipolar Depression to Bipolar Disorder and Schizophrenia: A 10-Year Retrospective Cohort Study on 12,182 Inpatients.
 taken: Китай, 12 182 депрессивных стационарных пациента, записи 2009–2020: последующий диагноз БАР у 344 (2,82%), шизофрении — у 64 (0,53%); предикторы конверсии в БАР — женский пол, тяжёлая депрессия, назначение нормотимиков, β-блокаторов и антипсихотиков; 12 182 депрессивных стационарных пациента, Китай, 10 лет: БАР 344 (2,82%), шизофрения 64 (0,53%)
+numbers:
+  taken: [0.53, 2.82, 10, 64, 344, 12182]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

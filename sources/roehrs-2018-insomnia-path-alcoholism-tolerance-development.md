@@ -7,6 +7,8 @@ read: abstract
 year: 2018
 title: Insomnia as a path to alcoholism: tolerance development and dose escalation.
 taken: 0,6 г/кг перед сном удлиняло сон и увеличивало стадии 3–4 на 2-ю ночь, но к 6-й ночи эффект исчез; после 6 ночей предлечения участники чаще сами наливали себе алкоголь (n = 24; выбор — 6 против 6)
+numbers:
+  taken: [0.6, 2, 3, 4, 6, 24]
 accessed: 2026-11-25
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: The prevalence of cannabis withdrawal and its influence on adolescents' treatment response and outcomes: a 12-month prospective investigation.
 taken: 127 подростков (90 — каннабис): отмена у 40%, у всех с отменой — зависимость; независимой связи с абстиненцией нет
+numbers:
+  taken: [40, 90, 127]
 accessed: 2026-11-26
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2017
 title: [Clinical characteristics of depression in patients with episodic consumption of and dependence on alcohol].
 taken: 89 пациентов: депрессия, осложнённая алкоголизмом, тяжелее, чаще тревожно-меланхолическая, с худшим исходом и склонностью к затяжному течению
+numbers:
+  taken: [89]
 accessed: 2026-11-25
 ---
 

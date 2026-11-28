@@ -7,6 +7,8 @@ read: abstract
 year: 2018
 title: Insomnia in Alcohol-Dependent Patients: Prevalence, Risk Factors and Acamprosate Effect: An Individual Patient Data Meta-Analysis.
 taken: Бессонница у зависимых встречается в диапазоне 36–91%; в 12 РКИ — у 59,8% (58,1–61,4) из 3508; за 6 месяцев индекс бессонницы снизился на 26% на плацебо и на 45% на акампросате
+numbers:
+  taken: [6, 12, 26, 36, 45, 58.1, 59.8, 61.4, 91, 3508]
 accessed: 2026-11-25
 ---
 

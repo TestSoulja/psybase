@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: Cannabis and tobacco co-use predicts psychosis in clinical high risk cohorts.
 taken: CHR (NAPLS-2, 1 012 человек, 734 CHR): тяжёлый каннабис и лёгкий табак — HR конверсии 2,93 (1,23–6,97) против неупотребляющих
+numbers:
+  taken: [1.23, 2, 2.93, 6.97, 734, 1012]
 accessed: 2026-11-26
 ---
 

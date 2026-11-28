@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: Proportion of patients in south London with first-episode psychosis attributable to use of high potency cannabis: a case-control study.
 taken: 410 пациентов с первым психозом и 370 контролей (южный Лондон): «сканк» против «никогда» — OR 2,92, ежедневный «сканк» — OR 5,4 (2,81–11,31); доля первых психозов, связанная со «сканком», 24% (17–31)
+numbers:
+  taken: [2.81, 2.92, 5.4, 11.31, 17, 24, 31, 370, 410]
 accessed: 2026-11-26
 ---
 

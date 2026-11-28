@@ -7,6 +7,8 @@ read: abstract
 year: 2022
 title: Contingency Management for Treatment of Cannabis Use Disorder in Co-Occurring Mental Health Disorders: A Systematic Review.
 taken: CM при психиатрической коморбидности: 6 исследований, снижение употребления при психотическом спектре и БДР, длительных наблюдений нет
+numbers:
+  taken: [6]
 accessed: 2026-11-26
 ---
 

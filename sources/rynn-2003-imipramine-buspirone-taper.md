@@ -7,6 +7,8 @@ read: abstract
 year: 2003
 title: Imipramine and buspirone in patients with panic disorder who are discontinuing long-term benzodiazepine therapy.
 taken: 40 пациентов с паническим расстройством, прекращавших длительный приём бензодиазепинов (средний стаж 75±64 месяца): перед снижением получали имипрамин, буспирон или плацебо; все три снизили тревогу и депрессию по HAM-A/HAM-D, а тяжесть отмены и доля полностью сошедших через 12 недель между группами не различались
+numbers:
+  taken: [12, 40, 64, 75]
 accessed: 2026-11-26
 ---
 

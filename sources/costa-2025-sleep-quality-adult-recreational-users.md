@@ -7,6 +7,8 @@ read: abstract
 year: 2025
 title: Sleep quality of adult recreational cannabis users: a systematic review of literature.
 taken: Обзор 18 исследований, 29 858 человек: у потребителей каннабиса сон хуже — страдают латентность и длительность, сильнее у тяжёлых и рано начавших
+numbers:
+  taken: [18, 29858]
 accessed: 2026-11-26
 ---
 

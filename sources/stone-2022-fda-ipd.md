@@ -7,6 +7,8 @@ read: abstract
 year: 2022
 title: Response to acute monotherapy for major depressive disorder in randomized, placebo controlled trials submitted to the US Food and Drug Administration — individual participant data analysis
 taken: 232 РКИ, 73 388 человек, данные FDA 1979–2016; средняя разница с плацебо 1,75 балла HAMD (1,63–1,86); крупный ответ 24,5 % против 9,6 %, минимальный 12,2 % против 21,5 %; около 15 % имеют существенный эффект сверх плацебо; разница растёт с исходной тяжестью; тренда по годам нет
+numbers:
+  taken: [1.63, 1.75, 1.86, 9.6, 12.2, 15, 21.5, 24.5, 232, 73388]
 accessed: 2026-11-25
 ---
 

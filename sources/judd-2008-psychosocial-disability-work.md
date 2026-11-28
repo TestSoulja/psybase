@@ -7,6 +7,8 @@ read: abstract
 year: 2008
 title: Psychosocial disability and work role function compared across the long-term course of bipolar I, bipolar II and unipolar major depressive disorders.
 taken: NIMH CDS, 15 лет, 158 БАР-I, 133 БАР-II и 358 униполярных: какая-либо нетрудоспособность в 54–59% месяцев, умеренная — 19–23%, тяжёлая — 7–9%; тяжёлая концентрировалась в трудовой роли; полностью не мог выполнять работу БАР-I в 30% оценённых месяцев против 21% при униполярной депрессии и 20% при БАР-II
+numbers:
+  taken: [7, 9, 15, 19, 20, 21, 23, 30, 54, 59, 133, 158, 358]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

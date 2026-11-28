@@ -7,6 +7,8 @@ read: abstract
 year: 2023
 title: Comparative efficacy and tolerability of pharmacological interventions for acute bipolar depression in adults: a systematic review and network meta-analysis.
 taken: Сетевой анализ, 101 РКИ и 20 081 человек — SMD против плацебо от 0,41 (0,19–0,64) у оланзапина с флуоксетином до 0,16 (0,03–0,29) у ламотриджина; умеренная уверенность в доказательствах у оланзапина с флуоксетином, кветиапина, оланзапина, луразидона, люматеперона, карипразина и ламотриджина; антидепрессанты как класс «похоже, эффективны», но риск переключения в манию выше, чем у антипсихотиков
+numbers:
+  taken: [0.03, 0.16, 0.19, 0.29, 0.41, 0.64, 101, 20081]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

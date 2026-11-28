@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: A randomized trial of combined citalopram and naltrexone for nonabstinent outpatients with co-occurring alcohol dependence and major depression.
 taken: РКИ, 138 пациентов, трезвость не требовалась: циталопрам ничего не добавил к налтрексону и сопровождению — ни по настроению, ни по питью; тип депрессии ответ не предсказывал
+numbers:
+  taken: [138]
 accessed: 2026-11-25
 ---
 

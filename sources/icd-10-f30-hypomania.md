@@ -6,6 +6,8 @@ read: page
 year: 2019
 title: ICD-10 F30.0 Hypomania — browser, version 2019-covid-expanded
 taken: гипомания — «persistent mild elevation of mood…», нарушения «not to the extent that they lead to severe disruption of work»; срок длительности в тексте F30.0 не указан вообще, поэтому 4-дневный порог из МКБ-10 не выводится
+numbers:
+  taken: [4, 30]
 accessed: 2026-11-25
 ---
 

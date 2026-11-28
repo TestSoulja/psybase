@@ -7,6 +7,9 @@ read: abstract
 year: 2011
 title: "Are screening scales for bipolar disorder good enough to be used in clinical practice?"
 taken: "752 амбулаторных пациента: при пороге 5 чувствительность не ниже 90%, специфичность 60,7%, PPV 22,1%; авторы не поддерживают скрининг MDQ в психиатрической практике"
+numbers:
+  taken: [5, 22.1, 60.7, 90, 752]
+  body: [7]
 accessed: 2026-11-27
 ---
 

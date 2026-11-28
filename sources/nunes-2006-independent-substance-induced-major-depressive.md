@@ -7,6 +7,8 @@ read: abstract
 year: 2006
 title: Independent versus substance-induced major depressive disorder in substance-dependent patients: observational study of course during follow-up.
 taken: За 12 месяцев 88% имели подавленное настроение ≥1 недели и 57% — большой эпизод; тип депрессии на старте исход не различал, прошлый независимый эпизод повышал риск
+numbers:
+  taken: [1, 12, 57, 88]
 accessed: 2026-11-25
 ---
 

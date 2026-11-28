@@ -7,6 +7,8 @@ read: abstract
 year: 2009
 title: Double-blind placebo-controlled trial of fluoxetine in adolescents with comorbid major depression and an alcohol use disorder.
 taken: Флуоксетин у подростков с БДР + AUD, 12 недель, все получали КПТ и MET: ни одного значимого взаимодействия группа × время ни по депрессии, ни по питью
+numbers:
+  taken: [12]
 accessed: 2026-11-25
 ---
 

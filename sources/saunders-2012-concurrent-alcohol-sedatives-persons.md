@@ -7,6 +7,8 @@ read: abstract
 year: 2012
 title: Concurrent use of alcohol and sedatives among persons prescribed chronic opioid therapy: prevalence and risk factors.
 taken: Опиоиды: 1848 пациентов на хронической опиоидной терапии — 12–13% сообщали об алкоголе в течение 2 часов после приёма опиоида, одинаково при наличии и отсутствии SUD в анамнезе
+numbers:
+  taken: [2, 12, 13, 1848]
 accessed: 2026-11-25
 ---
 

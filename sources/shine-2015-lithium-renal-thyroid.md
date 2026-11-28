@@ -7,6 +7,8 @@ read: abstract
 year: 2015
 title: Long-term effects of lithium on renal, thyroid, and parathyroid function: a retrospective analysis of laboratory data.
 taken: Почки, лабораторные данные Оксфорда 1982–2014: ХБП 3-й стадии HR 1,93 (1,76–2,12); гипотиреоз HR 2,31 (2,05–2,60); общий кальций выше нормы HR 1,43 (1,21–1,69); гипертиреоз 1,22 (0,96–1,55) и скорректированный кальций 1,08 (0,88–1,34) — не значимы
+numbers:
+  taken: [0.88, 0.96, 1.08, 1.21, 1.22, 1.34, 1.43, 1.55, 1.69, 1.76, 1.93, 2.05, 2.12, 2.31, 2.6, 3]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

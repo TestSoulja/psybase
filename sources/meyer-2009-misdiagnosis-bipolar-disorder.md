@@ -7,6 +7,8 @@ read: abstract
 year: 2009
 title: The misdiagnosis of bipolar disorder as a psychotic disorder: some of its causes and their influence on therapy.
 taken: 142 психиатра Южной Германии, одна виньетка мании, варьировались только слуховые галлюцинации и сниженная потребность во сне: 45% не поставили БАР, а упоминание галлюцинаций снижало вероятность диагноза БАР
+numbers:
+  taken: [45, 142]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

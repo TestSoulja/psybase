@@ -7,6 +7,8 @@ read: abstract
 year: 2013
 title: Prospective study of substance-induced and independent major depressive disorder among individuals with substance use disorders in a nationally representative sample.
 taken: При повторе через 3 года >95% тех, у кого был эпизод, имели независимое БДР, а не индуцированное; n = 2 121, индуцированное «крайне редко» в обеих волнах
+numbers:
+  taken: [3, 95, 2121]
 accessed: 2026-11-25
 ---
 

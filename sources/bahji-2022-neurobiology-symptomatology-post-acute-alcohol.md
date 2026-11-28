@@ -7,6 +7,8 @@ read: abstract
 year: 2022
 title: Neurobiology and Symptomatology of Post-Acute Alcohol Withdrawal: A Mixed-Studies Systematic Review.
 taken: Пост-острая отмена (27 исследований): в основном негативный аффект — тревога, дисфория, ангедония, нарушения сна, — который может держаться 4–6 месяцев и дольше и связан с возвратом к питью
+numbers:
+  taken: [4, 6, 27]
 accessed: 2026-11-25
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2013
 title: Specialized psychosocial treatment plus treatment as usual (TAU) versus TAU for patients with cannabis use disorder and psychosis: the CapOpus randomized trial.
 taken: CapOpus, 103 пациента: дней употребления отношение 0,76 (0,38–1,50), p=0,42; косяков 27,3 против 48,2 (p=0,06)
+numbers:
+  taken: [0.06, 0.38, 0.42, 0.76, 1.5, 27.3, 48.2, 103]
 accessed: 2026-11-26
 ---
 

@@ -7,6 +7,8 @@ read: abstract
 year: 2014
 title: A randomized, double-blind, placebo-controlled trial of quetiapine in patients with bipolar disorder, mixed or depressed phase, and alcohol dependence.
 taken: БАР + алкоголь: кветиапин, 90 человек — по напиткам и настроению разницы нет; вес +2,9 lb против −2,0 на 6 неделе (p = 0,03), акатизия +0,40 против −0,52 (p = 0,04)
+numbers:
+  taken: [0.03, 0.04, 0.4, 0.52, 2, 2.9, 6, 90]
 accessed: 2026-11-25
 ---
 

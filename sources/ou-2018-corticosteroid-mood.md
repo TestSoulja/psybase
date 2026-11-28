@@ -7,6 +7,8 @@ read: abstract
 year: 2018
 title: "Rate of Corticosteroid-Induced Mood Changes in Patients with Inflammatory Bowel Disease: A Prospective Study."
 taken: "53 амбулаторных пациента с ВЗК на преднизолоне: изменение настроения через 2 недели у 49,1%, в основном в сторону (гипо)мании; молодой возраст — фактор риска; к концу снижения дозы состояние вернулось к исходному"
+numbers:
+  taken: [2, 49.1, 53]
 accessed: 2026-11-27
 ---
 

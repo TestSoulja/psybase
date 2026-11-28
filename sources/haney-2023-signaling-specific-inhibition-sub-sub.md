@@ -7,6 +7,8 @@ read: abstract
 year: 2023
 title: Signaling-specific inhibition of the CB<sub>1</sub> receptor for cannabis use disorder: phase 1 and phase 2a randomized trials.
 taken: AEF0117, сигнал-специфичный ингибитор CB1: позитивные субъективные эффекты каннабиса −19% и −38% против плацебо (P<0,04), самоадминистрация снижена (P<0,05), отмену не провоцировал; фазы 1 и 2a
+numbers:
+  taken: [0.04, 0.05, 1, 2, 19, 38, 117]
 accessed: 2026-11-26
 ---
 

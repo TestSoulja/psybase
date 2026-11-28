@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: "Using Screening Scales for Bipolar Disorder in Epidemiologic Studies: Lessons Not Yet Learned."
 taken: "MDQ в общей популяции: чувствительность 28,1%, специфичность 97,2%; при распространённости 1,7% PPV 14,8%"
+numbers:
+  taken: [1.7, 14.8, 28.1, 97.2]
 accessed: 2026-11-27
 ---
 

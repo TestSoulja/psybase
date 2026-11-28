@@ -7,6 +7,8 @@ read: abstract
 year: 2006
 title: Early onset of selective serotonin reuptake inhibitor antidepressant action — systematic review and meta-analysis
 taken: 28 РКИ, n = 5872, СИОЗС против плацебо; улучшение к концу 1-й недели; снижение HAMD на 50 % за неделю — RR 1,64 (1,2–2,25); дальше улучшение идёт с убывающей скоростью минимум 6 недель
+numbers:
+  taken: [1, 1.2, 1.64, 2.25, 6, 28, 50, 5872]
 accessed: 2026-11-25
 ---
 

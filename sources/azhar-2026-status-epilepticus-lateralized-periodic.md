@@ -7,6 +7,8 @@ read: abstract
 year: 2026
 title: Status Epilepticus and Lateralized Periodic Discharges (LPDs) in Cannabis Withdrawal Syndrome: A Case Report and Review of the Literature.
 taken: 53-летняя женщина: тонико-клонический статус после резкой отмены каннабиса; автор пишет «в редких случаях» — это серия из одного случая
+numbers:
+  taken: [53]
 accessed: 2026-11-26
 ---
 

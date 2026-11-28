@@ -7,6 +7,8 @@ read: abstract
 year: 2008
 title: "Is bipolar disorder overdiagnosed?"
 taken: "700 амбулаторных пациентов: меньше половины тех, кто сообщал о ранее поставленном БАР, подтвердили его по SCID; у подтверждённых семейный риск был выше"
+numbers:
+  taken: [700]
 accessed: 2026-11-27
 ---
 

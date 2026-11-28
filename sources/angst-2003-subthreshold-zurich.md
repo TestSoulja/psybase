@@ -7,6 +7,8 @@ read: abstract
 year: 2003
 title: "Toward a re-definition of subthreshold bipolarity: epidemiology and proposed criteria for bipolar-II, minor bipolar disorders and hypomania."
 taken: "Цюрихская когорта, 20 лет наблюдения: широкий БАР-II 10,9%, мягкое биполярное расстройство 9,4%, чистая гипомания 3,3%, весь мягкий спектр 23,7% против 24,6% депрессивного спектра"
+numbers:
+  taken: [3.3, 9.4, 10.9, 20, 23.7, 24.6]
 accessed: 2026-11-27
 ---
 

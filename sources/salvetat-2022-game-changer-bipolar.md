@@ -7,6 +7,8 @@ read: abstract
 year: 2022
 title: A game changer for bipolar disorder diagnosis using RNA editing-based biomarkers.
 taken: EDIT-B, открытие: 410 человек (267 депрессивных против 143 контролей, затем 160 МДР против 95 БАР) — депрессия против контроля AUC 0,930 (0,879–0,982), Se 84,0% / Sp 87,1%; БАР против МДР AUC 0,935, Se 90,9% / Sp 84,6%
+numbers:
+  taken: [0.879, 0.93, 0.935, 0.982, 84, 84.6, 87.1, 90.9, 95, 143, 160, 267, 410]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

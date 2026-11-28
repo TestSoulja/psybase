@@ -7,6 +7,8 @@ read: abstract
 year: 2016
 title: A randomized, placebo-controlled proof-of-concept trial of adjunctive topiramate for alcohol use disorders in bipolar disorder.
 taken: БАР + алкоголь: топирамат, 12 человек — завершили 2/5 (40%) против 5/7 (71%), меньше улучшения, плохая переносимость, набор провален
+numbers:
+  taken: [2, 5, 7, 12, 40, 71]
 accessed: 2026-11-25
 ---
 

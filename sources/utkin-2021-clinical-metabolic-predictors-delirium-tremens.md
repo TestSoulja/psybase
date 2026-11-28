@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: [Clinical and metabolic predictors for delirium tremens].
 taken: 506 пациентов: 393 с делирием против 113 без осложнений; прогностически значимы гипонатриемия, тромбоцитопения и тахикардия; это специализированная выборка, а не популяция
+numbers:
+  taken: [113, 393, 506]
 accessed: 2026-11-25
 ---
 

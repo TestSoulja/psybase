@@ -7,6 +7,8 @@ read: abstract
 year: 2021
 title: Diagnostic conversion to bipolar disorder in unipolar depressed patients in Hong Kong: A 20-year follow-up study.
 taken: Гонконг, ~20 лет: 19,5%, среднее время конверсии 10,8 года, около 1% в год в первые 10 лет; умерли от суицида 9,0% неконвертировавших против 3,5% конвертировавших
+numbers:
+  taken: [1, 3.5, 9, 10, 10.8, 19.5, 20]
 accessed: 2026-11-25
 ---
 Аннотация открыта 25.11.2026 через Europe PMC, PMID сверен пакетно (`hitCount` совпал с числом запрошенных), DOI проверен через doi.org (`responseCode 1`).

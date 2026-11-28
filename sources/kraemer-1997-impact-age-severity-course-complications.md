@@ -7,6 +7,8 @@ read: abstract
 year: 1997
 title: Impact of age on the severity, course, and complications of alcohol withdrawal.
 taken: 284 госпитализированных: возраст 60 лет и старше повышал шанс делирия (aOR 4,7; 1,5–15,0)
+numbers:
+  taken: [1.5, 4.7, 15, 60, 284]
 accessed: 2026-11-25
 ---
 
