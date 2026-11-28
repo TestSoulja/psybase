@@ -18,43 +18,31 @@
  * различные слаги; `before_sources` — только до заголовка «## Источники».
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
+import { buildChipLabels } from './chip-label.mjs';
+import { parseUnits, makeVisible } from './markdown-units.mjs';
+import { countNumbers, numberPlaces } from './number-places.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const TOPICS = join(ROOT, 'topics');
+const SOURCES = join(ROOT, 'sources');
 
 const NUMBER_METHOD =
   'цифры с необязательной десятичной запятой/точкой; тысячи с пробелом склеиваются; ' +
   'диапазон даёт два числа; не считаются front-matter, блоки ```, inline-код, ' +
-  'Markdown-ссылки и внешние URL';
+  'Markdown-ссылки и внешние URL; places — где стоит число: prose (абзацы и пункты ' +
+  'до «## Источники»), tables, cards (после «## Источники»), headings; chart — блоки ' +
+  '```chart, они вне total (значения дублируют прозу дословно); ' +
+  'prose + tables + cards + headings = total';
 const CHIP_METHOD =
   'ссылка `](../sources/<slug>.md)`; total — все вхождения, unique — различные слаги; ' +
   'before_sources — до заголовка «## Источники»';
 
-function stripFrontMatter(text) {
-  return text.replace(/^\uFEFF/, '').replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
-}
-
-function countNumbers(raw) {
-  let s = stripFrontMatter(raw)
-    .replace(/```[\s\S]*?```/g, ' ')
-    .replace(/`[^`]*`/g, ' ')
-    .replace(/\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)/g, ' ')
-    .replace(/https?:\/\/\S+/g, ' ');
-  let previous;
-  do {
-    previous = s;
-    s = s.replace(/(\d)[ \u00A0\u202F](?=\d{3}(?!\d))/g, '$1');
-  } while (s !== previous);
-  const tokens = s.match(/\d+(?:[.,]\d+)?/g) ?? [];
-  return { total: tokens.length, unique: new Set(tokens).size };
-}
-
 function countChips(raw) {
-  const text = stripFrontMatter(raw);
+  const text = raw.replace(/^\uFEFF/, '').replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
   const re = /\]\(\.\.\/sources\/([a-z0-9-]+)\.md(?:,\s*`[^`]+`)?\)/g;
   const all = [...text.matchAll(re)].map((m) => m[1]);
   const cut = text.indexOf('\n## Источники');
@@ -66,6 +54,30 @@ function countChips(raw) {
     before_sources_total: before.length,
     before_sources_unique: new Set(before).size,
   };
+}
+
+let VISIBLE = null;
+function visible() {
+  if (!VISIBLE) {
+    VISIBLE = makeVisible(
+      buildChipLabels(
+        readdirSync(SOURCES)
+          .filter((f) => f.endsWith('.md'))
+          .map((f) => f.slice(0, -3)),
+      ),
+    );
+  }
+  return VISIBLE;
+}
+
+// Знаки прозы: абзацы и пункты до «## Источники», тем же разбором и той же
+// видимой подписью, что в readability.mjs. Карточки-ссылки в знаменатель не
+// входят: это библиография, а не текст для чтения.
+function proseChars(raw) {
+  const cut = raw.indexOf('\n## Источники');
+  const body = cut >= 0 ? raw.slice(0, cut) : raw;
+  const shown = visible();
+  return parseUnits(body).reduce((n, u) => n + shown(u.text).length, 0);
 }
 
 function readability(slugs) {
@@ -143,6 +155,16 @@ const topics = slugs.map((slug) => {
   const raw = readFileSync(join(TOPICS, slug, 'ru.md'), 'utf8');
   const r = bySlug.get(slug);
   if (!r) throw new Error(`readability.mjs не вернул тему «${slug}»`);
+  const nums = countNumbers(raw);
+  const place = numberPlaces(raw);
+  const counted =
+    place.prose.length + place.tables.length + place.cards.length + place.headings.length;
+  if (counted !== nums.total) {
+    throw new Error(
+      `разбивка чисел по месту не сходится: ${counted} ≠ ${nums.total} (${slug})`,
+    );
+  }
+  const chars = proseChars(raw);
   return {
     slug,
     file,
@@ -156,7 +178,21 @@ const topics = slugs.map((slug) => {
       long: r.long,
     },
     source_links: countChips(raw),
-    numbers: countNumbers(raw),
+    numbers: {
+      total: nums.total,
+      unique: nums.unique,
+      places: {
+        prose: place.prose.length,
+        tables: place.tables.length,
+        cards: place.cards.length,
+        headings: place.headings.length,
+        chart: place.chart.length,
+      },
+      chart_in_total: false,
+      prose_chars: chars,
+      per_1000_prose: Number(((place.prose.length / chars) * 1000).toFixed(2)),
+      table_share: Number((place.tables.length / nums.total).toFixed(4)),
+    },
   };
 });
 

@@ -25,6 +25,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { buildChipLabels } from './chip-label.mjs';
+import { parseUnits, makeVisible } from './markdown-units.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const TOPICS = join(ROOT, 'topics');
@@ -42,84 +43,9 @@ function chipLabels() {
   return CHIP_LABELS;
 }
 
-function parseUnits(text) {
-  const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
-  let i = 0;
-  if (lines[0] === '---') {
-    i = 1;
-    while (i < lines.length && lines[i] !== '---') i++;
-    i++;
-  }
-  const units = [];
-  let fence = false;
-  while (i < lines.length) {
-    const line = lines[i];
-    if (/^```/.test(line)) {
-      fence = !fence;
-      i++;
-      continue;
-    }
-    if (fence) {
-      i++;
-      continue;
-    }
-    if (/^#{1,6}\s/.test(line) || !line.trim() || /^\|/.test(line)) {
-      i++;
-      continue;
-    }
-    if (/^- /.test(line)) {
-      const start = i + 1;
-      const buf = [line.slice(2)];
-      i++;
-      while (
-        i < lines.length &&
-        lines[i].trim() &&
-        !/^- /.test(lines[i]) &&
-        !/^#{1,6}\s/.test(lines[i]) &&
-        !/^```/.test(lines[i]) &&
-        !/^\|/.test(lines[i])
-      ) {
-        buf.push(lines[i]);
-        i++;
-      }
-      units.push({ kind: 'li', line: start, text: buf.join(' ').replace(/\s+/g, ' ').trim() });
-      continue;
-    }
-    const start = i + 1;
-    const buf = [line];
-    i++;
-    while (
-      i < lines.length &&
-      lines[i].trim() &&
-      !/^- /.test(lines[i]) &&
-      !/^#{1,6}\s/.test(lines[i]) &&
-      !/^```/.test(lines[i]) &&
-      !/^\|/.test(lines[i])
-    ) {
-      buf.push(lines[i]);
-      i++;
-    }
-    units.push({ kind: 'p', line: start, text: buf.join(' ').replace(/\s+/g, ' ').trim() });
-  }
-  return units;
-}
-
-// Ссылка → её видимая подпись. Чип источника на странице показывает
-// `автор-год` (build.mjs, chip-label.mjs), а не полный слаг: замер должен
-// считать то же, что читатель видит на странице. Остальные ссылки — по подписи.
-// URL с одной парой скобок (DOI, страницы) не обрывает разбор на первой «)».
-// `**` и обратные кавычки остаются: это и есть договорённость замера,
-// записанная в STATUS.md.
-function visible(text) {
-  return text
-    .replace(
-      /\[([^\]]*)\]\(\.\.\/sources\/([a-z0-9-]+)\.md(?:,\s*`[a-z]+`)?\)/g,
-      (m, label, id) => chipLabels().get(id) ?? label,
-    )
-    .replace(/\[([^\]]*)\]\((?:[^()]|\([^()]*\))*\)/g, '$1')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
+// Разбор единиц и видимая подпись — общий модуль: тем же кодом считают
+// text-stats.mjs (числа по месту) и numguard.mjs (число без карточки).
+const visible = makeVisible(chipLabels());
 
 const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 
