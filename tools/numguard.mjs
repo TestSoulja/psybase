@@ -1,13 +1,25 @@
 #!/usr/bin/env node
 /**
- * Страж: число в абзаце или пункте списка без карточки в том же блоке.
+ * Страж: число в блоке против карточки источника.
  *
  * Правило базы: пункт без источника — не пункт. Число — тоже пункт. Если в
  * блоке есть цифра, но нет чипа `](../sources/<slug>.md)`, читатель не может
  * проверить, откуда она, и `npm run check` падает.
  *
- * Проверяются все темы. Долг тем, которые ещё не проходили редактуру, заморожен
- * в `docs/plans/numguard-baseline.json` в трёх разделах:
+ * Второе правило: если чип есть, число должно быть в карточке. Карточка хранит
+ * подтверждённые числа в необязательном поле `numbers:` — нормализованный
+ * список (пробелы разрядов убраны, десятичная запятая → точка, диапазон двумя
+ * значениями). Старые карточки без поля валидны: блок с таким чипом попадает
+ * в счётчик «непроверяемых», а не в ошибку. Счётчик заморожен и может только
+ * сокращаться.
+ *
+ * Три исхода для блока с числом и чипом:
+ *   - `confirmed` — каждое число блока есть в числах хотя бы одной карточки;
+ *   - `missing` — карточки заполнены, но числа в них нет: ошибка exit 1;
+ *   - `empty` — у карточки поле не заполнено: счётчик «непроверяемых».
+ *
+ * Долг тем, которые ещё не проходили редактуру, заморожен в
+ * `docs/plans/numguard-baseline.json` в трёх разделах:
  *   - `podpisat` — карточка есть и число в ней есть: лечится чипом;
  *   - `card` — источник назван, но карточка числа не содержит: лечится карточкой;
  *   - `not_number` — не измерение: код, номер гайдлайна, год, HTTP.
@@ -17,10 +29,13 @@
  * Послабления — только там, где цифра не является измерением:
  *   - раздел «Не нашёл»: числа описывают сам поиск (коды ответов, PMID,
  *     сколько записей просмотрено), карточек у него нет по устройству;
- *   - имена и коды: МКБ-11, DSM-5, DSM-IV, ICD-11, 6C40.1, QE10;
+ *   - имена и коды: МКБ-11, DSM-5, DSM-IV, ICD-11, 6C40.1, 6C41.1, QE10,
+ *     QE11.1, NICE CG185 / NG222, гайдлайн CG38;
  *   - номер экстренной помощи 112 и возрастной порог 18+;
  *   - коды HTTP (200, 302, 403, 404, 429, 500): доступность источника,
  *     а не результат исследования;
+ *   - годы (1980-х, 2001–2002, 2023) — дата, а не замер;
+ *   - «глава 24» — номер главы МКБ, а не число;
  *   - inline-код и ссылки: подпись чипа содержит год, это не число текста.
  *
  *   node tools/numguard.mjs            — проверить все темы
@@ -34,19 +49,28 @@ import { parseUnits, chipSlugs } from './markdown-units.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const TOPICS = join(ROOT, 'topics');
+const SOURCES = join(ROOT, 'sources');
 
 /** Файл замороженного долга. */
 export const BASELINE_PATH = join(ROOT, 'docs', 'plans', 'numguard-baseline.json');
 
 /**
- * Предел долга: 23 блока в разделе «подписать». Число в коде, а не только в
+ * Предел долга: 0 блоков в разделе «подписать». Число в коде, а не только в
  * файле, чтобы дописать новое нарушение в JSON было недостаточно — проверка
- * упадёт. Уменьшать можно: предел опускается вместе с baseline в одной правке.
+ * упадёт. Подписывать больше нечего: всё, что осталось, — вопросы к карточкам.
+ * Уменьшать можно: предел опускается вместе с baseline в одной правке.
  */
-export const BASELINE_LIMIT = 23;
+export const BASELINE_LIMIT = 0;
 
-/** Общий счёт трёх разделов: 42. Тоже не растёт, но лимитом долга не является. */
-export const BASELINE_TOTAL = 42;
+/** Общий счёт трёх разделов: 13. Тоже не растёт, но лимитом долга не является. */
+export const BASELINE_TOTAL = 13;
+
+/**
+ * Предел «непроверяемых» блоков: чип есть, у карточки поле `numbers:` не
+ * заполнено. Счётчик может только сокращаться — заполнение карточки переводит
+ * блок в `confirmed` или, если числа в карточке нет, в ошибку.
+ */
+export const UNVERIFIABLE_LIMIT = 548;
 
 /** Разделы baseline в порядке отчёта. */
 export const BASELINE_BUCKETS = ['podpisat', 'card', 'not_number'];
@@ -61,11 +85,14 @@ const EXEMPT = [
   /МКБ-\d+/gi, // без \b: кириллица для \b — не слово
   /\bDSM-(?:5-TR|5|IV|III-R|III)\b/g,
   /\bICD-\d+\b/g,
-  /\b6C40(?:\.\d+)?\b/g,
-  /\bQE10\b/g,
+  /\b6C\d+(?:\.\d+)?\b/g, // МКБ-11: 6C40.1, 6C41.20, 6C42
+  /\bQE\d+(?:\.\d+)?\b/g, // МКБ-11: QE10, QE11.1
+  /\b(?:CG|NG)\d+\b/g, // гайдлайны NICE: CG185, NG222, CG38
   /\b112\b/g,
   /\b18\+/g,
   /\b(?:200|301|302|403|404|429|500|502|503)\b/g, // коды HTTP
+  /\b(?:19|20)\d{2}\b/g, // годы: 1980-х, 2001–2002, 2023
+  /глав[аеуы]\s+\d+/gi, // «глава 24» — номер главы, не замер
 ];
 
 function sectionAt(lines, line) {
@@ -89,7 +116,93 @@ export function unbackedNumbers(text) {
   return s.match(/\d+(?:[.,]\d+)?/g) ?? [];
 }
 
-/** Нарушения в одной теме: [{line, kind, numbers, text}]. */
+/** Числа блока в нормализованном виде: `12,8` → `12.8`, `1 912` → `1912`. */
+export function canonicalNumbers(text) {
+  return unbackedNumbers(text).map((x) => String(Number(x.replace(',', '.'))));
+}
+
+/** Front-matter карточки без ограничителей `---`. */
+function frontMatter(text) {
+  const m = String(text)
+    .replace(/^\uFEFF/, '')
+    .match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  return m ? m[1] : null;
+}
+
+/** Список чисел из строки: `[1, 2.5]`, `1, 2.5` или блок `- 1`. */
+export function parseNumberList(value) {
+  const out = new Set();
+  for (const item of String(value).split(',')) {
+    const s = item
+      .trim()
+      .replace(/^["']|["']$/g, '')
+      .replace(/[\s\u00A0\u202F]/g, '')
+      .replace(',', '.');
+    if (!s) continue;
+    const n = Number(s);
+    if (Number.isFinite(n)) out.add(String(n));
+  }
+  return out;
+}
+
+/**
+ * Числа из поля `numbers:` карточки. `null` — поля нет (старая карточка);
+ * пустое множество — поле есть, но чисел в нём нет.
+ */
+export function cardNumberSet(text) {
+  const fm = frontMatter(text);
+  if (!fm) return null;
+  const lines = fm.split(/\r?\n/);
+  const i = lines.findIndex((line) => /^numbers:\s*(.*)$/.test(line));
+  if (i < 0) return null;
+  const rest = lines[i].match(/^numbers:\s*(.*)$/)[1].trim();
+  let items = [];
+  if (rest.startsWith('[')) {
+    items = rest.replace(/^\[/, '').replace(/\]$/, '').split(',');
+  } else if (rest) {
+    items = rest.split(',');
+  } else {
+    for (let j = i + 1; j < lines.length; j++) {
+      const m = lines[j].match(/^\s*-\s*(.+)$/);
+      if (!m) break;
+      items.push(m[1]);
+    }
+  }
+  return parseNumberList(items.join(','));
+}
+
+/** Числа карточки по слагу: `null`, если поля `numbers:` нет. */
+export function readCardNumbers(slug) {
+  const path = join(SOURCES, slug + '.md');
+  if (!existsSync(path)) return null;
+  return cardNumberSet(readFileSync(path, 'utf8'));
+}
+
+/** Строки таблиц с чипом: остальные строки этим стражем не проверяются. */
+export function tableUnits(text) {
+  const lines = String(text)
+    .replace(/^\uFEFF/, '')
+    .split(/\r?\n/);
+  const out = [];
+  let fence = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^\s*```/.test(line)) {
+      fence = !fence;
+      continue;
+    }
+    if (fence) continue;
+    if (!/^\s*\|/.test(line)) continue;
+    if (/^\s*\|[\s:|-]+\|\s*$/.test(line)) continue;
+    const next = lines[i + 1] ?? '';
+    if (/^\s*\|[\s:|-]+\|\s*$/.test(next)) continue; // шапка
+    if (!chipSlugs(line).length) continue; // чип не в строке — вне этого стража
+    out.push({ kind: 'tr', line: i + 1, text: line.replace(/\s+/g, ' ').trim() });
+  }
+  return out;
+}
+
+/** Нарушения в одной теме: [{line, kind, numbers, text}] — блок без чипа. */
 export function findViolations(raw) {
   const text = String(raw).replace(/^\uFEFF/, '');
   const lines = text.split(/\r?\n/);
@@ -110,6 +223,69 @@ export function findViolations(raw) {
   return violations;
 }
 
+/**
+ * Сверка чисел с карточками: строки с чипом (абзацы, пункты, строки таблиц).
+ * `readCard` подменяется в тестах.
+ */
+export function numberOutcomes(raw, readCard = readCardNumbers) {
+  const text = String(raw).replace(/^\uFEFF/, '');
+  const lines = text.split(/\r?\n/);
+  const checks = [];
+  let confirmed = 0;
+  let missing = 0;
+  let empty = 0;
+  for (const unit of [...parseUnits(text), ...tableUnits(text)]) {
+    const section = sectionAt(lines, unit.line);
+    if (section && EXEMPT_SECTIONS.has(section)) continue;
+    const numbers = canonicalNumbers(unit.text);
+    if (!numbers.length) continue;
+    const chips = chipSlugs(unit.text);
+    if (!chips.length) continue;
+    let hasEmpty = false;
+    const found = new Set();
+    for (const slug of chips) {
+      const set = readCard(slug);
+      if (!set || set.size === 0) {
+        hasEmpty = true;
+        continue;
+      }
+      for (const n of set) found.add(n);
+    }
+    const absent = [...new Set(numbers)].filter((n) => !found.has(n));
+    let status;
+    if (!absent.length) {
+      status = 'confirmed';
+      confirmed++;
+    } else if (hasEmpty) {
+      status = 'empty';
+      empty++;
+    } else {
+      status = 'missing';
+      missing++;
+    }
+    checks.push({
+      line: unit.line,
+      kind: unit.kind,
+      chips,
+      numbers: [...new Set(numbers)],
+      absent,
+      status,
+    });
+  }
+  return { checks, confirmed, missing, empty };
+}
+
+/** Сколько карточек имеют непустое поле `numbers:`. */
+export function cardsWithNumbers() {
+  const files = readdirSync(SOURCES).filter((f) => f.endsWith('.md'));
+  let filled = 0;
+  for (const f of files) {
+    const set = cardNumberSet(readFileSync(join(SOURCES, f), 'utf8'));
+    if (set && set.size) filled++;
+  }
+  return { total: files.length, filled };
+}
+
 function isDraft(raw) {
   const m = String(raw).replace(/^\uFEFF/, '').match(/^---\r?\n([\s\S]*?)\r?\n---/);
   return Boolean(m && /^draft:\s*true\s*$/m.test(m[1]));
@@ -125,8 +301,8 @@ export function allTopics() {
 }
 
 /**
- * Замороженный долг: {schema, limit, total, counts, buckets: {podpisat, card,
- * not_number}, где каждый раздел — {slug: [{line, text, why?}]}}.
+ * Замороженный долг: {schema, limit, total, unverifiable, counts, buckets:
+ * {podpisat, card, not_number}, где каждый раздел — {slug: [{line, text, why?}]}}.
  *
  * `flattenBaseline` сводит три раздела в один список записей с меткой `bucket`:
  * сверка нарушений не зависит от того, в каком разделе долг записан.
@@ -222,6 +398,12 @@ function main() {
     console.log(`✖ baseline: total ${baseline.total} ≠ записей ${baseCount} ≠ пределу ${BASELINE_TOTAL}`);
     process.exit(1);
   }
+  if (baseline.unverifiable !== UNVERIFIABLE_LIMIT) {
+    console.log(
+      `✖ baseline: «непроверяемых» ${baseline.unverifiable} ≠ пределу в коде ${UNVERIFIABLE_LIMIT}`,
+    );
+    process.exit(1);
+  }
   if (counts.podpisat > BASELINE_LIMIT) {
     console.log(`✖ baseline вырос: «подписать» ${counts.podpisat} > ${BASELINE_LIMIT}; в baseline нельзя добавлять нарушения`);
     process.exit(1);
@@ -231,8 +413,12 @@ function main() {
   let freshTotal = 0;
   let knownTotal = 0;
   let resolvedTotal = 0;
+  let confirmedTotal = 0;
+  let missingTotal = 0;
+  let emptyTotal = 0;
   for (const slug of topics) {
-    const violations = checkTopic(slug);
+    const raw = readFileSync(join(TOPICS, slug, 'ru.md'), 'utf8');
+    const violations = findViolations(raw);
     const { known, fresh, resolved } = compareToBaseline(violations, baseTopics[slug] ?? []);
     knownTotal += known.length;
     freshTotal += fresh.length;
@@ -254,10 +440,36 @@ function main() {
       const lines = resolved.map((e) => `${e.line}[${e.bucket}]`).join(', ');
       console.log(`· ${slug}: baseline можно сократить на ${resolved.length} (${lines})`);
     }
+
+    const outcomes = numberOutcomes(raw);
+    confirmedTotal += outcomes.confirmed;
+    missingTotal += outcomes.missing;
+    emptyTotal += outcomes.empty;
+    for (const c of outcomes.checks) {
+      if (c.status === 'missing') {
+        console.log(
+          `✖ ${slug}:${c.line} (${c.kind}) — нет в карточке: ${c.absent.join(', ')} ` +
+            `[${c.chips.join(', ')}]`,
+        );
+      }
+    }
   }
+
+  const cards = cardsWithNumbers();
 
   if (freshTotal) {
     console.log(`\n✖ новые числа без карточки: ${freshTotal} (baseline ${baseCount})`);
+    process.exit(1);
+  }
+  if (missingTotal) {
+    console.log(`\n✖ числа без подтверждения карточкой: ${missingTotal} блоков`);
+    process.exit(1);
+  }
+  if (emptyTotal > UNVERIFIABLE_LIMIT) {
+    console.log(
+      `\n✖ «непроверяемых» стало больше: ${emptyTotal} > ${UNVERIFIABLE_LIMIT}; ` +
+        `счётчик можно только сокращать`,
+    );
     process.exit(1);
   }
   console.log(
@@ -266,6 +478,11 @@ function main() {
       `${counts.not_number} не число = ${baseCount}` +
       `${resolvedTotal ? `, можно сократить на ${resolvedTotal}` : ''}` +
       `${knownTotal ? `; известный долг ${knownTotal}` : ''}`,
+  );
+  console.log(
+    `✔ числа: подтверждено ${confirmedTotal} блоков; нет в карточке ${missingTotal}; ` +
+      `карточка без чисел ${emptyTotal} (предел ${UNVERIFIABLE_LIMIT}); ` +
+      `карточек с numbers ${cards.filled} из ${cards.total}`,
   );
 }
 

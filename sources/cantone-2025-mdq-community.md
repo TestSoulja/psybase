@@ -7,6 +7,7 @@ read: abstract
 year: 2025
 title: "The Inaccuracy of the Mood Disorder Questionnaire for Bipolar Disorder in a Community Sample: From the \"DYMERS\" Construct Toward a New Instrument for Detecting Vulnerable Conditions."
 taken: "4 999 взрослых в Италии, 2 337 пригодных: MDQ при пороге ≥7 — чувствительность 42,9%, специфичность 96,2%; как скрининг в общей популяции ограничен"
+numbers: [7, 42.9, 96.2, 2337, 4999]
 accessed: 2026-11-27
 ---
 

@@ -7,6 +7,7 @@ read: full
 year: 2024
 title: Depression with comorbid borderline personality disorder — could ketamine be a treatment catalyst?
 taken: ПРЛ диагностируется у 10–30% пациентов с большим депрессивным расстройством; частота БДР среди людей с ПРЛ превышает 80%; коморбидность связана с более тяжёлыми симптомами, худшим функционированием, большей резистентностью к лечению и повышенной суицидальностью
+numbers: [10, 30, 80]
 accessed: 2026-11-25
 ---
 

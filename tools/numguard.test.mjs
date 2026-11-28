@@ -3,7 +3,21 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { findViolations, unbackedNumbers, allTopics, compareToBaseline, loadBaseline, flattenBaseline, bucketCounts, BASELINE_LIMIT, BASELINE_TOTAL } from './numguard.mjs';
+import {
+  findViolations,
+  unbackedNumbers,
+  allTopics,
+  compareToBaseline,
+  loadBaseline,
+  flattenBaseline,
+  bucketCounts,
+  cardNumberSet,
+  numberOutcomes,
+  cardsWithNumbers,
+  BASELINE_LIMIT,
+  BASELINE_TOTAL,
+  UNVERIFIABLE_LIMIT,
+} from './numguard.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 
@@ -42,8 +56,9 @@ test('чип в том же блоке снимает нарушение', () =>
   assert.ok(!v.some((x) => x.text.startsWith('пункт 7 с карточкой')));
 });
 
-test('коды, 112 и HTTP-коды не считаются числом утверждения', () => {
+test('коды, годы и номера гайдлайнов не считаются числом утверждения', () => {
   assert.deepEqual(unbackedNumbers('МКБ-11, DSM-5, 6C40.1, QE10, 112, 403, 18+'), []);
+  assert.deepEqual(unbackedNumbers('NICE CG185, NG222, CG38, 403, 1980-х, глава 24'), []);
   assert.deepEqual(unbackedNumbers('смертность 12,8%'), ['12,8']);
 });
 
@@ -52,43 +67,99 @@ test('раздел «Не нашёл» не проверяется', () => {
   assert.ok(!v.some((x) => x.text.includes('результат поиска')));
 });
 
-test('живые темы проходят стража: новых нарушений нет', () => {
+test('numbers: поле карточки — необязательное и нормализованное', () => {
+  const inline = cardNumberSet('---\nnumbers: [12, 4.5, 1912]\n---\n');
+  assert.deepEqual([...inline].sort(), ['12', '1912', '4.5']);
+  const block = cardNumberSet('---\nnumbers:\n  - 8\n  - 22\n---\n');
+  assert.deepEqual([...block].sort(), ['22', '8']);
+  assert.equal(cardNumberSet('---\ntaken: без чисел\n---\n'), null);
+  assert.deepEqual([...cardNumberSet('---\nnumbers: []\n---\n')], []);
+});
+
+test('три исхода: подтверждено, нет в карточке, карточка пуста', () => {
+  const raw = `---
+slug: test
+---
+
+## Что это
+
+Число 1,5 [a](../sources/a-2020.md, \`meta\`).
+
+Число 1,6 [a](../sources/a-2020.md, \`meta\`).
+
+Число 1,6 [b](../sources/b-2020.md, \`meta\`).
+`;
+  const read = (slug) => (slug === 'a-2020' ? new Set(['1.5']) : null);
+  const o = numberOutcomes(raw, read);
+  assert.equal(o.confirmed, 1);
+  assert.equal(o.missing, 1);
+  assert.equal(o.empty, 1);
+  const missing = o.checks.find((c) => c.status === 'missing');
+  assert.deepEqual(missing.absent, ['1.6']);
+});
+
+test('строка таблицы с чипом проверяется, без чипа — вне стража', () => {
+  const raw = `---
+slug: test
+---
+
+## Что это
+
+| Что | Число | Источник |
+|---|---|---|
+| строка | 1,6 | [a](../sources/a-2020.md, \`meta\`) |
+| без чипа | 9 | — |
+`;
+  const o = numberOutcomes(raw, () => new Set(['1.5']));
+  assert.equal(o.missing, 1);
+  const [row] = o.checks.filter((c) => c.kind === 'tr');
+  assert.deepEqual(row.absent, ['1.6']);
+});
+
+test('живые темы проходят стража: чисел без карточки нет', () => {
   const baseline = loadBaseline();
   const topics = allTopics();
   assert.ok(topics.length >= 11);
   const byTopic = flattenBaseline(baseline);
   const counts = bucketCounts(baseline);
-  for (const [slug, entries] of Object.entries(byTopic)) {
+  let empty = 0;
+  for (const slug of topics) {
     const raw = readFileSync(join(ROOT, 'topics', slug, 'ru.md'), 'utf8');
-    const { fresh } = compareToBaseline(findViolations(raw), entries);
+    const { fresh } = compareToBaseline(findViolations(raw), byTopic[slug] ?? []);
     assert.deepEqual(fresh, [], slug);
+    const o = numberOutcomes(raw);
+    assert.equal(o.missing, 0, slug);
+    empty += o.empty;
   }
+  assert.ok(empty <= UNVERIFIABLE_LIMIT, `непроверяемых ${empty} > ${UNVERIFIABLE_LIMIT}`);
   assert.equal(baseline.limit, BASELINE_LIMIT);
   assert.equal(counts.podpisat, BASELINE_LIMIT);
   assert.equal(counts.podpisat + counts.card + counts.not_number, BASELINE_TOTAL);
+  assert.equal(baseline.unverifiable, UNVERIFIABLE_LIMIT);
 });
 
 test('лимит долга — только раздел «подписать»', () => {
   const baseline = loadBaseline();
   const counts = bucketCounts(baseline);
   assert.ok(counts.card > 0, 'в каталоге должен быть раздел «не подтверждено карточкой»');
-  assert.ok(counts.not_number > 0, 'в каталоге должен быть раздел «не число»');
+  assert.equal(counts.not_number, 0, 'коды и годы больше не числятся долгом');
   assert.equal(baseline.limit, counts.podpisat);
   assert.equal(baseline.total, BASELINE_TOTAL);
   assert.ok(BASELINE_LIMIT < BASELINE_TOTAL);
 });
 
-test('запись из «не число» гасит нарушение так же, как из «подписать»', () => {
+test('карточки с numbers: считаются и их не меньше двадцати трёх', () => {
+  const cards = cardsWithNumbers();
+  assert.equal(cards.total, 607);
+  assert.ok(cards.filled >= 23, `карточек с numbers ${cards.filled}`);
+});
+
+test('подписывать больше нечего: раздел «подписать» пуст', () => {
   const baseline = loadBaseline();
-  const entries = flattenBaseline(baseline).bipolar;
-  const entry = entries.find((e) => e.bucket === 'not_number');
-  assert.ok(entry, 'у bipolar должна быть запись «не число»');
-  const raw = readFileSync(join(ROOT, 'topics', 'bipolar', 'ru.md'), 'utf8');
-  const violation = findViolations(raw).find((v) => v.text === entry.text);
-  assert.ok(violation, 'блок из baseline должен всё ещё нарушать');
-  const { known, fresh } = compareToBaseline([violation], [entry]);
-  assert.equal(known.length, 1);
-  assert.deepEqual(fresh, []);
+  const counts = bucketCounts(baseline);
+  assert.equal(BASELINE_LIMIT, 0);
+  assert.equal(counts.podpisat, 0);
+  assert.ok(counts.card > 0, 'остаток долга — вопросы к карточкам');
 });
 
 test('новый блок вне baseline — свежее нарушение', () => {
@@ -107,4 +178,3 @@ test('сокращение baseline не падает и считается', ()
   assert.deepEqual(fresh, []);
   assert.equal(resolved.length, entries.length);
 });
-

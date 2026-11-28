@@ -7,6 +7,7 @@ read: abstract
 year: 2025
 title: "Positive predictive value of an ICD-10-based operationalization of bipolar II disorder for register-based research."
 taken: "147 пациентов, сверка с электронными картами: ICD-10-операционализация БАР-II дала PPV 73% (107 из 147)"
+numbers: [73, 107, 147]
 accessed: 2026-11-27
 ---
 

@@ -7,6 +7,7 @@ read: abstract
 year: 2018
 title: "Factors associated with false positives in MDQ screening for bipolar disorder: Insight into the construct validity of the scale."
 taken: "759 пациентов первичного звена: MDQ — чувствительность 75,0%, специфичность 74%, PPV 55%, NPV 88%; ложноположительные связаны с ПТСР, ПРЛ, расстройством употребления и детской травмой"
+numbers: [55, 74, 75, 86, 88, 759]
 accessed: 2026-11-27
 ---
 

@@ -7,6 +7,7 @@ read: abstract
 year: 2025
 title: Cannabis use disorder: an overview of treatment approaches in Europe.
 taken: Обзор лечения CUD в Европе: 8–22% пожизненных потребителей развивают расстройство; это самая частая причина первого обращения за лечением от наркотиков в Европе
+numbers: [8, 22]
 accessed: 2026-11-26
 ---
 
