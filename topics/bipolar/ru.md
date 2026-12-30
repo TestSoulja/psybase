@@ -2,7 +2,7 @@
 slug: bipolar
 title: Биполярное расстройство
 updated: 2026-12-30
-sources: 187
+sources: 190
 ---
 
 ## Что это
@@ -223,6 +223,12 @@ note: 1 044 человека с БАР в анамнезе; ретроспект
 **3 и более** эпизодов до включения
 [`judd-2008-residual-symptom-recovery`](../sources/judd-2008-residual-symptom-recovery.md, `cohort`).
 
+**Повседневные дела между эпизодами.** Даже при устойчивом настроении у людей с БАР могут сохраняться трудности в работе и быту. В метаанализе публикаций за 2007–2019 годы общие нарушения функционирования по шкале FAST выявили у 58,6 % участников в состоянии эутимии. Шкала не заменяет врача.
+[`leda-rego-2020-euthymia-fast`](../sources/leda-rego-2020-euthymia-fast.md, `meta`).
+
+В поперечном исследовании, опубликованном в 2016 году, низкий общий уровень функционирования по FAST выявили у 42 % из 468 амбулаторных пациентов с БАР в состоянии эутимии. Здесь обследовали одну группу, а в обзоре объединили данные нескольких исследований. По аннотациям неясно, совпадали ли пороги оценки и вошла ли эта выборка в обзор. Разницу между долями нельзя считать изменением со временем.
+[`samalin-2016-euthymia-fast`](../sources/samalin-2016-euthymia-fast.md, `cohort`).
+
 ### Полярность и быстрое циклирование
 
 Преобладающая полярность (28 исследований): маниакальная у **30,0 % (23,1–37,4)**,
@@ -239,6 +245,9 @@ note: 1 044 человека с БАР в анамнезе; ретроспект
 пожизненно и **22,3 %** за год, — потому что в 14 разных определениях
 «быстрое циклирование» означает разное
 [`miola-2023-prevalence-outcomes-rapid`](../sources/miola-2023-prevalence-outcomes-rapid.md, `meta`).
+
+**Лечение при быстром циклировании.** Авторы систематического обзора нашли 16 публикаций о лечении текущего эпизода или профилактике рецидива. В исследованиях участвовали небольшие группы, различались типы исходных эпизодов и способы оценки результата. По таким данным трудно сравнить варианты лечения для разных фаз БАР.
+[`roosen-2022-rapid-cycling`](../sources/roosen-2022-rapid-cycling.md, `review`).
 
 ### Смешанные состояния
 
@@ -1234,9 +1243,12 @@ NICE CG185, NG222, CG38 и гайдлайн Американской психи�
 - [`judd-2003-prospective-investigation-natural`](../sources/judd-2003-prospective-investigation-natural.md)
 - [`berk-2025-bipolar-disorder-state`](../sources/berk-2025-bipolar-disorder-state.md)
 - [`judd-2008-residual-symptom-recovery`](../sources/judd-2008-residual-symptom-recovery.md)
+- [`leda-rego-2020-euthymia-fast`](../sources/leda-rego-2020-euthymia-fast.md)
+- [`samalin-2016-euthymia-fast`](../sources/samalin-2016-euthymia-fast.md)
 - [`bartoli-2024-prevalence-correlates-manic`](../sources/bartoli-2024-prevalence-correlates-manic.md)
 - [`miola-2023-characteristics-rapid-cycling`](../sources/miola-2023-characteristics-rapid-cycling.md)
 - [`miola-2023-prevalence-outcomes-rapid`](../sources/miola-2023-prevalence-outcomes-rapid.md)
+- [`roosen-2022-rapid-cycling`](../sources/roosen-2022-rapid-cycling.md)
 - [`mcintyre-2015-prevalence-illness-characteristics`](../sources/mcintyre-2015-prevalence-illness-characteristics.md)
 - [`bartoli-2020-clinical-correlates-dsm`](../sources/bartoli-2020-clinical-correlates-dsm.md)
 - [`ratheesh-2017-prospective-transition-major`](../sources/ratheesh-2017-prospective-transition-major.md)

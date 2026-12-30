@@ -2,7 +2,7 @@
 slug: antidepressanty
 title: Antidepressants
 updated: 2026-12-30
-sources: 36
+sources: 39
 ---
 
 ## What it is
@@ -216,6 +216,15 @@ the fact, not by following people forward): 12-month data were available for
 A separate analysis of individual data from adults with depression found that the heart rate corrected QT interval over the first 8 weeks was on average 8.7 milliseconds longer with escitalopram than with placebo (95 % credible interval 1.6–15.8). A measurable change alone does not predict an individual’s risk of complications.
 [`ostinelli-2026-qt`](../sources/ostinelli-2026-qt.md, `meta`).
 
+**Genetic testing and drug choice.** In a randomized trial in major depression, clinicians with access to genetic test results more often chose drugs with no predicted drug–gene interaction. For prescriptions with no interaction versus a moderate or substantial interaction, the odds ratio relative to usual care was 4.32 (3.47–5.39). The effect of testing on remission was small and did not persist.
+[`oslin-2022-prime-care`](../sources/oslin-2022-prime-care.md, `rct`).
+
+**Teeth grinding.** A review of published cases reported that bruxism could begin 3–4 weeks after starting an antidepressant. Case reports cannot tell us how often this happens.
+[`garrett-2018-bruxism`](../sources/garrett-2018-bruxism.md, `review`).
+
+**Excessive sweating.** In trials of SSRIs, excessive sweating was reported more often with an SSRI than with placebo: relative risk 2.93 (2.46–3.47). Estimating absolute risk also requires the rate in the comparison group.
+[`beyer-2017-hyperhidrosis`](../sources/beyer-2017-hyperhidrosis.md, `meta`).
+
 ## What is not proven
 
 - **Long term.** The largest studies cover the acute phase, about 8 weeks. What
@@ -323,3 +332,6 @@ A separate analysis of individual data from adults with depression found that th
 - [`rosenblat-2015-depression-cognition`](../sources/rosenblat-2015-depression-cognition.md) — Speed and memory.
 - [`tarchi-2023-persistent-sexual-dysfunction`](../sources/tarchi-2023-persistent-sexual-dysfunction.md) — After stopping an SSRI.
 - [`dunkley-2003-serotonin-toxicity`](../sources/dunkley-2003-serotonin-toxicity.md) — Serotonin toxicity.
+- [`oslin-2022-prime-care`](../sources/oslin-2022-prime-care.md)
+- [`garrett-2018-bruxism`](../sources/garrett-2018-bruxism.md)
+- [`beyer-2017-hyperhidrosis`](../sources/beyer-2017-hyperhidrosis.md)

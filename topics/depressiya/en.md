@@ -2,7 +2,7 @@
 slug: depressiya
 title: Depression
 updated: 2026-12-30
-sources: 44
+sources: 53
 ---
 
 ## What it is
@@ -155,6 +155,15 @@ by "pulling yourself together"
 **Co-occurring disorders.** In a Danish study of people diagnosed with a mood disorder before age 20, 30.6 % of men and 38.4 % of women were diagnosed with a neurotic disorder over the next 5 years. The initial group included different mood disorders. These figures do not estimate the probability for depression alone.
 [`plana-2019-ripoll-subsequent-diagnoses`](../sources/plana-2019-ripoll-subsequent-diagnoses.md, `cohort`).
 
+**What the PHQ-9 measures.** At a threshold of 10 points or more, sensitivity was 0.85 (0.79–0.89) and specificity was 0.85 (0.82–0.87). The reference was a semistructured diagnostic interview. The scale cannot replace a clinician or establish a diagnosis on its own.
+[`negeri-2021-phq-screening`](../sources/negeri-2021-phq-screening.md, `meta`).
+
+**Motor activity.** During unipolar depression, motion sensors recorded less activity on average than in controls. The standardized mean difference was −0.82 (−1.07 to −0.56). Activity alone cannot explain why an individual has slowed down.
+[`wuthrich-2022-actigraphy`](../sources/wuthrich-2022-actigraphy.md, `meta`).
+
+**Planning and shifting attention.** In a meta-analysis of 113 studies, people with major depression scored lower on executive function tests on average than controls. Effect sizes ranged from 0.32 to 0.97 across tests. Motor slowing alone could not account for these differences.
+[`snyder-2013-executive-function`](../sources/snyder-2013-executive-function.md, `meta`).
+
 ### Psychotherapy and medication
 
 **Psychotherapy combined with medication.** Response meant a 50 % improvement by the end of treatment. Response was more frequent with combined treatment than with psychotherapy alone (relative risk 1.27; 95 % CI 1.14–1.39) or medication alone (1.25; 95 % CI 1.14–1.37).
@@ -168,6 +177,15 @@ by "pulling yourself together"
 
 **When sleep is disrupted.** In adults with major depression and insomnia, cognitive behavioural therapy for insomnia also improved depressive symptoms beyond sleep. Given a depression response rate of 17 % in controls, the estimated rate with therapy was 32 % (95 % CI 26–39 %). Median treatment duration was 8 weeks.
 [`furukawa-2024-insomnia-depression`](../sources/furukawa-2024-insomnia-depression.md, `meta`).
+
+**Cognitive remediation.** A review of 8 studies in adults with major depression found improved test performance. Effect sizes were g = 0.44 for overall cognition and g = 0.30 for executive function. The authors lacked measures of whether daily tasks became easier.
+[`therond-2021-cognitive-remediation`](../sources/therond-2021-cognitive-remediation.md, `meta`).
+
+**Response to psychotherapy.** Response meant a reduction in symptom severity of at least 50%. At 2 ± 1 months from baseline, response rates were 41% (38–43%) with psychotherapy and 17% (15–20%) with usual care. The authors estimated some rates indirectly. Response does not necessarily mean remission.
+[`cuijpers-2021-psychotherapy-response`](../sources/cuijpers-2021-psychotherapy-response.md, `meta`).
+
+**Early discontinuation.** In a meta-analysis of 54 randomized trials of individual psychotherapy for depression, dropout was 17.5% in psychotherapy groups. The estimate at the study level was 19.9%. Dropping out alone tells us little about symptom change.
+[`cooper-2015-psychotherapy-dropout`](../sources/cooper-2015-psychotherapy-dropout.md, `meta`).
 
 ### Online support and psychological approaches
 
@@ -199,6 +217,17 @@ by "pulling yourself together"
 
 **Seasonal depression.** In 18 studies involving 610 participants, depression ratings were lower on average with bright light therapy than with placebo. Individual studies were relatively small and varied in design.
 [`pjrek-2020-seasonal-light`](../sources/pjrek-2020-seasonal-light.md, `meta`).
+
+### Haemoglobin, vitamins and sleep apnoea
+
+**Low haemoglobin.** Across 14 observational studies, depression was more common in adults with low haemoglobin. The authors pooled odds ratios and relative risks, yielding an estimate of 1.43 (1.23–1.65). These findings do not show whether iron supplements help with depression.
+[`lee-2020-anaemia-depression`](../sources/lee-2020-anaemia-depression.md, `meta`).
+
+**Vitamin B12.** The review covered 16 randomized trials with 6276 participants across several outcomes. In people without overt B12 deficiency or advanced neurological disorders, the authors found no overall effect of supplementation on depressive symptoms. The review did not assess treatment of established deficiency.
+[`markun-2021-b12-supplementation`](../sources/markun-2021-b12-supplementation.md, `meta`).
+
+**Obstructive sleep apnoea.** In 6 studies assessing both conditions at the same time, there was no clear association with depression: odds ratio 1.12 (0.78–1.47). In 5 longitudinal studies, people with apnoea were more likely to develop depression: relative risk 2.18 (1.47–2.88). Results varied widely across these studies. They do not establish causation.
+[`edwards-2020-apnoea-depression`](../sources/edwards-2020-apnoea-depression.md, `meta`).
 
 ### When treatment has not helped enough
 
@@ -321,3 +350,12 @@ A broader review linked residual symptoms after treatment, previous recurrences 
 - [`kuyken-2016-mbct-relapse`](../sources/kuyken-2016-mbct-relapse.md) — Preventing another episode.
 - [`cuijpers-2018-psychotherapy-deterioration`](../sources/cuijpers-2018-psychotherapy-deterioration.md) — Deterioration during psychotherapy.
 - [`kim-2011-shame-guilt`](../sources/kim-2011-shame-guilt.md) — Shame and guilt.
+- [`negeri-2021-phq-screening`](../sources/negeri-2021-phq-screening.md)
+- [`wuthrich-2022-actigraphy`](../sources/wuthrich-2022-actigraphy.md)
+- [`snyder-2013-executive-function`](../sources/snyder-2013-executive-function.md)
+- [`lee-2020-anaemia-depression`](../sources/lee-2020-anaemia-depression.md)
+- [`markun-2021-b12-supplementation`](../sources/markun-2021-b12-supplementation.md)
+- [`edwards-2020-apnoea-depression`](../sources/edwards-2020-apnoea-depression.md)
+- [`therond-2021-cognitive-remediation`](../sources/therond-2021-cognitive-remediation.md)
+- [`cuijpers-2021-psychotherapy-response`](../sources/cuijpers-2021-psychotherapy-response.md)
+- [`cooper-2015-psychotherapy-dropout`](../sources/cooper-2015-psychotherapy-dropout.md)

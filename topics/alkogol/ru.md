@@ -2,7 +2,7 @@
 slug: alkogol
 title: Алкоголь
 updated: 2026-12-30
-sources: 158
+sources: 159
 age: 18+
 ---
 
@@ -97,6 +97,11 @@ aHR — во сколько раз быстрее событие после по
 [`britton-2025-rasch-dsm-alcohol-large-inpatient`](../sources/britton-2025-rasch-dsm-alcohol-large-inpatient.md, `cohort`).
 Сумма баллов растёт, а различить самых тяжёлых внутри верхней группы она не
 помогает.
+
+### Мотивы употребления алкоголя
+
+**Зачем человек пьёт.** В метаанализе 229 исследований (254 выборки) с проблемами из-за алкоголя сильнее всего были связаны два мотива: усилить приятные ощущения и справиться с тяжёлыми переживаниями. С самим употреблением сильнее всего было связано желание усилить приятные ощущения. По такой связи нельзя установить причину проблем у конкретного человека.
+[`bresin-2021-drinking-motives`](../sources/bresin-2021-drinking-motives.md, `meta`).
 
 ### Чего в этой теме нет
 
@@ -942,6 +947,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 - [`slade-2021-dsm-icd-alcohol-criteria-young`](../sources/slade-2021-dsm-icd-alcohol-criteria-young.md)
 - [`miller-2023-diagnostic-criteria-identifying-individuals`](../sources/miller-2023-diagnostic-criteria-identifying-individuals.md)
 - [`britton-2025-rasch-dsm-alcohol-large-inpatient`](../sources/britton-2025-rasch-dsm-alcohol-large-inpatient.md)
+- [`bresin-2021-drinking-motives`](../sources/bresin-2021-drinking-motives.md)
 - [`gardiner-2025-alcohol-subsequent-sleep-healthy-adults`](../sources/gardiner-2025-alcohol-subsequent-sleep-healthy-adults.md)
 
 ### Насколько это часто
