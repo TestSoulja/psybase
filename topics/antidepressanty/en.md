@@ -2,7 +2,7 @@
 slug: antidepressanty
 title: Antidepressants
 updated: 2026-12-30
-sources: 28
+sources: 36
 ---
 
 ## What it is
@@ -100,12 +100,20 @@ discontinuation was not associated with depression symptoms: the authors
 attribute later worsening to relapse, not to discontinuation
 [`kalfas-2025-discontinuation`](../sources/kalfas-2025-discontinuation.md, `meta`).
 Another estimate — 79 studies, 21 002 people: at least one discontinuation
-symptom in 31% versus 17% on placebo (difference 8%), severe in 2.8% versus
+symptom in 31% versus 17% on placebo, severe in 2.8% versus
 0.6%; allowing for non-specific effects, about 15%, one in six to seven
-[`henssler-2024-incidence`](../sources/henssler-2024-incidence.md, `meta`). This
-is not the same as the 56% above: there 24 studies and a range of 27–86%, here
-79 studies and a pooled share; the numbers answer different questions and stand
-side by side rather than replace each other.
+[`henssler-2024-incidence`](../sources/henssler-2024-incidence.md, `meta`).
+Direct comparison with the earlier review is difficult because the reviews
+selected and pooled studies differently.
+
+Henssler and colleagues pooled frequencies separately for medication and placebo. Direct comparisons within randomised trials found an excess of 8 percentage points after stopping medication. Subtracting the separately pooled proportions therefore gives a different result.
+[`henssler-2024-incidence`](../sources/henssler-2024-incidence.md, `meta`).
+
+**Why withdrawal estimates vary.** A reanalysis selected 5 studies that assessed withdrawal systematically. The pooled estimate for at least one symptom among 601 participants was 55 % (95 % CI 31–81 %). The analysis did not subtract nocebo effects. Estimates varied widely and almost all studies involved short-term treatment.
+[`moncrieff-2025-withdrawal-reanalysis`](../sources/moncrieff-2025-withdrawal-reanalysis.md, `meta`).
+
+**Prolonged symptoms.** Withdrawal symptoms lasting more than 6 weeks have been reported after long-term antidepressant treatment ended. Most reports came from case descriptions, surveys and online forums. They cannot reliably establish how often this happens.
+[`canmat-2024-protracted-withdrawal`](../sources/canmat-2024-protracted-withdrawal.md, `review`).
 
 The DESS scale used to measure these symptoms is reliable, but in 63 inpatients
 it poorly separated discontinuation from depression and side effects: scores did
@@ -189,6 +197,24 @@ the fact, not by following people forward): 12-month data were available for
 
 **If life is in danger, call 112 immediately.**
 
+**Sexual function during treatment.** Adults with depression taking SSRIs reported orgasm difficulties more often than those taking placebo. The relative risk was 3.28 (95 % CI 2.33–4.60). The difference in reduced sexual desire was not statistically significant.
+[`dagostin-2026-ferraz-ssri-orgasm`](../sources/dagostin-2026-ferraz-ssri-orgasm.md, `meta`).
+
+**Relapse after improvement.** Primary care patients felt well enough to consider stopping their medication. By week 52, relapse occurred in 92 of 238 people (39 %) assigned to continue treatment and 135 of 240 (56 %) assigned to taper and discontinue it. Assignment was random.
+[`lewis-2021-maintenance-relapse`](../sources/lewis-2021-maintenance-relapse.md, `rct`).
+
+**Emotional blunting.** In an analysis of 3 randomised trials in depression, at most 6 % of participants reported worse emotional blunting after 8 weeks than at baseline. No significant difference emerged between groups. This proportion measures worsening and does not tell us how many people already had blunting before treatment.
+[`peters-2022-emotional-blunting`](../sources/peters-2022-emotional-blunting.md, `rct`).
+
+**Weight change.** In an observational study of medical records, estimated weight gain over 6 months was 0.41 kg greater with escitalopram than with sertraline (95 % CI 0.31–0.52 kg). This is a difference between group averages.
+[`petimar-2024-weight-change`](../sources/petimar-2024-weight-change.md, `cohort`).
+
+**Electrical activity of the heart.** An electrocardiogram can measure the QT interval corrected for heart rate. A review with a median treatment duration of 8 weeks found no strong evidence that antidepressants affected this interval to a clinically significant extent.
+[`pillinger-2025-physiology`](../sources/pillinger-2025-physiology.md, `meta`).
+
+A separate analysis of individual data from adults with depression found that the heart rate corrected QT interval over the first 8 weeks was on average 8.7 milliseconds longer with escitalopram than with placebo (95 % credible interval 1.6–15.8). A measurable change alone does not predict an individual’s risk of complications.
+[`ostinelli-2026-qt`](../sources/ostinelli-2026-qt.md, `meta`).
+
 ## What is not proven
 
 - **Long term.** The largest studies cover the acute phase, about 8 weeks. What
@@ -208,8 +234,10 @@ the fact, not by following people forward): 12-month data were available for
 
 ## Not found
 
-- **NICE NG222** — 403 on every attempt (page and PDF). NICE wording is not
-  quoted, so as not to retell it from memory.
+- Corrections were published for the Henssler review and the Canadian depression guidelines. I could not verify their text or determine whether they affect the withdrawal findings.
+
+- I found no reliable estimate of how often prolonged withdrawal occurs. The section on stopping antidepressants in [NICE guidance NG222](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations) describes the time course but does not give this frequency.
+
 - **EMA and FDA primary documents on the incidence of withdrawal** — not
   opened.
 - **The share who feel worse specifically after switching medication** — not
@@ -239,6 +267,14 @@ the fact, not by following people forward): 12-month data were available for
 
 ## Sources
 
+- [`dagostin-2026-ferraz-ssri-orgasm`](../sources/dagostin-2026-ferraz-ssri-orgasm.md)
+- [`lewis-2021-maintenance-relapse`](../sources/lewis-2021-maintenance-relapse.md)
+- [`peters-2022-emotional-blunting`](../sources/peters-2022-emotional-blunting.md)
+- [`petimar-2024-weight-change`](../sources/petimar-2024-weight-change.md)
+- [`pillinger-2025-physiology`](../sources/pillinger-2025-physiology.md)
+- [`ostinelli-2026-qt`](../sources/ostinelli-2026-qt.md)
+- [`moncrieff-2025-withdrawal-reanalysis`](../sources/moncrieff-2025-withdrawal-reanalysis.md)
+- [`canmat-2024-protracted-withdrawal`](../sources/canmat-2024-protracted-withdrawal.md)
 - [`cipriani-2018-21-antidepressants`](../sources/cipriani-2018-21-antidepressants.md)
   — 21 drugs: efficacy, dropout, risk of bias.
 - [`stone-2022-fda-ipd`](../sources/stone-2022-fda-ipd.md) — FDA data: mean

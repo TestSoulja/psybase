@@ -1,8 +1,8 @@
 ---
 slug: povedencheskaya-aktivaciya
 title: Behavioural activation
-updated: 2026-11-28
-sources: 10
+updated: 2026-12-30
+sources: 12
 ---
 
 ## What it is
@@ -81,6 +81,12 @@ specialist training; at 12 months the Beck Depression Inventory (BDI-II) was
 β=−2.62; −3.28…−1.97)
 [`weobong-2017-hap-12m`](../sources/weobong-2017-hap-12m.md, `rct`).
 
+**Treatment in adults.** A review of 105 trials examined adult outpatients separately. On average, behavioural activation reduced symptoms more than control conditions. Results varied considerably: the prediction interval for a new study included no difference. Direct comparisons with other psychotherapies showed no clear advantage.
+[`cuijpers-2026-activation`](../sources/cuijpers-2026-activation.md, `meta`).
+
+**Prevention in adults at risk.** A review included 23 randomised trials with 3 213 participants. Depressive symptoms were lower in the behavioural activation groups immediately after the programme. An exploratory analysis a year later found no statistically significant difference. Symptom changes do not tell us how many episodes were prevented.
+[`rochelle-2026-activation-prevention`](../sources/rochelle-2026-activation-prevention.md, `meta`).
+
 ## What is not proven
 
 - **Dose.** How many actions per day or week — not established; the authors of the
@@ -119,6 +125,8 @@ specialist training; at 12 months the Beck Depression Inventory (BDI-II) was
 
 ## Sources
 
+- [`cuijpers-2026-activation`](../sources/cuijpers-2026-activation.md)
+- [`rochelle-2026-activation-prevention`](../sources/rochelle-2026-activation-prevention.md)
 - [`uphoff-2020-behavioural-activation`](../sources/uphoff-2020-behavioural-activation.md)
   — Cochrane: comparisons with usual care, CBT, medication, dropout.
 - [`ekers-2014-ba-update`](../sources/ekers-2014-ba-update.md) — meta-analysis

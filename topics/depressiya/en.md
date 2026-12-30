@@ -2,7 +2,7 @@
 slug: depressiya
 title: Depression
 updated: 2026-12-30
-sources: 19
+sources: 44
 ---
 
 ## What it is
@@ -138,6 +138,93 @@ by "pulling yourself together"
 **Shame and guilt.** Across 108 studies, shame was more strongly associated with depressive symptoms (correlation 0.43) than guilt (0.28). The difference depended on how guilt was measured. When guilt meant an exaggerated sense of responsibility for events beyond a person’s control, its association with depressive symptoms did not differ significantly from that of shame.
 [`kim-2011-shame-guilt`](../sources/kim-2011-shame-guilt.md, `meta`).
 
+### Symptoms and daily life
+
+**Difficulty identifying and describing feelings.** The association with depression depended on how depression was measured. It was stronger when participants rated their own depressive symptoms than when the Hamilton Depression Rating Scale was used.
+[`li-2015-alexithymia`](../sources/li-2015-alexithymia.md, `meta`).
+
+**Effort for reward.** A review of 43 articles linked depression and reduced ability to experience pleasure to less willingness to work for rewards. The findings were more consistent for physical than for mental effort.
+[`horne-2021-effort-reward`](../sources/horne-2021-effort-reward.md, `review`).
+
+**Sexual difficulties without medication.** A 2023 review found sexual dysfunction in people with depression who were not taking medication. Cross-sectional studies cannot establish which came first.
+[`goncalves-2023-sexual-function`](../sources/goncalves-2023-sexual-function.md, `meta`).
+
+**Memory and thinking.** A meta-analysis included 69 studies with 4 639 people with major depression. For over 95 % of the cognitive measures, gains were small, negligible or statistically non-significant. This percentage describes measures. It does not tell us how many people noticed an improvement.
+[`ahern-2025-cognitive-change`](../sources/ahern-2025-cognitive-change.md, `meta`).
+
+**Co-occurring disorders.** In a Danish study of people diagnosed with a mood disorder before age 20, 30.6 % of men and 38.4 % of women were diagnosed with a neurotic disorder over the next 5 years. The initial group included different mood disorders. These figures do not estimate the probability for depression alone.
+[`plana-2019-ripoll-subsequent-diagnoses`](../sources/plana-2019-ripoll-subsequent-diagnoses.md, `cohort`).
+
+### Psychotherapy and medication
+
+**Psychotherapy combined with medication.** Response meant a 50 % improvement by the end of treatment. Response was more frequent with combined treatment than with psychotherapy alone (relative risk 1.27; 95 % CI 1.14–1.39) or medication alone (1.25; 95 % CI 1.14–1.37).
+[`cuijpers-2020-combined-treatment`](../sources/cuijpers-2020-combined-treatment.md, `meta`).
+
+**Childhood trauma.** Participants who reported childhood trauma had more severe depression on average at baseline. With medication or psychotherapy, their symptoms improved to a similar extent as in participants without that history.
+[`childhood-2022-trauma-treatment`](../sources/childhood-2022-trauma-treatment.md, `meta`).
+
+**For chronic depression**, researchers studied the Cognitive Behavioral Analysis System of Psychotherapy. Combining it with antidepressants yielded greater improvement than medication alone. Few trials were available and data on long-term outcomes were limited.
+[`negt-2016-chronic-depression`](../sources/negt-2016-chronic-depression.md, `meta`).
+
+**When sleep is disrupted.** In adults with major depression and insomnia, cognitive behavioural therapy for insomnia also improved depressive symptoms beyond sleep. Given a depression response rate of 17 % in controls, the estimated rate with therapy was 32 % (95 % CI 26–39 %). Median treatment duration was 8 weeks.
+[`furukawa-2024-insomnia-depression`](../sources/furukawa-2024-insomnia-depression.md, `meta`).
+
+### Online support and psychological approaches
+
+**Online therapy.** Depressive symptoms were slightly less severe after guided internet cognitive behavioural therapy than after unguided therapy. There was no clear difference at 6 or 12 months after randomisation.
+[`karyotaki-2021-guidance`](../sources/karyotaki-2021-guidance.md, `meta`).
+
+**Smartphone apps.** In studies involving 33 567 people, mental health apps produced a small average reduction in depressive symptoms compared with control conditions. This result cannot establish the effect of an individual app.
+[`linardon-2024-apps`](../sources/linardon-2024-apps.md, `meta`).
+
+**Acceptance and commitment therapy.** A review of 13 randomised trials found that this approach reduced depressive symptoms. Certainty in the estimate for depression was low.
+[`zou-2025-acceptance`](../sources/zou-2025-acceptance.md, `meta`).
+
+**Fear of making mistakes.** Trials of cognitive behavioural therapy for perfectionism found reductions in both concern over mistakes and depressive symptoms. Comparisons with other active treatments were scarce.
+[`galloway-2022-perfectionism`](../sources/galloway-2022-perfectionism.md, `meta`).
+
+**Repetitive negative thinking.** Mindfulness programmes reduced rumination, including in participants with depression. The overall analysis found no clear advantage over cognitive behavioural therapy for this outcome.
+[`mao-2023-rumination`](../sources/mao-2023-rumination.md, `meta`).
+
+**Self-compassion.** Trials of programmes teaching self-compassion found reductions in depressive symptoms. Effects were small to moderate immediately after the programmes and small at follow-up.
+[`han-2023-self-compassion`](../sources/han-2023-self-compassion.md, `meta`).
+
+### Exercise, smoking and seasonality
+
+**Physical activity.** Walking or jogging reduced depressive symptoms more than active controls such as usual care. Confidence in the estimate was low.
+[`noetel-2024-exercise`](../sources/noetel-2024-exercise.md, `meta`).
+
+**Smoking.** Across 34 studies with 7 156 participants, depressive symptoms improved more among people who stopped smoking than among those who continued. Certainty was very low. Other changes in participants’ lives may partly explain the association.
+[`taylor-2021-smoking`](../sources/taylor-2021-smoking.md, `meta`).
+
+**Seasonal depression.** In 18 studies involving 610 participants, depression ratings were lower on average with bright light therapy than with placebo. Individual studies were relatively small and varied in design.
+[`pjrek-2020-seasonal-light`](../sources/pjrek-2020-seasonal-light.md, `meta`).
+
+### When treatment has not helped enough
+
+**When an antidepressant has not helped enough.** In a randomised trial, remission by 12 weeks occurred in 22.3 % after switching to bupropion, 26.9 % after adding bupropion and 28.9 % after adding aripiprazole. Only the comparison between adding aripiprazole and switching to bupropion was statistically significant. Most participants were men.
+[`mohamed-2017-remission`](../sources/mohamed-2017-remission.md, `rct`).
+
+**In treatment-resistant depression without psychosis**, a randomised trial compared ketamine with electroconvulsive therapy. Over 3 weeks, self-rated symptoms fell by at least half in 55.4 % of the ketamine group and 41.2 % of the electroconvulsive therapy group. This measures response and does not imply that symptoms resolved completely. The trial tested whether ketamine was non-inferior. These proportions alone do not establish superiority.
+[`anand-2023-nonpsychotic-depression`](../sources/anand-2023-nonpsychotic-depression.md, `rct`).
+
+### Returning to work and risk of relapse
+
+**After remission.** Even in full or partial remission, people with major depression had lower average daily functioning than healthy participants. Results varied widely across studies.
+[`schwarz-2024-functioning`](../sources/schwarz-2024-functioning.md, `meta`).
+
+**Work and sick leave.** Across 9 studies, combining clinical care with work-directed interventions probably reduced days of sickness absence in the first year. This does not tell us how many people returned to work.
+[`nieuwenhuijsen-2020-work`](../sources/nieuwenhuijsen-2020-work.md, `meta`).
+
+**Loneliness.** Longitudinal studies linked greater loneliness at baseline to poorer subsequent depression outcomes. This observation alone cannot establish causation.
+[`stefanidou-2026-loneliness`](../sources/stefanidou-2026-loneliness.md, `meta`).
+
+**Residual symptoms.** In a small follow-up study after partial remission, early relapse occurred in 13 of 17 participants with residual symptoms (76 %) and 10 of 40 without them (25 %). These proportions describe this particular cohort.
+[`paykel-1995-residual-symptoms`](../sources/paykel-1995-residual-symptoms.md, `cohort`).
+
+A broader review linked residual symptoms after treatment, previous recurrences and childhood maltreatment to the risk of a further episode. These factors cannot predict an individual outcome.
+[`buckman-2018-recurrence`](../sources/buckman-2018-recurrence.md, `review`).
+
 ## What is not proven
 
 - **Specific phrases ("pull yourself together", "it's all in your head") have not
@@ -162,12 +249,14 @@ by "pulling yourself together"
 
 ## Not found
 
-- **NICE NG222** — 403 on every attempt (HTML, PDF, `/recommendations`). NICE wording
-  is not quoted; a patient-facing NHS text stands in its place.
-- **A Cochrane review of depression with effect sizes** — not opened, no number from
-  it appears here.
-- **Validated Russian-language figures for Russia** — not found in this step: all
-  numbers above are world, US or England. The topic makes no claims about Russia.
+- I could not verify the corrections to the reviews on exercise and on depression treatment in people with childhood trauma. The summaries use the available abstracts.
+
+- I could not reconcile the estimates for the proportion still off work across versions of the Cochrane review. Days of sickness absence are a separate outcome.
+
+- **NICE NG222** — the site returned 403 on the initial search. The guidance
+  page opened later. Only the section on antidepressant withdrawal was checked.
+- **Validated Russian-language figures for Russia** — not found in this search.
+  The topic makes no claims about Russia.
 - **A meta-analysis of "devaluation → suicidality"** — not found: 39 records, not a
   single pooled analysis.
 - **False positives in screening and the work-up cascade after them** — not a single
@@ -175,6 +264,31 @@ by "pulling yourself together"
 
 ## Sources
 
+- [`li-2015-alexithymia`](../sources/li-2015-alexithymia.md)
+- [`horne-2021-effort-reward`](../sources/horne-2021-effort-reward.md)
+- [`goncalves-2023-sexual-function`](../sources/goncalves-2023-sexual-function.md)
+- [`ahern-2025-cognitive-change`](../sources/ahern-2025-cognitive-change.md)
+- [`plana-2019-ripoll-subsequent-diagnoses`](../sources/plana-2019-ripoll-subsequent-diagnoses.md)
+- [`cuijpers-2020-combined-treatment`](../sources/cuijpers-2020-combined-treatment.md)
+- [`childhood-2022-trauma-treatment`](../sources/childhood-2022-trauma-treatment.md)
+- [`negt-2016-chronic-depression`](../sources/negt-2016-chronic-depression.md)
+- [`furukawa-2024-insomnia-depression`](../sources/furukawa-2024-insomnia-depression.md)
+- [`karyotaki-2021-guidance`](../sources/karyotaki-2021-guidance.md)
+- [`linardon-2024-apps`](../sources/linardon-2024-apps.md)
+- [`zou-2025-acceptance`](../sources/zou-2025-acceptance.md)
+- [`galloway-2022-perfectionism`](../sources/galloway-2022-perfectionism.md)
+- [`mao-2023-rumination`](../sources/mao-2023-rumination.md)
+- [`han-2023-self-compassion`](../sources/han-2023-self-compassion.md)
+- [`noetel-2024-exercise`](../sources/noetel-2024-exercise.md)
+- [`taylor-2021-smoking`](../sources/taylor-2021-smoking.md)
+- [`pjrek-2020-seasonal-light`](../sources/pjrek-2020-seasonal-light.md)
+- [`mohamed-2017-remission`](../sources/mohamed-2017-remission.md)
+- [`anand-2023-nonpsychotic-depression`](../sources/anand-2023-nonpsychotic-depression.md)
+- [`schwarz-2024-functioning`](../sources/schwarz-2024-functioning.md)
+- [`nieuwenhuijsen-2020-work`](../sources/nieuwenhuijsen-2020-work.md)
+- [`stefanidou-2026-loneliness`](../sources/stefanidou-2026-loneliness.md)
+- [`paykel-1995-residual-symptoms`](../sources/paykel-1995-residual-symptoms.md)
+- [`buckman-2018-recurrence`](../sources/buckman-2018-recurrence.md)
 - [`who-2025-depression`](../sources/who-2025-depression.md) — definition,
   prevalence for 2023, first-line treatment, treatment coverage.
 - [`kessler-2003-ncsr`](../sources/kessler-2003-ncsr.md) — 12-month and lifetime

@@ -2,7 +2,7 @@
 slug: alkogol
 title: Алкоголь
 updated: 2026-12-30
-sources: 157
+sources: 158
 age: 18+
 ---
 
@@ -437,6 +437,11 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 - 14-дневное лечение отмены, HARS ежедневно: препараты ускоряли исчезновение
   отдельных пунктов тревоги на 25–50 %, но ни один не изменил самоопросник
   ZSRAS [`volchegorskii-2021-oxypyridine-succinic-acid-derivatives`](../sources/volchegorskii-2021-oxypyridine-succinic-acid-derivatives.md, `rct`).
+
+### Внимание и память после прекращения употребления
+
+В обзоре 16 исследований взрослых с алкогольным расстройством большинство изученных функций, включая отдельные виды внимания и памяти, восстанавливались в течение 6–12 месяцев воздержания. Для способности рассуждать результаты расходились. Эти сроки не предсказывают восстановление конкретного человека.
+[`powell-2024-cognitive-recovery`](../sources/powell-2024-cognitive-recovery.md, `review`).
 
 ## Сон и тревога
 
@@ -1000,6 +1005,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 
 ### Отмена: почему резкое прекращение опасно
 
+- [`powell-2024-cognitive-recovery`](../sources/powell-2024-cognitive-recovery.md)
 - [`caputo-2026-alcohol-withdrawal-syndrome-hospitalized`](../sources/caputo-2026-alcohol-withdrawal-syndrome-hospitalized.md)
 - [`sivolap-2021-treatment-alcohol-withdrawal-syndrome`](../sources/sivolap-2021-treatment-alcohol-withdrawal-syndrome.md)
 - [`bramness-2023-mortality-alcohol-related-morbidity-patients`](../sources/bramness-2023-mortality-alcohol-related-morbidity-patients.md)

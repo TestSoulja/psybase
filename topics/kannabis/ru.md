@@ -2,7 +2,7 @@
 slug: kannabis
 title: Каннабис и другие вещества
 updated: 2026-12-30
-sources: 120
+sources: 122
 age: 18+
 ---
 
@@ -162,6 +162,9 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
   не исправлено
   [`belvederi-2025-association-paranoia-experimental`](../sources/belvederi-2025-association-paranoia-experimental.md, `meta`).
 
+**Связь с психозом в общей популяции.** В обзоре метаанализов наблюдательных исследований употребление каннабиса было связано с более высокими шансами психоза (эквивалент отношения шансов 1,71; 95 % ДИ 1,47–2,00). Эта оценка не показывает, у какой доли людей разовьётся психоз.
+[`solmi-2023-cannabis-umbrella`](../sources/solmi-2023-cannabis-umbrella.md, `meta`).
+
 ### Возраст начала и потентность
 
 - ALSPAC, 5 570 участников: высокопотентный каннабис в 16 или 18 лет →
@@ -318,7 +321,7 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
   начало через 24–48 часов, пик на 2–6-й день, часть симптомов держится до
   3 недель и дольше у тяжёлых [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md, `review`).
   Это сроки отмены по обзору ведения, а не сравнение групп.
-- Пул 47 исследований, 23 518 человек: отмена 47 % (41–52), неоднородность
+- В обзоре 2020 года (47 исследований, 23 518 человек) частота синдрома отмены составила 47 %, неоднородность
   I²=99,2 %; в общине
   17 % (13–21), амбулаторно 54 % (48–59), в стационаре 87 % (79–94)
   [`bahji-2020-prevalence-withdrawal-symptoms-people-regular`](../sources/bahji-2020-prevalence-withdrawal-symptoms-people-regular.md, `meta`).
@@ -338,6 +341,9 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 выборке [`preuss-2010-withdrawal-severity-short-term-course`](../sources/preuss-2010-withdrawal-severity-short-term-course.md, `cohort`) против 2–6-го дня в амбулаторной и в обзоре
 [`budney-2003-time-course-significance-withdrawal`](../sources/budney-2003-time-course-significance-withdrawal.md, `cohort`) [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md, `review`). Это разные выборки и инструменты; усреднять
 нечего.
+
+В популяционных исследованиях в обзор включали людей, регулярно употреблявших каннабис или имевших расстройство, связанное с его употреблением. Доля с синдромом отмены в этой группе не относится ко всему населению.
+[`bahji-2020-prevalence-withdrawal-symptoms-people-regular`](../sources/bahji-2020-prevalence-withdrawal-symptoms-people-regular.md, `meta`).
 
 ### Симптомы и тяжесть
 
@@ -400,6 +406,11 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 - 44 человека из 21 публикации и 68 из медицинских записей (47 первых эпизодов,
   21 повторный): отмена может предшествовать первому психозу; у продолживших
   употребление рецидив чаще — OR 13,9 (4,1–56,9) [`chesney-2025-psychosis-withdrawal-case-series`](../sources/chesney-2025-psychosis-withdrawal-case-series.md, `review`).
+
+### Память и другие познавательные функции
+
+У подростков и молодых взрослых частое или интенсивное употребление каннабиса было связано с немного худшими результатами тестов. В 15 исследованиях, где требовалось воздержание дольше 72 часов, убедительного различия не нашли. Сравнивали разные группы людей, поэтому срок восстановления одного человека по этим данным определить нельзя.
+[`scott-2018-cognition-abstinence`](../sources/scott-2018-cognition-abstinence.md, `meta`).
 
 ## Сон и отскок
 
@@ -632,6 +643,8 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 
 ## Не нашёл
 
+- Не удалось установить верный доверительный интервал для общей частоты синдрома отмены в обзоре Бахджи. В аннотации и основном тексте указаны разные границы.
+
 Сведено из четырёх этапов поиска. Недоступные источники — тоже
 результат, а не сбой.
 
@@ -730,6 +743,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 
 ### Каннабис и психоз
 
+- [`solmi-2023-cannabis-umbrella`](../sources/solmi-2023-cannabis-umbrella.md)
 - [`marconi-2016-association-level-risk-psychosis`](../sources/marconi-2016-association-level-risk-psychosis.md)
 - [`robinson-2023-risk-thresholds-association-frequency`](../sources/robinson-2023-risk-thresholds-association-frequency.md)
 - [`stevens-2026-age-related-acceleration-psychosis-onset`](../sources/stevens-2026-age-related-acceleration-psychosis-onset.md)
@@ -778,6 +792,7 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 
 ### Отмена
 
+- [`scott-2018-cognition-abstinence`](../sources/scott-2018-cognition-abstinence.md)
 - [`connor-2022-clinical-management-withdrawal`](../sources/connor-2022-clinical-management-withdrawal.md)
 - [`bahji-2020-prevalence-withdrawal-symptoms-people-regular`](../sources/bahji-2020-prevalence-withdrawal-symptoms-people-regular.md)
 - [`budney-2003-time-course-significance-withdrawal`](../sources/budney-2003-time-course-significance-withdrawal.md)

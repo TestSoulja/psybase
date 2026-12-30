@@ -2,7 +2,7 @@
 slug: bipolar
 title: Биполярное расстройство
 updated: 2026-12-30
-sources: 186
+sources: 187
 ---
 
 ## Что это
@@ -834,6 +834,9 @@ MADRS −8,5 против −9,1 [`kemp-2012-lamotrigine-add-treatment`](../sour
 сертралине частые переключения в гипоманию
 [`ushkalova-2015-comparative-different-types`](../sources/ushkalova-2015-comparative-different-types.md, `rct`).
 
+**Риск мании в первые месяцы.** В шведских регистрах сравнивали разные периоды у одних и тех же людей с БАР. В первые 3 месяца приёма антидепрессанта без стабилизатора настроения риск мании был выше, чем до начала лечения (отношение рисков 2,83; 95 % ДИ 1,12–7,19). При одновременном приёме стабилизатора убедительного изменения не обнаружили (0,79; 95 % ДИ 0,54–1,15). Это наблюдение, и группы не формировали случайным образом.
+[`viktorin-2014-switch`](../sources/viktorin-2014-switch.md, `cohort`).
+
 ### ЭСТ, кетамин, ТМС
 
 **ЭСТ (электросудорожная терапия).** При резистентной биполярной депрессии
@@ -1314,6 +1317,7 @@ NICE CG185, NG222, CG38 и гайдлайн Американской психи�
 
 ### Лечение
 
+- [`viktorin-2014-switch`](../sources/viktorin-2014-switch.md)
 - [`wingo-2009-lithium-memory`](../sources/wingo-2009-lithium-memory.md)
 - [`tennant-2026-lithium-cognition`](../sources/tennant-2026-lithium-cognition.md) — Память и скорость обработки информации.
 - [`kishi-2021-maintenance-recurrence`](../sources/kishi-2021-maintenance-recurrence.md) — Продолжение лечения после стабилизации.
