@@ -155,7 +155,7 @@ by "pulling yourself together"
 **Co-occurring disorders.** In a Danish study of people diagnosed with a mood disorder before age 20, 30.6 % of men and 38.4 % of women were diagnosed with a neurotic disorder over the next 5 years. The initial group included different mood disorders. These figures do not estimate the probability for depression alone.
 [`plana-2019-ripoll-subsequent-diagnoses`](../sources/plana-2019-ripoll-subsequent-diagnoses.md, `cohort`).
 
-**What the PHQ-9 measures.** At a threshold of 10 points or more, sensitivity was 0.85 (0.79–0.89) and specificity was 0.85 (0.82–0.87). The reference was a semistructured diagnostic interview. The scale cannot replace a clinician or establish a diagnosis on its own.
+**What the Patient Health Questionnaire-9 (PHQ-9) measures.** At a threshold of 10 points or more, sensitivity was 0.85 (0.79–0.89) and specificity was 0.85 (0.82–0.87). The reference was a semistructured diagnostic interview. The scale cannot replace a clinician or establish a diagnosis on its own.
 [`negeri-2021-phq-screening`](../sources/negeri-2021-phq-screening.md, `meta`).
 
 **Motor activity.** During unipolar depression, motion sensors recorded less activity on average than in controls. The standardized mean difference was −0.82 (−1.07 to −0.56). Activity alone cannot explain why an individual has slowed down.
@@ -178,7 +178,7 @@ by "pulling yourself together"
 **When sleep is disrupted.** In adults with major depression and insomnia, cognitive behavioural therapy for insomnia also improved depressive symptoms beyond sleep. Given a depression response rate of 17 % in controls, the estimated rate with therapy was 32 % (95 % CI 26–39 %). Median treatment duration was 8 weeks.
 [`furukawa-2024-insomnia-depression`](../sources/furukawa-2024-insomnia-depression.md, `meta`).
 
-**Cognitive remediation.** A review of 8 studies in adults with major depression found improved test performance. Effect sizes were g = 0.44 for overall cognition and g = 0.30 for executive function. The authors lacked measures of whether daily tasks became easier.
+**Cognitive remediation.** A review of 8 studies in adults with major depression found improved test performance. Hedges' g (the standardized mean difference) was 0.44 for overall cognition and 0.30 for executive function. Positive values here favour cognitive remediation over control. The authors lacked measures of whether daily tasks became easier.
 [`therond-2021-cognitive-remediation`](../sources/therond-2021-cognitive-remediation.md, `meta`).
 
 **Response to psychotherapy.** Response meant a reduction in symptom severity of at least 50%. At 2 ± 1 months from baseline, response rates were 41% (38–43%) with psychotherapy and 17% (15–20%) with usual care. The authors estimated some rates indirectly. Response does not necessarily mean remission.

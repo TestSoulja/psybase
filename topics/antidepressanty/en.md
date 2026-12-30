@@ -219,7 +219,7 @@ A separate analysis of individual data from adults with depression found that th
 **Genetic testing and drug choice.** In a randomized trial in major depression, clinicians with access to genetic test results more often chose drugs with no predicted drug–gene interaction. For prescriptions with no interaction versus a moderate or substantial interaction, the odds ratio relative to usual care was 4.32 (3.47–5.39). The effect of testing on remission was small and did not persist.
 [`oslin-2022-prime-care`](../sources/oslin-2022-prime-care.md, `rct`).
 
-**Teeth grinding.** A review of published cases reported that bruxism could begin 3–4 weeks after starting an antidepressant. Case reports cannot tell us how often this happens.
+**Teeth grinding.** A review of published cases reported that bruxism could begin within 3–4 weeks after starting an antidepressant. Case reports cannot tell us how often this happens.
 [`garrett-2018-bruxism`](../sources/garrett-2018-bruxism.md, `review`).
 
 **Excessive sweating.** In trials of SSRIs, excessive sweating was reported more often with an SSRI than with placebo: relative risk 2.93 (2.46–3.47). Estimating absolute risk also requires the rate in the comparison group.
