@@ -578,7 +578,7 @@ function sourceIndexPage({ cards, topicTitles, cardTopics, appOnly }) {
 <p>Порядок — от обзоров и мета-анализов к отдельным наблюдениям, внутри типа — по году, затем по названию. Это порядок показа, а не рейтинг: тип говорит, какие выводы исследование в принципе позволяет, и не заменяет оценку качества (почему мы не считаем GRADE — <a href="${BASE}ru/dokazatelnost/">на странице о доказательствах</a>).</p>
 <table class="sources"><thead><tr><th>Источник</th><th>Год</th><th>Тип</th><th>Цитируется в темах</th><th>PMID / DOI</th></tr></thead><tbody>${rows}</tbody></table>
 </main>
-<footer><p><a href="${BASE}ru/">Все темы</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a></p></footer>
+<footer><p><a href="${BASE}ru/">Все темы</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">Исходники и техническая часть — GitHub</a></p></footer>
 </body></html>`;
 }
 function sourceCardPage({ id, card, topicTitles, topicsCited, citationState, cards }) {
@@ -610,7 +610,7 @@ function sourceCardPage({ id, card, topicTitles, topicsCited, citationState, car
 <section><h2>Цитируется в темах</h2>${cited}</section>
 <p><a href="${BASE}ru/istochniki/">← все источники</a> · <a href="${BASE}ru/">все темы</a></p>
 </main>
-<footer><p><a href="${BASE}ru/istochniki/">Все источники</a> · <a href="${BASE}ru/">Все темы</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a></p></footer>
+<footer><p><a href="${BASE}ru/istochniki/">Все источники</a> · <a href="${BASE}ru/">Все темы</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">Исходники и техническая часть — GitHub</a></p></footer>
 </body></html>`;
 }
 function citationInner(card) {
@@ -718,7 +718,7 @@ ${age ? `<p class="age-marker">${esc(age)}</p>` : ''}
 <main>${body}
 ${stats ? evidenceHtml(stats, lang) : ''}
 </main>
-<footer><p><a href="${BASE}${lang}/">${lang === 'ru' ? 'Все темы' : 'All topics'}</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a></p></footer>
+<footer><p><a href="${BASE}${lang}/">${lang === 'ru' ? 'Все темы' : 'All topics'}</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">${lang === 'ru' ? 'Исходники и техническая часть — GitHub' : 'Source code and technical details — GitHub'}</a></p></footer>
 </body></html>`;
 }
 // /en/<slug>/ для темы без перевода — страница-маршрут: canonical на RU, noindex,
@@ -735,6 +735,7 @@ function routePage({ slug, title, updated }) {
 <h1>${esc(title)}</h1>
 <p>This topic is not translated yet — <a href="${BASE}ru/${slug}/">open in Russian</a>.</p>
 <p class="meta">updated: ${esc(updated)}</p>
+<footer><p><a href="${BASE}en/">All topics</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">Source code and technical details — GitHub</a></p></footer>
 </body></html>`;
 }
 function build() {
@@ -994,6 +995,7 @@ ${pages
   })
   .join('\n')}
 </ul></nav>
+<footer><p><a href="${BASE}${lang}/">${lang === 'ru' ? 'Все темы' : 'All topics'}</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">${lang === 'ru' ? 'Исходники и техническая часть — GitHub' : 'Source code and technical details — GitHub'}</a></p></footer>
 </body></html>`;
   };
   for (const lang of ['ru', 'en']) mkdirSync(join(DIST, lang), { recursive: true });
