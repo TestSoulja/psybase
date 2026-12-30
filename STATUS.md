@@ -86,6 +86,22 @@ exit 1 с названием отсутствующей.
 
 ## Прод сейчас
 
+30.12.2026, 16:35 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-003-GITHUB.
+Сборка `main` `b8bbadd91c947e38acde256d00721905aaf54098`, `npm run check` — 44/44.
+Правка только подвала: ссылка на <https://github.com/TestSoulja/psybase> с `target="_blank" rel="noopener"` на всех страницах RU/EN — «Исходники и техническая часть — GitHub» / «Source code and technical details — GitHub». Контент, счётчики и sitemap не менялись.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `8378c109278a178a1f4f3c2e947892b8011c1d1c`, родитель `2fcb3c9cb49e91833a2b1ef4286597a15b8756ae`, fast-forward |
+| `scripts/deploy-pages.ps1` | Код 0. В ветке 738 файлов с `.nojekyll`. Все 737 файлов `dist/` совпали с живым сайтом по размеру и SHA-256, 3 879 444 байта (было 3 765 887) |
+| `sitemap.xml` | HTTP 200, 83 405 байт, 724 уникальных URL — без изменений |
+| `/` и `/ru/` | HTTP 200, 539 и 4 670 байт. «Тем: 11 · карточек источников: 704»; ссылка в подвале есть |
+| `/en/` и `/en/depressiya/` | HTTP 200, 4 199 и 58 246 байт; EN-подпись в подвале есть |
+| `/ru/istochniki/` | HTTP 200, 466 960 байт, `data-source-count="704"` |
+| `/ru/istochniki/therond-2021-cognitive-remediation/` | HTTP 200, 2 469 байт, ссылка в подвале есть |
+
+### Предыдущая выкладка 30.12.2026, 16:27
+
 30.12.2026, 16:27 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-003.
 Сборка `main` `f13d7d28f28b0f0765ff19d01c2afc7f5128f55f`, `npm run check` — 44/44.
 Редактор: темы `depressiya`, `antidepressanty`, `prl`, `bipolar`, `alkogol` —
