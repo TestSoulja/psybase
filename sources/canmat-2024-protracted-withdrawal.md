@@ -13,3 +13,5 @@ accessed: 2026-12-30
 ---
 
 [Полный текст, Box 6.1 в Europe PMC](https://europepmc.org/article/PMC/PMC11351064). PMID и регистрация DOI проверены.
+
+[Поправка к рекомендациям](https://pmc.ncbi.nlm.nih.gov/articles/PMC12149145/) (PMID 40490255) исправляет инициал автора. Данные о затяжных симптомах отмены не менялись.

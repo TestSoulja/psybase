@@ -140,7 +140,7 @@ by "pulling yourself together"
 
 ### Symptoms and daily life
 
-**Difficulty identifying and describing feelings.** The association with depression depended on how depression was measured. It was stronger when participants rated their own depressive symptoms than when the Hamilton Depression Rating Scale was used.
+**Difficulty identifying and describing feelings.** Both difficulties were associated with depression. The association between the Toronto Alexithymia Scale total score (TAS-TS) and depression was stronger when participants rated their own depressive symptoms than when the Hamilton Depression Rating Scale was used. The abstract does not report whether this difference held for each difficulty separately.
 [`li-2015-alexithymia`](../sources/li-2015-alexithymia.md, `meta`).
 
 **Effort for reward.** A review of 43 articles linked depression and reduced ability to experience pleasure to less willingness to work for rewards. The findings were more consistent for physical than for mental effort.
@@ -219,7 +219,7 @@ by "pulling yourself together"
 **Loneliness.** Longitudinal studies linked greater loneliness at baseline to poorer subsequent depression outcomes. This observation alone cannot establish causation.
 [`stefanidou-2026-loneliness`](../sources/stefanidou-2026-loneliness.md, `meta`).
 
-**Residual symptoms.** In a small follow-up study after partial remission, early relapse occurred in 13 of 17 participants with residual symptoms (76 %) and 10 of 40 without them (25 %). These proportions describe this particular cohort.
+**Residual symptoms.** Researchers followed patients who no longer met the criteria for major depression. Some still had residual symptoms. Early relapse occurred in 13 of 17 participants with residual symptoms (76 %) and 10 of 40 without them (25 %). These proportions describe this particular cohort.
 [`paykel-1995-residual-symptoms`](../sources/paykel-1995-residual-symptoms.md, `cohort`).
 
 A broader review linked residual symptoms after treatment, previous recurrences and childhood maltreatment to the risk of a further episode. These factors cannot predict an individual outcome.
@@ -249,7 +249,7 @@ A broader review linked residual symptoms after treatment, previous recurrences 
 
 ## Not found
 
-- I could not verify the corrections to the reviews on exercise and on depression treatment in people with childhood trauma. The summaries use the available abstracts.
+- I could not verify the correction to the review of depression treatment in people with childhood trauma. The summary uses the available abstract.
 
 - I could not reconcile the estimates for the proportion still off work across versions of the Cochrane review. Days of sickness absence are a separate outcome.
 

@@ -84,7 +84,7 @@ specialist training; at 12 months the Beck Depression Inventory (BDI-II) was
 **Treatment in adults.** A review of 105 trials examined adult outpatients separately. On average, behavioural activation reduced symptoms more than control conditions. Results varied considerably: the prediction interval for a new study included no difference. Direct comparisons with other psychotherapies showed no clear advantage.
 [`cuijpers-2026-activation`](../sources/cuijpers-2026-activation.md, `meta`).
 
-**Prevention in adults at risk.** A review included 23 randomised trials with 3 213 participants. Depressive symptoms were lower in the behavioural activation groups immediately after the programme. An exploratory analysis a year later found no statistically significant difference. Symptom changes do not tell us how many episodes were prevented.
+**Prevention in adults at risk.** A review included 23 randomised trials with 3 213 participants. Depressive symptoms were lower in the behavioural activation groups immediately after the programme. An exploratory analysis a year later found no statistically significant difference. Confidence in the evidence is low. Symptom changes do not tell us how many episodes were prevented.
 [`rochelle-2026-activation-prevention`](../sources/rochelle-2026-activation-prevention.md, `meta`).
 
 ## What is not proven

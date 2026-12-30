@@ -99,9 +99,10 @@ difference, that is how many percentage points more often, 6.24%). In that study
 discontinuation was not associated with depression symptoms: the authors
 attribute later worsening to relapse, not to discontinuation
 [`kalfas-2025-discontinuation`](../sources/kalfas-2025-discontinuation.md, `meta`).
+
 Another estimate — 79 studies, 21 002 people: at least one discontinuation
-symptom in 31% versus 17% on placebo, severe in 2.8% versus
-0.6%; allowing for non-specific effects, about 15%, one in six to seven
+symptom in 31 % versus 17 % on placebo, severe in 2.8 % versus
+0.6 %; allowing for non-specific effects, about 15 %, one in six to seven
 [`henssler-2024-incidence`](../sources/henssler-2024-incidence.md, `meta`).
 Direct comparison with the earlier review is difficult because the reviews
 selected and pooled studies differently.
@@ -234,7 +235,7 @@ A separate analysis of individual data from adults with depression found that th
 
 ## Not found
 
-- Corrections were published for the Henssler review and the Canadian depression guidelines. I could not verify their text or determine whether they affect the withdrawal findings.
+- I could not verify the text of the correction to the Henssler review or determine whether it affects the withdrawal findings.
 
 - I found no reliable estimate of how often prolonged withdrawal occurs. The section on stopping antidepressants in [NICE guidance NG222](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations) describes the time course but does not give this frequency.
 
