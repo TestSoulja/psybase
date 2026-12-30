@@ -236,7 +236,7 @@ test('лимит долга — только раздел «подписать»
 
 test('карточки с numbers: считаются и их не меньше трёхсот двадцати шести', () => {
   const cards = cardsWithNumbers();
-  assert.equal(cards.total, 610);
+  assert.equal(cards.total, 639);
   assert.ok(cards.filled >= 326, `карточек с numbers ${cards.filled}`);
 });
 

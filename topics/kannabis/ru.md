@@ -1,8 +1,8 @@
 ---
 slug: kannabis
 title: Каннабис и другие вещества
-updated: 2026-11-28
-sources: 118
+updated: 2026-12-30
+sources: 120
 age: 18+
 ---
 
@@ -601,6 +601,12 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 смертности или опасности здесь нет, выдача почти целиком оказалась
 неонатальным абстинентным синдромом.
 
+**Отмена табака.** Тревога, трудности с концентрацией и бессонница после прекращения курения табака обычно достигают пика в первую неделю и длятся 2–4 недели. Автор обзора сам отбирал и оценивал публикации, поэтому эти сроки ориентировочные.
+[`hughes-2007-tobacco-withdrawal`](../sources/hughes-2007-tobacco-withdrawal.md, `review`).
+
+**Внимание и память при отмене табака.** При кратком воздержании от табака курящие люди в среднем хуже справлялись с устным счётом и узнаванием ранее показанного материала, чем после курения. Для узнавания стандартизованная разница составила 0,46 (95% ДИ 0,23–0,70). По этим опытам нельзя судить о долговременных изменениях памяти.
+[`grabski-2016-tobacco-cognition`](../sources/grabski-2016-tobacco-cognition.md, `meta`).
+
 ## Что не доказано
 
 Здесь не пробелы, а места, где источники расходятся между собой. Расхождение
@@ -842,6 +848,8 @@ dangerous than alcohol or benzodiazepine withdrawal», но дистресс п�
 
 ### Другие вещества
 
+- [`grabski-2016-tobacco-cognition`](../sources/grabski-2016-tobacco-cognition.md) — Внимание и память при отмене табака.
+- [`hughes-2007-tobacco-withdrawal`](../sources/hughes-2007-tobacco-withdrawal.md) — Отмена табака.
 - [`al-soleiti-2026-clinical-characteristics-treatment`](../sources/al-soleiti-2026-clinical-characteristics-treatment.md)
 - [`hall-2026-optimal-drug-dose-duration-antipsychotic`](../sources/hall-2026-optimal-drug-dose-duration-antipsychotic.md)
 

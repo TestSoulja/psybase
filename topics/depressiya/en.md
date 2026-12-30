@@ -1,8 +1,8 @@
 ---
 slug: depressiya
 title: Depression
-updated: 2026-11-28
-sources: 12
+updated: 2026-12-30
+sources: 19
 ---
 
 ## What it is
@@ -117,6 +117,27 @@ directly: depression is not a sign of weakness and not something you "snap out o
 by "pulling yourself together"
 [`nhs-depression-overview`](../sources/nhs-depression-overview.md, `review`).
 
+**What a chatbot trial tested.** After 4 weeks, depressive symptoms decreased more with Therabot than on a waiting list. Participants were grouped by screening results. This comparison does not show whether a chatbot can replace psychotherapy or establish the safety of other services.
+[`heinz-2025-therabot`](../sources/heinz-2025-therabot.md, `rct`).
+
+**Sleep and mood.** People who preferred to sleep and wake later tended to report more depressive symptoms. The association was weak in a meta-analysis and does not establish which came first.
+[`au-2017-chronotype`](../sources/au-2017-chronotype.md, `meta`).
+
+**Couple or individual therapy?** Neither format showed a clear advantage for depressive symptoms after treatment. In 9 studies with 304 participants, the standardised mean difference (SMD) was −0.17 (95% CI −0.44 to 0.10). Evidence was of low certainty and did not establish equivalence.
+[`barbato-2018-couple-therapy`](../sources/barbato-2018-couple-therapy.md, `meta`).
+
+**Memory and attention after remission.** Even after an episode ended, average test performance was lower than in healthy controls on 55 of 75 measures (73 %), including processing speed and working memory. This percentage describes test measures. It cannot tell us how many people still had difficulties.
+[`semkovska-2019-cognition-remission`](../sources/semkovska-2019-cognition-remission.md, `meta`).
+
+**Preventing another episode.** People with recurrent depression who received mindfulness-based cognitive therapy (MBCT) had fewer relapses over 60 weeks. The hazard ratio (HR) was 0.69 (95% CI 0.58–0.82) compared with all groups without MBCT and 0.79 (0.64–0.97) compared with other active treatments alone.
+[`kuyken-2016-mbct-relapse`](../sources/kuyken-2016-mbct-relapse.md, `meta`).
+
+**Deterioration during psychotherapy.** Adults with depression in psychotherapy groups were less likely to deteriorate than controls: risk ratio 0.39 (95% CI 0.27–0.57). Only 6 % of trials reported deterioration rates and definitions varied. The absolute frequency remains uncertain.
+[`cuijpers-2018-psychotherapy-deterioration`](../sources/cuijpers-2018-psychotherapy-deterioration.md, `meta`).
+
+**Shame and guilt.** Across 108 studies, shame was more strongly associated with depressive symptoms (correlation 0.43) than guilt (0.28). The difference depended on how guilt was measured. For example, the association for exaggerated responsibility did not differ significantly from that for shame.
+[`kim-2011-shame-guilt`](../sources/kim-2011-shame-guilt.md, `meta`).
+
 ## What is not proven
 
 - **Specific phrases ("pull yourself together", "it's all in your head") have not
@@ -179,3 +200,10 @@ by "pulling yourself together"
   psychotherapy: 38 studies.
 - [`kohne-2021-network`](../sources/kohne-2021-network.md) — a symptom network of
   depression and BPD.
+- [`heinz-2025-therabot`](../sources/heinz-2025-therabot.md) — What a chatbot trial tested.
+- [`au-2017-chronotype`](../sources/au-2017-chronotype.md) — Sleep and mood.
+- [`barbato-2018-couple-therapy`](../sources/barbato-2018-couple-therapy.md) — Couple or individual therapy?
+- [`semkovska-2019-cognition-remission`](../sources/semkovska-2019-cognition-remission.md) — Memory and attention after remission.
+- [`kuyken-2016-mbct-relapse`](../sources/kuyken-2016-mbct-relapse.md) — Preventing another episode.
+- [`cuijpers-2018-psychotherapy-deterioration`](../sources/cuijpers-2018-psychotherapy-deterioration.md) — Deterioration during psychotherapy.
+- [`kim-2011-shame-guilt`](../sources/kim-2011-shame-guilt.md) — Shame and guilt.

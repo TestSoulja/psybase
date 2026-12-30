@@ -1,8 +1,8 @@
 ---
 slug: antidepressanty
 title: Antidepressants
-updated: 2026-11-28
-sources: 19
+updated: 2026-12-30
+sources: 28
 ---
 
 ## What it is
@@ -160,6 +160,35 @@ the fact, not by following people forward): 12-month data were available for
 1461 people (16.1% of those who started)
 [`white-2026-bpd-antidepressants`](../sources/white-2026-bpd-antidepressants.md, `cohort`).
 
+**Tremor and restlessness.** Of 1 027 405 adverse event reports mentioning antidepressants in VigiBase, 29 253 described movement disorders. These included tremor and akathisia. Reports alone cannot establish causation or estimate frequency among all users.
+[`revet-2020-movement-reports`](../sources/revet-2020-movement-reports.md, `case`).
+
+**Dose and tolerability.** Across 77 trials with 19 364 participants, SSRI efficacy initially rose with dose, then levelled off or declined. More people stopped treatment because of adverse effects at higher doses. The trials compared fixed-dose groups.
+[`furukawa-2019-ssri-dose`](../sources/furukawa-2019-ssri-dose.md, `meta`).
+
+**What can the first weeks tell us?** By the end of the second week, 62 % of participants taking an antidepressant and 47 % taking placebo improved. Trials defined improvement as a reduction in symptoms of more than 20 % or 25 %. Early improvement predicted a later response but did not guarantee it.
+[`wagner-2017-early-improvement`](../sources/wagner-2017-early-improvement.md, `meta`).
+
+**Sleepiness and insomnia.** In acute depression trials, sleepiness was more common with fluvoxamine than with placebo (odds ratio 6.32; 95% CI 3.56–11.21), as was insomnia with reboxetine (3.47; 2.77–4.36). The odds ratios refer to different adverse effects.
+[`zhou-2023-sleep-adverse-effects`](../sources/zhou-2023-sleep-adverse-effects.md, `meta`).
+
+**When improvement fades.** In a 2019 review, 9–57 % of patients across studies lost their response to an antidepressant during maintenance treatment. The estimates depended on the population and length of follow-up. The range does not provide a single estimate for all patients.
+[`kinrys-2019-loss-of-response`](../sources/kinrys-2019-loss-of-response.md, `review`).
+
+**Combining drugs.** On average, combinations of antidepressants for acute depression led to greater improvement than a single drug. The standardised mean difference (SMD) was 0.31 (95% CI 0.19–0.44). Combinations with bupropion showed no clear advantage: SMD 0.10 (−0.07 to 0.27).
+[`henssler-2022-combining-antidepressants`](../sources/henssler-2022-combining-antidepressants.md, `meta`).
+
+**Speed and memory.** Compared with placebo, antidepressants produced small improvements in psychomotor speed (SMD 0.16; 95% CI 0.05–0.27) and delayed recall (0.24; 0.15–0.34). The difference in speed was no longer statistically significant after excluding vortioxetine trials.
+[`rosenblat-2015-depression-cognition`](../sources/rosenblat-2015-depression-cognition.md, `meta`).
+
+**After stopping an SSRI.** Some reports describe sexual difficulties that persisted after treatment ended. The review included 2 retrospective intervention studies, 6 observational studies and 11 case reports. These data could not establish the frequency reliably or confirm causation.
+[`tarchi-2023-persistent-sexual-dysfunction`](../sources/tarchi-2023-persistent-sexual-dysfunction.md, `meta`).
+
+**Serotonin toxicity.** In a study of 2 222 admissions after an overdose of serotonergic substances, life-threatening toxicity involved raised temperature and increased muscle tone. These data cannot estimate risk during routine treatment.
+[`dunkley-2003-serotonin-toxicity`](../sources/dunkley-2003-serotonin-toxicity.md, `cohort`).
+
+**If life is in danger, call 112 immediately.**
+
 ## What is not proven
 
 - **Long term.** The largest studies cover the acute phase, about 8 weeks. What
@@ -248,3 +277,12 @@ the fact, not by following people forward): 12-month data were available for
   switch to mania in bipolar depression.
 - [`white-2026-bpd-antidepressants`](../sources/white-2026-bpd-antidepressants.md)
   — prescribing practice in BPD.
+- [`revet-2020-movement-reports`](../sources/revet-2020-movement-reports.md) — Tremor and restlessness.
+- [`furukawa-2019-ssri-dose`](../sources/furukawa-2019-ssri-dose.md) — Dose and tolerability.
+- [`wagner-2017-early-improvement`](../sources/wagner-2017-early-improvement.md) — What can the first weeks tell us?
+- [`zhou-2023-sleep-adverse-effects`](../sources/zhou-2023-sleep-adverse-effects.md) — Sleepiness and insomnia.
+- [`kinrys-2019-loss-of-response`](../sources/kinrys-2019-loss-of-response.md) — When improvement fades.
+- [`henssler-2022-combining-antidepressants`](../sources/henssler-2022-combining-antidepressants.md) — Combining drugs.
+- [`rosenblat-2015-depression-cognition`](../sources/rosenblat-2015-depression-cognition.md) — Speed and memory.
+- [`tarchi-2023-persistent-sexual-dysfunction`](../sources/tarchi-2023-persistent-sexual-dysfunction.md) — After stopping an SSRI.
+- [`dunkley-2003-serotonin-toxicity`](../sources/dunkley-2003-serotonin-toxicity.md) — Serotonin toxicity.
