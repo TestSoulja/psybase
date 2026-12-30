@@ -2,7 +2,7 @@
 slug: depressiya
 title: Депрессия
 updated: 2026-12-30
-sources: 53
+sources: 60
 ---
 
 ## Что это
@@ -266,6 +266,31 @@ source: kessler-2003-ncsr
 В более широком обзоре с риском нового эпизода были связаны и оставшиеся после лечения симптомы, и повторные эпизоды в прошлом, и жестокое обращение в детстве. Эти признаки не позволяют предсказать исход для отдельного человека.
 [`buckman-2018-recurrence`](../sources/buckman-2018-recurrence.md, `review`).
 
+## Самочувствие в течение дня и сопутствующие состояния
+
+В исследовании STAR*D об изменении настроения в зависимости от времени суток сообщили 837 из 3744 участников с депрессией (22,4 %). Это доля в амбулаторной выборке. По суточным колебаниям нельзя поставить диагноз.
+[`morris-2007-diurnal-mood`](../sources/morris-2007-diurnal-mood.md, `cohort`).
+
+При гипотиреозе клиническую депрессию выявляли чаще. Отношение шансов (OR) составило 1,30 (1,08–1,57). Связь на уровне группы не объясняет причину депрессии у конкретного человека.
+[`bode-2021-hypothyroidism`](../sources/bode-2021-hypothyroidism.md, `meta`).
+
+В исследованиях людей, получавших глюкокортикоиды, доля участников с депрессивными симптомами составила 22 % (14–33 %). Состав групп и длительность лечения различались. Нельзя приписать все эти случаи действию препарата.
+[`koning-2024-glucocorticoids`](../sources/koning-2024-glucocorticoids.md, `meta`).
+
+## Лекарства: взаимодействия и побочные эффекты
+
+В экспериментальных исследованиях при сочетании с пароксетином суммарное воздействие метопролола на организм возрастало в 3–5 раз. Его оценивали по площади под кривой концентрации в крови за время наблюдения. По этому показателю нельзя самостоятельно пересчитать дозу.
+[`bahar-2018-metoprolol-paroxetine`](../sources/bahar-2018-metoprolol-paroxetine.md, `review`).
+
+В испытаниях при депрессии у принимавших трициклические антидепрессанты чаще падало давление при вставании, чем у получавших плацебо. В 3 испытаниях участвовал 261 человек, OR составило 6,30 (2,86–13,91).
+[`bhanu-2021-orthostatic-hypotension`](../sources/bhanu-2021-orthostatic-hypotension.md, `meta`).
+
+При лечении депрессии тошноту или рвоту отмечали чаще на дулоксетине, чем на плацебо. В сетевом метаанализе OR составило 4,38 (3,58–5,38). Это общий показатель для тошноты и рвоты. По нему нельзя узнать вероятность каждого симптома отдельно.
+[`wen-2025-gastrointestinal-effects`](../sources/wen-2025-gastrointestinal-effects.md, `meta`).
+
+Как антипсихотики влияют на пролактин, изучали в 68 исследованиях с участием 23 128 человек с обострением шизофрении. Связь с дозой различалась у разных препаратов. Переносить эти результаты на лечение депрессии без отдельной проверки нельзя.
+[`lin-2025-antipsychotic-prolactin`](../sources/lin-2025-antipsychotic-prolactin.md, `meta`).
+
 ## Что не доказано
 
 - **Конкретные фразы («соберись», «всё в твоей голове») не исследованы как
@@ -375,3 +400,13 @@ source: kessler-2003-ncsr
 - [`therond-2021-cognitive-remediation`](../sources/therond-2021-cognitive-remediation.md)
 - [`cuijpers-2021-psychotherapy-response`](../sources/cuijpers-2021-psychotherapy-response.md)
 - [`cooper-2015-psychotherapy-dropout`](../sources/cooper-2015-psychotherapy-dropout.md)
+
+### Дополнительные исследования
+
+- [`morris-2007-diurnal-mood`](../sources/morris-2007-diurnal-mood.md)
+- [`bode-2021-hypothyroidism`](../sources/bode-2021-hypothyroidism.md)
+- [`koning-2024-glucocorticoids`](../sources/koning-2024-glucocorticoids.md)
+- [`bahar-2018-metoprolol-paroxetine`](../sources/bahar-2018-metoprolol-paroxetine.md)
+- [`bhanu-2021-orthostatic-hypotension`](../sources/bhanu-2021-orthostatic-hypotension.md)
+- [`wen-2025-gastrointestinal-effects`](../sources/wen-2025-gastrointestinal-effects.md)
+- [`lin-2025-antipsychotic-prolactin`](../sources/lin-2025-antipsychotic-prolactin.md)

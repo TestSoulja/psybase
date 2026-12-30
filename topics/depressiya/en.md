@@ -2,7 +2,7 @@
 slug: depressiya
 title: Depression
 updated: 2026-12-30
-sources: 53
+sources: 60
 ---
 
 ## What it is
@@ -254,6 +254,31 @@ by "pulling yourself together"
 A broader review linked residual symptoms after treatment, previous recurrences and childhood maltreatment to the risk of a further episode. These factors cannot predict an individual outcome.
 [`buckman-2018-recurrence`](../sources/buckman-2018-recurrence.md, `review`).
 
+## Mood during the day and coexisting conditions
+
+In STAR*D, 837 of 3744 outpatients with depression (22.4%) reported mood changes depending on the time of day. This proportion describes the study sample. Daily mood variation alone cannot establish a diagnosis.
+[`morris-2007-diurnal-mood`](../sources/morris-2007-diurnal-mood.md, `cohort`).
+
+Clinical depression was more common in people with hypothyroidism. The odds ratio (OR) was 1.30 (1.08–1.57). A group association cannot explain the cause of depression in an individual.
+[`bode-2021-hypothyroidism`](../sources/bode-2021-hypothyroidism.md, `meta`).
+
+In studies of people receiving glucocorticoids, 22% (14–33%) had depressive symptoms. Populations and treatment duration varied. The medication cannot be assumed to account for every case.
+[`koning-2024-glucocorticoids`](../sources/koning-2024-glucocorticoids.md, `meta`).
+
+## Medicines: interactions and adverse effects
+
+In experimental studies, paroxetine increased exposure to metoprolol by a factor of 3–5. Researchers measured exposure as the area under the blood concentration curve over time. This measure cannot be used to adjust the dose on your own.
+[`bahar-2018-metoprolol-paroxetine`](../sources/bahar-2018-metoprolol-paroxetine.md, `review`).
+
+In depression trials, blood pressure dropped on standing more often with tricyclic antidepressants than with placebo. The 3 trials included 261 participants, with an OR of 6.30 (2.86–13.91).
+[`bhanu-2021-orthostatic-hypotension`](../sources/bhanu-2021-orthostatic-hypotension.md, `meta`).
+
+During treatment for depression, nausea or vomiting was more common with duloxetine than with placebo. A network meta-analysis reported an OR of 4.38 (3.58–5.38). This combined outcome cannot give the probability of each symptom separately.
+[`wen-2025-gastrointestinal-effects`](../sources/wen-2025-gastrointestinal-effects.md, `meta`).
+
+Researchers examined the effects of antipsychotics on prolactin in 68 studies of 23 128 people with acute exacerbations of schizophrenia. Dose relationships varied by drug. Applicability to treatment for depression requires separate study.
+[`lin-2025-antipsychotic-prolactin`](../sources/lin-2025-antipsychotic-prolactin.md, `meta`).
+
 ## What is not proven
 
 - **Specific phrases ("pull yourself together", "it's all in your head") have not
@@ -359,3 +384,13 @@ A broader review linked residual symptoms after treatment, previous recurrences 
 - [`therond-2021-cognitive-remediation`](../sources/therond-2021-cognitive-remediation.md)
 - [`cuijpers-2021-psychotherapy-response`](../sources/cuijpers-2021-psychotherapy-response.md)
 - [`cooper-2015-psychotherapy-dropout`](../sources/cooper-2015-psychotherapy-dropout.md)
+
+### Additional studies
+
+- [`morris-2007-diurnal-mood`](../sources/morris-2007-diurnal-mood.md)
+- [`bode-2021-hypothyroidism`](../sources/bode-2021-hypothyroidism.md)
+- [`koning-2024-glucocorticoids`](../sources/koning-2024-glucocorticoids.md)
+- [`bahar-2018-metoprolol-paroxetine`](../sources/bahar-2018-metoprolol-paroxetine.md)
+- [`bhanu-2021-orthostatic-hypotension`](../sources/bhanu-2021-orthostatic-hypotension.md)
+- [`wen-2025-gastrointestinal-effects`](../sources/wen-2025-gastrointestinal-effects.md)
+- [`lin-2025-antipsychotic-prolactin`](../sources/lin-2025-antipsychotic-prolactin.md)

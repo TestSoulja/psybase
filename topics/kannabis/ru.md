@@ -214,7 +214,7 @@ DSM-IV [`lago-2016-concordance-icd-dsm-definitions-alcohol`](../sources/lago-201
 | Дания, 535 инцидентных случаев, ≥3 года | шизофренический спектр | **44,5 %** | [`arendt-2005-induced-psychosis-subsequent-schizophrenia`](../sources/arendt-2005-induced-psychosis-subsequent-schizophrenia.md, `cohort`) |
 | Дания, 6 788 случаев | шизофрения или биполярное | **32,2 %** (29,7–34,9) | [`starzer-2018-rates-predictors-conversion-schizophrenia`](../sources/starzer-2018-rates-predictors-conversion-schizophrenia.md, `cohort`) |
 | Мета 13 исследований, 7 515 пациентов | шизофренический спектр | **20 %** (15,8–29,5) | [`javed-2026-prevalence-schizophrenia-spectrum-bipolar`](../sources/javed-2026-prevalence-schizophrenia-spectrum-bipolar.md, `meta`) |
-| Мета 50 исследований, 40 783 человека | шизофрения, все вещества | **25 %** (18–35) | [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) |
+| Метаанализ, подгруппа с психозом, вызванным употреблением веществ | шизофрения, все вещества | **25 %** (18–35) | [`murrie-2020-transition-substance-induced-brief-atypical`](../sources/murrie-2020-transition-substance-induced-brief-atypical.md, `meta`) |
 | Таиланд, 317 карт, 1,3 года | шизофрения | **7 %** | [`chuenchom-2024-real-world-clinical-outcomes-treatment`](../sources/chuenchom-2024-real-world-clinical-outcomes-treatment.md, `case`) |
 
 Разброс от 7 % до 44,5 % — не ошибка одной работы: разные сроки наблюдения,
