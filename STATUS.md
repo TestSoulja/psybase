@@ -6,7 +6,9 @@
 
 ## PSY-ADD-004-А · 30.12.2026
 
-Локально, до вычитки: 14 тем, 755 карточек. Из 52 файлов добавлена 51 новая карточка, для №52 дополнена существующая. В №19 исправлена также прежняя карточка STEP-BD. [Реестр и переводы дополнений](research/2026-12-30/psy-add-004-a.md). Публикации не было.
+Опубликовано: 14 тем, 755 карточек. Из 52 файлов добавлена 51 новая карточка, для №52 дополнена существующая. В №19 исправлена также прежняя карточка STEP-BD. [Реестр и переводы дополнений](research/2026-12-30/psy-add-004-a.md).
+
+Редактор: темы `rpp`, `shizofreniya-i-psihozy`, `klozapin`, `depressiya`, `bipolar`, `alkogol`, `prl`, `kannabis` — принято, 0 замечаний (по сообщению владельца), коммит `70d5a36`.
 
 - `topics/kannabis/` — RU; 122 источника, без новых карточек. Для PMID 31618428 в строке таблицы уточнена подгруппа: размер всего обзора нельзя использовать как знаменатель оценки по индуцированным психозам.
 
@@ -99,6 +101,23 @@ exit 1 с названием отсутствующей.
 `git ls-remote --heads origin gh-pages`: локальная `gh-pages` отстаёт.
 
 ## Прод сейчас
+
+30.12.2026, 22:11 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-004-A.
+Сборка `main` `70d5a36c6fe677f151b924bd7caceefb8f78e852`, `npm run check` — 44/44.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `2b3eb3a83c88f8f0ae780ec5e31b89d6b150e803`, родитель `8378c109278a178a1f4f3c2e947892b8011c1d1c`, fast-forward |
+| `scripts/deploy-pages.ps1` | Код 0. В ветке 795 файлов с `.nojekyll`. Совпали по размеру и SHA-256 все 794 файла `dist/` и живого сайта, 4 157 477 байт |
+| `sitemap.xml` | HTTP 200, 89 355 байт, 781 уникальный URL, включая 755 карточек и 6 новых страниц тем |
+| `/` и `/ru/` | HTTP 200, 539 и 4 928 байт. «Тем: 14 · карточек источников: 755», есть ссылки на все три новые темы и GitHub в подвале |
+| `/en/` и `/en/depressiya/` | HTTP 200, 4 395 и 64 170 байт, ссылка на GitHub в подвале есть |
+| `rpp`, `shizofreniya-i-psihozy`, `klozapin` | RU и EN: все 6 страниц HTTP 200, подвал GitHub сохранён |
+| `/ru/istochniki/` | HTTP 200, 497 706 байт, `data-source-count="755"` |
+| Карточки `/ru/istochniki/` | `bogusz-2026-bed-remission`, `lally-2017-first-episode-remission`, `myles-2017-clozapine-gcsf`, `therond-2021-cognitive-remediation` — HTTP 200, ссылка на GitHub есть |
+| `/ru/depressiya/` | HTTP 200, `bytes: 82869; aria-hidden: 10; chart-note: 1; funnel-bars: 2` |
+
+### Предыдущая выкладка 30.12.2026, 16:35
 
 30.12.2026, 16:35 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-003-GITHUB.
 Сборка `main` `b8bbadd91c947e38acde256d00721905aaf54098`, `npm run check` — 44/44.
