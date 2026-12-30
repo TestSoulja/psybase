@@ -117,7 +117,7 @@ directly: depression is not a sign of weakness and not something you "snap out o
 by "pulling yourself together"
 [`nhs-depression-overview`](../sources/nhs-depression-overview.md, `review`).
 
-**What a chatbot trial tested.** After 4 weeks, depressive symptoms decreased more with Therabot than on a waiting list. Participants were grouped by screening results. This comparison does not show whether a chatbot can replace psychotherapy or establish the safety of other services.
+**What a chatbot trial tested.** Screening results were used to classify participants by the type of symptoms they reported. Participants were randomly assigned to receive access to Therabot or to join a waiting list. After 4 weeks, depressive symptoms decreased more in the Therabot group. This comparison does not show whether a chatbot can replace psychotherapy or establish the safety of other services.
 [`heinz-2025-therabot`](../sources/heinz-2025-therabot.md, `rct`).
 
 **Sleep and mood.** People who preferred to sleep and wake later tended to report more depressive symptoms. The association was weak in a meta-analysis and does not establish which came first.
@@ -135,7 +135,7 @@ by "pulling yourself together"
 **Deterioration during psychotherapy.** Adults with depression in psychotherapy groups were less likely to deteriorate than controls: risk ratio 0.39 (95% CI 0.27–0.57). Only 6 % of trials reported deterioration rates and definitions varied. The absolute frequency remains uncertain.
 [`cuijpers-2018-psychotherapy-deterioration`](../sources/cuijpers-2018-psychotherapy-deterioration.md, `meta`).
 
-**Shame and guilt.** Across 108 studies, shame was more strongly associated with depressive symptoms (correlation 0.43) than guilt (0.28). The difference depended on how guilt was measured. For example, the association for exaggerated responsibility did not differ significantly from that for shame.
+**Shame and guilt.** Across 108 studies, shame was more strongly associated with depressive symptoms (correlation 0.43) than guilt (0.28). The difference depended on how guilt was measured. When guilt meant an exaggerated sense of responsibility for events beyond a person’s control, its association with depressive symptoms did not differ significantly from that of shame.
 [`kim-2011-shame-guilt`](../sources/kim-2011-shame-guilt.md, `meta`).
 
 ## What is not proven

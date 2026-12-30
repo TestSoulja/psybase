@@ -163,7 +163,7 @@ the fact, not by following people forward): 12-month data were available for
 **Tremor and restlessness.** Of 1 027 405 adverse event reports mentioning antidepressants in VigiBase, 29 253 described movement disorders. These included tremor and akathisia. Reports alone cannot establish causation or estimate frequency among all users.
 [`revet-2020-movement-reports`](../sources/revet-2020-movement-reports.md, `case`).
 
-**Dose and tolerability.** Across 77 trials with 19 364 participants, SSRI efficacy initially rose with dose, then levelled off or declined. More people stopped treatment because of adverse effects at higher doses. The trials compared fixed-dose groups.
+**Dose and tolerability.** The 77 trials with 19 364 participants compared fixed doses of SSRIs, venlafaxine and mirtazapine. The researchers analysed the dose–response relationship for SSRIs separately. SSRI efficacy initially rose with dose, then levelled off or declined. More people stopped treatment because of adverse effects at higher doses.
 [`furukawa-2019-ssri-dose`](../sources/furukawa-2019-ssri-dose.md, `meta`).
 
 **What can the first weeks tell us?** By the end of the second week, 62 % of participants taking an antidepressant and 47 % taking placebo improved. Trials defined improvement as a reduction in symptoms of more than 20 % or 25 %. Early improvement predicted a later response but did not guarantee it.
@@ -172,7 +172,7 @@ the fact, not by following people forward): 12-month data were available for
 **Sleepiness and insomnia.** In acute depression trials, sleepiness was more common with fluvoxamine than with placebo (odds ratio 6.32; 95% CI 3.56–11.21), as was insomnia with reboxetine (3.47; 2.77–4.36). The odds ratios refer to different adverse effects.
 [`zhou-2023-sleep-adverse-effects`](../sources/zhou-2023-sleep-adverse-effects.md, `meta`).
 
-**When improvement fades.** In a 2019 review, 9–57 % of patients across studies lost their response to an antidepressant during maintenance treatment. The estimates depended on the population and length of follow-up. The range does not provide a single estimate for all patients.
+**When improvement fades.** In a 2019 review, 9–57 % of patients across studies experienced a reduced or lost response to an antidepressant during maintenance treatment. The estimates depended on the population and length of follow-up. The range does not provide a single estimate for all patients.
 [`kinrys-2019-loss-of-response`](../sources/kinrys-2019-loss-of-response.md, `review`).
 
 **Combining drugs.** On average, combinations of antidepressants for acute depression led to greater improvement than a single drug. The standardised mean difference (SMD) was 0.31 (95% CI 0.19–0.44). Combinations with bupropion showed no clear advantage: SMD 0.10 (−0.07 to 0.27).
