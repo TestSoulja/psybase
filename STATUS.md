@@ -86,6 +86,25 @@ exit 1 с названием отсутствующей.
 
 ## Прод сейчас
 
+30.12.2026, 16:27 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-003.
+Сборка `main` `f13d7d28f28b0f0765ff19d01c2afc7f5128f55f`, `npm run check` — 44/44.
+Редактор: темы `depressiya`, `antidepressanty`, `prl`, `bipolar`, `alkogol` —
+принято полностью (PSY-ADD-003-EDIT-2, по сообщению владельца), коммит `f13d7d2`.
+Этапы 48–52 ниже отражают состояние до вычитки.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `2fcb3c9cb49e91833a2b1ef4286597a15b8756ae`, родитель `327eefd67e8fb6944c70d4f154098d3d941ff659`, fast-forward |
+| `scripts/deploy-pages.ps1` | Код 0. В ветке 738 файлов с `.nojekyll`. Все 737 файлов `dist/` совпали с живым сайтом по размеру и SHA-256, 3 765 887 байт |
+| `sitemap.xml` | HTTP 200, 83 405 байт, 724 уникальных URL вместо 706. Добавлено 18 адресов карточек, удалено 0 |
+| `/` и `/ru/` | HTTP 200, 539 и 4 330 байт. «Тем: 11 · карточек источников: 704» |
+| `/ru/istochniki/` | HTTP 200, 466 807 байт, `data-source-count="704"` |
+| `/ru/istochniki/therond-2021-cognitive-remediation/` | HTTP 200, 2 316 байт, PMID 33631438 |
+| `/ru/istochniki/paykel-1995-residual-symptoms/` | HTTP 200, 2 200 байт, PMID 8637947 |
+| `/ru/depressiya/`, `/ru/antidepressanty/`, `/ru/prl/`, `/ru/bipolar/`, `/ru/alkogol/` | HTTP 200; 75 349, 59 678, 47 908, 254 805, 236 518 байт. Содержимое совпало с `dist/` |
+
+### Предыдущая выкладка 30.12.2026, 14:41
+
 30.12.2026, 14:41 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-002.
 Сборка `main` `053ecdb15af829ff2194da7112ae0860a151d896`, `npm run check` — 44/44.
 Редактор: темы `antidepressanty`, `depressiya`, `bipolar`, `kannabis`,
