@@ -2,6 +2,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { join } from 'node:path';
 import { frontMatter, LEVELS } from './stats.mjs';
 import { cardNumberSet } from './numguard.mjs';
+import { BRAND } from './brand.mjs';
 
 const REPO = 'https://github.com/TestSoulja/psybase';
 const BY = 'https://creativecommons.org/licenses/by/4.0/';
@@ -13,13 +14,13 @@ const read = path => clean(readFileSync(path, 'utf8'));
 const json = obj => JSON.stringify(obj) + '\n';
 
 function prompt(site) {
-  return `Ответь на мой вопрос по Пси-базе. Сначала открой README ${REPO}#readme и оглавление ${site}llms.txt. Затем прочитай подходящие темы целиком, включая ограничения и «Не нашёл», и открой карточки источников, на которые опирается ответ.
+  return `Ответь на мой вопрос по ${BRAND}. Сначала открой README ${REPO}#readme и оглавление ${site}llms.txt. Затем прочитай подходящие темы целиком, включая ограничения и «Не нашёл», и открой карточки источников, на которые опирается ответ.
 
 Списки тем и карточек: ${site}api/topics.json и ${site}api/sources.json. Полный русский текст: ${site}llms-full.txt. Если он не помещается в контекст, работай по отдельным темам. Русский текст основной. Учитывай язык оригинала и то, что именно прочитано. Если доступа нет, скажи об этом и попроси нужный текст.
 
 Для каждого важного вывода укажи URL темы и карточки, тип исследования, PMID или DOI, если они указаны. Для чисел сохрани группу, срок, единицы и интервал, если они приведены. Разделяй наблюдаемую связь и причинность. Покажи расхождения и ограничения. Спорное помечай «не проверено». Не выдумывай факты, ссылки или идентификаторы. Не выдавай групповые оценки за личный прогноз, не ставь диагноз и не назначай лечение.
 
-При использовании текста укажи: Пси-база, TestSoulja, название темы, дата обновления, URL, CC BY 4.0 ${BY} и что изменено при пересказе. Карточки — CC0. Лицензии базы не распространяются на чужие статьи.
+При использовании текста укажи: ${BRAND}, TestSoulja, название темы, дата обновления, URL, CC BY 4.0 ${BY} и что изменено при пересказе. Карточки — CC0. Лицензии базы не распространяются на чужие статьи.
 
 Мой вопрос:
 `;
@@ -27,7 +28,7 @@ function prompt(site) {
 
 function outline(site, topics) {
   const list = rows => rows.map(t => `- [${t.title}](${t.url})`).join('\n');
-  return `# Пси-база
+  return `# ${BRAND}
 
 > Исследования психических расстройств и лечения. Русский текст основной, переводы есть не у всех тем. База не заменяет врача.
 
@@ -51,7 +52,7 @@ ${list(topics.map(t => t.en).filter(Boolean))}
 }
 
 function header(site, date) {
-  return `# Пси-база
+  return `# ${BRAND}
 
 Срез: ${date}. Русские тексты: TestSoulja, [CC BY 4.0](${BY}). [Карточки источников](${site}api/sources.json) — CC0. Ссылки и оформление адаптированы. База не заменяет врача.`;
 }

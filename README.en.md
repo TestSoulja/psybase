@@ -1,4 +1,6 @@
-﻿# Psy-base
+﻿# PsyChecker
+
+An evidence-based mental health knowledge base
 
 A public knowledge base on mental disorders: what is known, how strong the
 evidence is, and what nobody knows yet. Built from research, not opinions.

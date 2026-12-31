@@ -20,7 +20,7 @@ GitHub умеет показывать одну лицензию на репоз
 
 Достаточно такой подписи:
 
-> Источник: Пси-база, https://github.com/TestSoulja/psybase, тема «…»,
+> Источник: PsyChecker, https://github.com/TestSoulja/psybase, тема «…»,
 > лицензия CC BY 4.0.
 
 ## Чего лицензии не делают

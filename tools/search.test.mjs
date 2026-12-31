@@ -30,6 +30,7 @@ test('поиск: контрольная сборка, эквивалентно�
   writeFileSync(baseline, JSON.stringify(before));
   const verify = () => checkSearch(dist, before);
   assert.doesNotThrow(verify);
+  assert.match(verify(), /эквивалентны 829, побайтно 27, файлов 860/);
   const base = 'ru/poisk/', topic = 'ru/alkogol/index.html';
   const cases = [
     [base+'search.js', null, /search\.js/],
@@ -43,8 +44,15 @@ test('поиск: контрольная сборка, эквивалентно�
     [base+'index.html', s => s.replace('#s-8"', '#s-40"'), /alkogol:7/],
     [base+'index.html', s => s.replace('</body>', '<script></script></body>'), /script/],
     [topic, s => s.replace('id="s-2"', 'id="s-1"'), /id/],
+    [topic, s => s.replace('href="#s-1"', 'href="#s-2"'), /оглавление/],
     [topic, s => s.replace('id="not-found"', ''), /not-found|id/],
     [topic, s => s.replace('</main>', '123</main>'), /alkogol/],
+    ['ru/istochniki/eaton-2008-baltimore/index.html', s => s.replace('3481 человек','3482 человек'), /SHA-256/],
+    ['ru/istochniki/eaton-2008-baltimore/index.html', s => s.replace('18458203','18458204'), /SHA-256/],
+    ['ru/istochniki/eaton-2008-baltimore/index.html', s => s.replace('10.1001/archpsyc','10.1002/archpsyc'), /SHA-256/],
+    ['ru/istochniki/eaton-2008-baltimore/index.html', s => s.replace('</body>', '<script></script></body>'), /script/],
+    ['ru/istochniki/index.html', s => s.replace('>unsure</span>', '></span>'), /SHA-256/],
+    ['en/alkogol/index.html', s => s.replace('rel="canonical" href="https:', 'rel="canonical" href="http:'), /SHA-256/],
     ['404.html', s => s.replace('Поиск','Искать'), /404/],
     ['en/index.html', s => s+'<SCRIPT></SCRIPT>', /en\/index/],
     ['ru/index.html', s => s.replace('<body>', '<body onload="alert(1)">'), /встроенный JS/],
@@ -53,7 +61,11 @@ test('поиск: контрольная сборка, эквивалентно�
   for (const [file, change, pattern] of cases) await t.test(file+' '+pattern, () => {
     const path = join(dist,file), old = readFileSync(path,'utf8');
     try {
-      if (change) writeFileSync(path, change(old));
+      if (change) {
+        const changed = change(old);
+        assert.notEqual(changed, old, `Не сработала подмена: ${file} ${pattern}`);
+        writeFileSync(path, changed);
+      }
       else rmSync(path);
       const bad = spawnSync(process.execPath, ['tools/search-check.mjs','--dist',dist,'--baseline',baseline], {encoding:'utf8'});
       assert.equal(bad.status,1,bad.stderr);

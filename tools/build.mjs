@@ -14,6 +14,7 @@ import { buildChipLabels } from './chip-label.mjs';
 import { writeExports } from './export.mjs';
 import { mkdtempSync } from 'node:fs';
 import { anchorTopic, writeSearch } from './search.mjs';
+import { BRAND, VIEWPORT, masthead, footer, withContents } from './brand.mjs';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const BASE = '/psybase/'; // единственная константа адреса
 const SITE = 'https://testsoulja.github.io' + BASE;
@@ -573,18 +574,18 @@ function sourceIndexPage({ cards, topicTitles, cardTopics, appOnly }) {
     .join('');
   return `<!doctype html><html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Все источники — Пси-база</title><link rel="canonical" href="${SITE}ru/istochniki/">
+<title>Все источники — ${BRAND}</title><link rel="canonical" href="${SITE}ru/istochniki/">
 <link rel="stylesheet" href="${BASE}style.css"></head><body>
-<nav class="langs"><a href="${BASE}ru/">Все темы</a> · <span class="no-translation" lang="ru">EN — перевода нет</span></nav>
-<header><h1>Все источники</h1>
+${masthead(BASE, 'ru', `<a href="${BASE}ru/">Все темы</a> · <span class="no-translation" lang="ru">EN — перевода нет</span>`)}
+<header id="content" class="catalog"><h1>Все источники</h1>
 <p class="meta">обновлено: строит сборка при каждом прогоне</p>
 <p class="disclaimer">Не заменяет врача. При угрозе жизни — 112.</p></header>
 <main>
 <p class="meta" id="source-count" data-source-count="${total}">${total} ${pluralCards(total)}: ${parts.join(', ')}</p>
 <p>Порядок — от обзоров и мета-анализов к отдельным наблюдениям, внутри типа — по году, затем по названию. Это порядок показа, а не рейтинг: тип говорит, какие выводы исследование в принципе позволяет, и не заменяет оценку качества (почему мы не считаем GRADE — <a href="${BASE}ru/dokazatelnost/">на странице о доказательствах</a>).</p>
-<table class="sources"><thead><tr><th>Источник</th><th>Год</th><th>Тип</th><th>Цитируется в темах</th><th>PMID / DOI</th></tr></thead><tbody>${rows}</tbody></table>
+<p class="hint">На узком экране прокручивайте таблицу вправо →</p><div class="scroll" tabindex="0" role="region" aria-label="Все источники"><table class="sources"><thead><tr><th scope="col">Источник</th><th scope="col">Год</th><th scope="col">Тип</th><th scope="col">Цитируется в темах</th><th scope="col">PMID / DOI</th></tr></thead><tbody>${rows}</tbody></table></div>
 </main>
-<footer><p><a href="${BASE}ru/">Все темы</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">Исходники и техническая часть — GitHub</a></p></footer>
+${footer(BASE, 'ru')}
 </body></html>`;
 }
 function sourceCardPage({ id, card, topicTitles, topicsCited, citationState, cards }) {
@@ -601,10 +602,10 @@ function sourceCardPage({ id, card, topicTitles, topicsCited, citationState, car
   const body = renderBody(card.body.split(/\r?\n/), { lang: 'ru', cards, typesTable: '' });
   return `<!doctype html><html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(card.title ?? id)} — источник — Пси-база</title><link rel="canonical" href="${url}">
+<title>${esc(card.title ?? id)} — источник — ${BRAND}</title><link rel="canonical" href="${url}">
 <link rel="stylesheet" href="${BASE}style.css"></head><body>
-<nav class="langs"><a href="${BASE}ru/istochniki/">Все источники</a> · <span class="no-translation" lang="ru">EN — перевода нет</span></nav>
-<header><h1>${esc(card.title ?? id)}</h1>
+${masthead(BASE, 'ru', `<a href="${BASE}ru/istochniki/">Все источники</a> · <span class="no-translation" lang="ru">EN — перевода нет</span>`)}
+<header id="content" class="card"><h1>${esc(card.title ?? id)}</h1>
 <p class="meta">${esc(card.year ?? '')} · <span class="badge badge-${esc(card.type ?? '')}">${esc(card.type ?? '')}</span> · язык оригинала: ${esc(card.lang ?? '—')} · сверено ${esc(asRuDate(card.accessed) || '—')}</p>
 <p class="disclaimer">Не заменяет врача. При угрозе жизни — 112.</p></header>
 <main>
@@ -616,7 +617,7 @@ function sourceCardPage({ id, card, topicTitles, topicsCited, citationState, car
 <section><h2>Цитируется в темах</h2>${cited}</section>
 <p><a href="${BASE}ru/istochniki/">← все источники</a> · <a href="${BASE}ru/">все темы</a></p>
 </main>
-<footer><p><a href="${BASE}ru/istochniki/">Все источники</a> · <a href="${BASE}ru/">Все темы</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">Исходники и техническая часть — GitHub</a></p></footer>
+${footer(BASE, 'ru', true)}
 </body></html>`;
 }
 function citationInner(card) {
@@ -641,28 +642,7 @@ function cite(html, cards) {
     }),
   );
 }
-const CSS = `body{max-width:46rem;margin:0 auto;padding:1.5rem;font:16px/1.6 system-ui,sans-serif;color:#1b1b1b}h1{font-size:1.7rem;line-height:1.25}h2{margin-top:2rem;border-bottom:1px solid #ddd;padding-bottom:.2rem}.meta{color:#555;font-size:.9rem}.disclaimer{background:#fff4e5;border-left:4px solid #c77;padding:.7rem 1rem;margin:1rem 0}.age-marker{display:inline-block;border:1px solid #c77;background:#fff4e5;color:#8a2b2b;font-weight:600;padding:.05rem .45rem;margin:.2rem 0}.badge{font-size:.72rem;text-transform:uppercase;letter-spacing:.03em;background:#eee;border-radius:3px;padding:.05rem .35rem}.badge-meta{background:#d7f0d7}.badge-rct{background:#d7e8f7}.badge-cohort{background:#e7e2f7}.badge-case{background:#f7e7d7}.badge-review{background:#f2f2d0}.badge-opinion{background:#f7d7d7}.badge-unsure{background:#eee;color:#a00}.src{font-family:ui-monospace,monospace;font-size:.9em}.cite{color:#555;font-size:.85em}.not-found{background:#f6f6f6;padding:.2rem 1rem}nav.langs a{margin-right:.6rem}nav.langs .no-translation{color:#777;font-size:.9rem}.rt{color:#777;font-size:.85rem}footer{margin-top:3rem;border-top:1px solid #ddd;padding-top:.8rem;font-size:.85rem;color:#555}table{border-collapse:collapse;max-width:100%}td,th{border:1px solid #ccc;padding:.25rem .5rem}
-.chart{margin:1.2rem 0;border:1px solid #ddd;padding:.8rem;break-inside:avoid}
-.chart-caption{color:#555;font-size:.85rem;margin:0 0 .6rem}
-.chart-row{display:flex;align-items:center;gap:.5rem;margin:.25rem 0}
-.chart-label{flex:0 0 40%;font-size:.9rem}
-.chart-track{position:relative;flex:1 1 auto;height:.9rem;background:#f2f2f2;border:1px solid #ddd}
-.chart-bar{position:absolute;top:0;bottom:0;background:#8ab4d8;border-right:2px solid #1b1b1b}
-.chart-bar-funnel{background:#6f9fc9}
-.chart-value{flex:0 0 3.6rem;text-align:right;font-family:ui-monospace,monospace;font-size:.85rem}
-.chart-axis{display:flex;justify-content:space-between;color:#666;font-size:.75rem;margin:.15rem 0 .5rem;padding-left:calc(40% + .5rem);padding-right:calc(3.6rem + .5rem)}
-.chart-table{width:100%;font-size:.85rem;margin-top:.6rem}
-.chart-table caption{text-align:left;color:#555;font-size:.8rem;padding-bottom:.2rem}
-.evidence,.gaps{margin-top:2rem;border-top:1px solid #ddd;padding-top:.6rem}
-.levels{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0}
-.home-stats{border:1px solid #ddd;padding:.6rem .9rem;margin:1rem 0}
-.lead p{margin:.7rem 0}
-.start{border-left:4px solid #ddd;padding:.1rem 1rem;margin:1.4rem 0}
-.start h2{margin:.6rem 0 .4rem;border-bottom:0}
-.start p{margin:0 0 .6rem}
-@media print{.chart,.evidence,.gaps,.home-stats{break-inside:avoid}.chart-bar{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#ccc!important;border-right:1px solid #000}.chart-track{border:1px solid #000}}
-@media(max-width:480px){body{padding:.9rem;font-size:15px}h1{font-size:1.35rem}h2{font-size:1.1rem}table{display:block;overflow-x:auto}td,th{padding:.2rem .35rem;font-size:.9rem}}
-@media print{@page{margin:14mm}body{max-width:100%;padding:0;font-size:11pt;color:#000}nav.langs,footer{display:none}h1{font-size:16pt;break-after:avoid}h2{font-size:13pt;border-bottom:1px solid #000;break-after:avoid}.disclaimer{border-left:2px solid #000;background:#fff;padding:.3rem .6rem}.badge{border:1px solid #777;background:#fff!important;color:#000!important}.not-found{background:#fff;border:1px solid #999;break-inside:avoid}p,li{break-inside:avoid;orphans:2;widows:2}a{color:#000;text-decoration:underline}td,th{border:1px solid #000}}`;
+const CSS = readFileSync(new URL('./style.css', import.meta.url), 'utf8').replace(/\r/g, '');
 function page({ lang, slug, title, updated, sections, cards, hasPair, stats, typesTable = '', readStats: readStatsText = '', age = '', sourceText = '' }) {
   const ru = `${BASE}ru/${slug}/`;
   const en = `${BASE}en/${slug}/`;
@@ -713,18 +693,18 @@ function page({ lang, slug, title, updated, sections, cards, hasPair, stats, typ
     : `<span class="no-translation" lang="ru">EN — перевода нет</span>`;
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}</title><link rel="canonical" href="${SITE}${lang}/${slug}/">
+<title>${esc(title)} — ${BRAND}</title><link rel="canonical" href="${SITE}${lang}/${slug}/">
 ${alternates}
 <link rel="stylesheet" href="${BASE}style.css"></head><body>
-<nav class="langs">${langsNav}</nav>
-<header><h1>${esc(title)}</h1>
+${masthead(BASE, lang, langsNav)}
+<header id="content" class="article"><h1>${esc(title)}</h1>
 <p class="meta">${updatedLabel}: ${esc(updated)}</p>
 ${age ? `<p class="age-marker">${esc(age)}</p>` : ''}
 <p class="disclaimer">${disclaimer}</p></header>
 <main>${body}
 ${stats ? evidenceHtml(stats, lang) : ''}
 </main>
-<footer><p><a href="${BASE}${lang}/">${lang === 'ru' ? 'Все темы' : 'All topics'}</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">${lang === 'ru' ? 'Исходники и техническая часть — GitHub' : 'Source code and technical details — GitHub'}</a></p></footer>
+${footer(BASE, lang)}
 </body></html>`;
 }
 // /en/<slug>/ для темы без перевода — страница-маршрут: canonical на RU, noindex,
@@ -736,12 +716,12 @@ function routePage({ slug, title, updated }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <meta http-equiv="refresh" content="0;url=${BASE}ru/${slug}/">
-<title>${esc(title)} — not translated</title><link rel="canonical" href="${ru}">
-<link rel="stylesheet" href="${BASE}style.css"></head><body>
+<title>${esc(title)} — not translated — ${BRAND}</title><link rel="canonical" href="${ru}">
+<link rel="stylesheet" href="${BASE}style.css"></head><body><a class="mark" href="${BASE}en/">${BRAND}</a>
 <h1>${esc(title)}</h1>
 <p>This topic is not translated yet — <a href="${BASE}ru/${slug}/">open in Russian</a>.</p>
 <p class="meta">updated: ${esc(updated)}</p>
-<footer><p><a href="${BASE}en/">All topics</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">Source code and technical details — GitHub</a></p></footer>
+${footer(BASE, 'en')}
 </body></html>`;
 }
 function build() {
@@ -968,10 +948,10 @@ function build() {
     const leadNote = lang === 'en'
       ? `\n<p class="meta">Not all topics are translated: ${untranslated} of ${topics.length} exist only in Russian; the list below links to the Russian text.</p>`
       : '';
-    const lead = `<div class="lead">${leadParas.map((p) => `<p>${esc(p)}</p>`).join('\n')}</div>${leadNote}${
+    const lead = `<div class="lead">${leadParas.map((p) => `<p>${esc(p)}</p>`).join('\n')}</div>${
       lang === 'ru'
         ? `
-<section class="start"><h2>С чего начать</h2>
+<aside id="start"><section class="start"><h2>С чего начать</h2>
 <p><a href="${BASE}ru/${START_SLUG}/">«Как читать эти тексты»</a>: что такое чип источника, что значит «не доказано» и почему «не нашёл» — тоже результат.</p></section>`
         : ''
     }`;
@@ -984,14 +964,18 @@ function build() {
         return `<li><span lang="ru">${esc(titleRu)}</span> <span class="rt">(RU)</span> — <a href="${BASE}ru/${t.slug}/">open in Russian</a></li>`;
       })
       .join('');
-    return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>${lang === 'ru' ? 'Пси-база — все темы' : 'Psybase — all topics'}</title>
+    return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">${VIEWPORT}<title>${BRAND} — ${lang === 'ru' ? 'все темы' : 'all topics'}</title>
 <link rel="canonical" href="${SITE}${lang}/"><link rel="alternate" hreflang="ru" href="${SITE}ru/"><link rel="alternate" hreflang="en" href="${SITE}en/"><link rel="stylesheet" href="${BASE}style.css"></head><body>
-<h1>${lang === 'ru' ? 'Что говорят исследования — и чего они не говорят' : 'What research says — and what it does not say'}</h1>
+${masthead(BASE, lang, `<a href="${BASE}ru/">Русский</a><a href="${BASE}en/">English</a>`, true)}
+<main id="content"><div class="hero"><div><p>${lang === 'ru' ? 'Что говорят исследования — и чего они не говорят' : 'What research says — and what it does not say'}</p></div>
+<div class="counts"><a href="#topics"><strong>${home.topics}</strong>${lang === 'ru' ? 'Темы' : 'Topics'} ↓</a>
+<a href="${BASE}ru/istochniki/"><strong>${home.cards}</strong>${lang === 'ru' ? 'Источники' : 'Sources (RU)'} →</a></div></div>
 <p class="disclaimer">${lang === 'ru' ? 'Не заменяет врача. При угрозе жизни — 112.' : 'Not a substitute for a doctor. If life is in danger, call 112.'}</p>
-<nav class="langs"><a href="${BASE}ru/">Русский</a><a href="${BASE}en/">English</a></nav>
+<div class="list-head"><h2 id="topics">${lang === 'ru' ? 'Все темы' : 'All topics'}</h2>${lang === 'ru' ? '<a href="#start">С чего начать</a>' : ''}</div>
+${leadNote}<ul class="topics">${items}</ul><div class="intro">
 ${lead}
-${homeHtml(lang)}
-<ul>${items}</ul>
+${lang === 'en' ? '<aside>' : ''}${homeHtml(lang)}</aside></div>
+</main>
 <nav class="pages-nav"><h2>${lang === 'ru' ? 'Ещё о базе' : 'More about the base'}</h2><ul>
 <li><a href="${BASE}ru/istochniki/">${lang === 'ru' ? 'Все источники' : 'All sources'}</a>${lang === 'en' ? ' <span class="rt">(RU)</span>' : ''}</li>
 ${pages
@@ -1001,7 +985,7 @@ ${pages
   })
   .join('\n')}
 </ul></nav>
-<footer><p><a href="${BASE}${lang}/">${lang === 'ru' ? 'Все темы' : 'All topics'}</a> · <a href="${BASE}ru/kak-my-rabotaem/" lang="ru">Как мы работаем</a> · <a href="${BASE}">psybase</a> · <a href="https://github.com/TestSoulja/psybase" target="_blank" rel="noopener">${lang === 'ru' ? 'Исходники и техническая часть — GitHub' : 'Source code and technical details — GitHub'}</a></p></footer>
+${footer(BASE, lang)}
 </body></html>`;
   };
   for (const lang of ['ru', 'en']) mkdirSync(join(DIST, lang), { recursive: true });
@@ -1010,10 +994,10 @@ ${pages
   writeFileSync(join(DIST, 'en', 'index.html'), index('en'), 'utf8');
   writeFileSync(
     join(DIST, 'index.html'),
-    `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${BASE}ru/"><title>Пси-база</title><link rel="canonical" href="${SITE}ru/"><link rel="alternate" hreflang="ru" href="${SITE}ru/"><link rel="alternate" hreflang="en" href="${SITE}en/"><link rel="stylesheet" href="${BASE}style.css"></head><body><a href="${BASE}ru/">Пси-база</a></body></html>`,
+    `<!doctype html><html lang="ru"><head><meta charset="utf-8">${VIEWPORT}<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${BASE}ru/"><title>${BRAND}</title><link rel="canonical" href="${SITE}ru/"><link rel="alternate" hreflang="ru" href="${SITE}ru/"><link rel="alternate" hreflang="en" href="${SITE}en/"><link rel="stylesheet" href="${BASE}style.css"></head><body><h1><a href="${BASE}ru/">${BRAND}</a></h1></body></html>`,
     'utf8',
   );
-  writeFileSync(join(DIST, '404.html'), `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Страница не найдена — Пси-база</title><link rel="stylesheet" href="${BASE}style.css"></head><body><h1>404</h1><p>Страницы нет. <a href="${BASE}ru/">Все темы</a> · <a href="${BASE}en/">All topics</a></p></body></html>`, 'utf8');
+  writeFileSync(join(DIST, '404.html'), `<!doctype html><html lang="ru"><head><meta charset="utf-8">${VIEWPORT}<meta name="robots" content="noindex"><title>Страница не найдена — ${BRAND}</title><link rel="stylesheet" href="${BASE}style.css"></head><body><a class="mark" href="${BASE}ru/">${BRAND}</a><h1>404</h1><p>Страницы нет. <a href="${BASE}ru/">Все темы</a> · <a href="${BASE}en/">All topics</a></p></body></html>`, 'utf8');
   writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`, 'utf8');
   // в карту только настоящие страницы: маршруты-редиректы не индексируются
   const urls = [
@@ -1041,7 +1025,7 @@ ${pages
         const html = readFileSync(file, 'utf8');
         if (!html.includes(end)) throw new Error(`${file}: нет ${end} для ссылки поиска`);
         const result = html.replace(end, link + end);
-        writeFileSync(file, topicFiles.has(file) ? anchorTopic(result) : result);
+        writeFileSync(file, topicFiles.has(file) ? withContents(anchorTopic(result)) : result);
       }
       for (const file of filesUnder(join(DIST, 'ru'))) {
         if (file.endsWith('.html')) addSearch(file, '</nav>');

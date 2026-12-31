@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
 import { frontMatter } from './stats.mjs';
+import { withContents } from './brand.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const prefix = 'ru/poisk/', page = prefix + 'index.html';
@@ -143,6 +144,10 @@ function checkHtml(file, html, topic) {
   requireThat(html.slice(0,html.indexOf(end)).endsWith(insertion), `${file}: место ссылки поиска`);
   let original = html.replace(insertion+end,end);
   if (topic) {
+    const bare = original.replace(/<div class="layout"><aside class="toc">[^]*?<\/details><main>/, '<main>')
+      .replace('</main></div>', '</main>');
+    requireThat(withContents(bare) === original, `${file}: оглавление и id разделов`);
+    original = bare;
     let n = 0;
     original = original.replace(/<h([2-6])([^>]*)>/g, (tag,level,attrs) => {
       n++;

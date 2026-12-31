@@ -20,6 +20,8 @@ const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const INPUT_DIRS = ['topics', 'pages', 'sources', 'for-app', 'research'];
 const INPUT_FILES = [
   'tools/build.mjs',
+  'tools/brand.mjs',
+  'tools/style.css',
   'tools/export.mjs',
   'tools/search.mjs',
   'tools/search-client.js',

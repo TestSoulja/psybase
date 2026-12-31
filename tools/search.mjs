@@ -1,5 +1,6 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { BRAND, masthead, footer } from './brand.mjs';
 
 const read = path => readFileSync(path, 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
 const escape = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -50,13 +51,13 @@ function directory(base, dist, topic, rows) {
 function searchPage(base, groups) {
   return `<!doctype html><html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Поиск — Пси-база</title><link rel="stylesheet" href="${base}style.css">
+<title>Поиск — ${BRAND}</title><link rel="stylesheet" href="${base}style.css">
 <style>
-:root{--gap:.5rem;--space:1rem;--touch:44px;--accent:#154b70;--edge:#707070;--line:#ddd;--paper:#fff;--focus:#0068b4}
+:root{--gap:.5rem;--space:1rem;--touch:44px;--accent:var(--link);--edge:#707070}
 main{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}summary,button{cursor:pointer}
 summary{padding:var(--gap) 0;font-weight:600}details,article{border-bottom:1px solid var(--line)}
 input,button,summary,a{box-sizing:border-box;min-height:var(--touch)}
-a{display:inline-block;padding:var(--gap) 0;max-width:100%}
+main a{display:inline-block;padding:var(--gap) 0;max-width:100%}
 input,button{font:inherit;padding:var(--gap) var(--space);border:1px solid var(--edge);border-radius:var(--gap)}
 input{width:100%;margin:var(--gap) 0}button{background:var(--paper);color:var(--accent);margin:0 var(--gap) var(--gap) 0}
 #go{background:var(--accent);color:var(--paper)}button:hover{border-color:currentColor;text-decoration:underline}
@@ -64,8 +65,8 @@ input{width:100%;margin:var(--gap) 0}button{background:var(--paper);color:var(--
 article{padding:var(--space) 0}article p,article h3{margin:0}section>button{margin-top:var(--space)}
 #status:empty{display:none}#hint button{margin-top:var(--gap)}
 </style><script defer src="${base}ru/poisk/search.js"></script></head>
-<body><nav class="langs"><a href="${base}ru/">Все темы</a><a href="${base}ru/istochniki/">Все источники</a></nav>
-<main><h1>Поиск по Пси-базе</h1>
+<body>${masthead(base, 'ru', `<a href="${base}ru/">Все темы</a><a href="${base}ru/istochniki/">Все источники</a>`)}
+<main id="content"><h1>Поиск по ${BRAND}</h1>
 <p>Запрос обрабатывается в вашем браузере и не отправляется на сервер.</p>
 <div id="controls" role="search" hidden>
 <label for="query">Тема, слово, PMID или DOI</label>
@@ -76,7 +77,7 @@ article{padding:var(--space) 0}article p,article h3{margin:0}section>button{marg
 <p class="disclaimer">Поиск не заменяет врача. При угрозе жизни — 112.</p>
 <h2>Указатель разделов</h2><p>Раскройте тему или откройте <a href="${base}llms-full.txt">полный русский текст</a> для поиска средствами браузера.</p>
 ${groups.join('\n')}
-</main></body></html>
+</main>${footer(base, 'ru')}</body></html>
 `;
 }
 

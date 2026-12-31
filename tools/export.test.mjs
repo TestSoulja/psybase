@@ -98,7 +98,7 @@ test('export: переводы, обратные ссылки, отдельны�
 
 test('export: Markdown, шкала доказательности, адреса и атрибуция', () => {
   const files = renderExports(sample());
-  assert.match(files[index], /^# Пси-база\n\n> /);
+  assert.match(files[index], /^# PsyChecker\n\n> /);
   assert.ok(files[index].includes(`[A](${site}en/a/)`));
   assert.doesNotMatch(files[index], /en\/b\/|hidden/);
   assert.ok(files[full].includes(`| А | 12 % [исследование](${site}ru/istochniki/paper/) \`meta\` |`));
