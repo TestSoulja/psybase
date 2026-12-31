@@ -1,4 +1,4 @@
-# Пси-база
+# PsyChecker
 
 Срез: 2026-12-31. Русские тексты: TestSoulja, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Карточки источников](https://testsoulja.github.io/psybase/api/sources.json) — CC0. Ссылки и оформление адаптированы. База не заменяет врача.
 
