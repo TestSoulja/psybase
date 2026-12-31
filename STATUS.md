@@ -4,11 +4,10 @@
 Правило: **в конце каждой работы по исследованиям он обновляется**, иначе
 `node tools/status.mjs` падает.
 
-## PSY-BRAND-001 · 31.12.2026 · локально
+## PSY-BRAND-001 · 31.12.2026 · опубликовано
 
 PsyChecker, «Указатель»: 18 тем, 804 карточки, 829 входов в поиск.
-[Отчёт](research/2026-12-31/psy-brand-001.md). Ожидает проверки BG и решения владельца.
-Адрес, публикация и блок «Прод сейчас» без изменений.
+[Отчёт о локальной приёмке](research/2026-12-31/psy-brand-001.md). Реализация `841f728`, публикация `3b75369`. Адрес сохранён.
 
 ## PSY-SEARCH-001 · 31.12.2026
 
@@ -129,6 +128,23 @@ exit 1 с названием отсутствующей.
 `git ls-remote --heads origin gh-pages`: локальная `gh-pages` отстаёт.
 
 ## Прод сейчас
+
+31.12.2026, 19:22 МСК · <https://testsoulja.github.io/psybase/> · PSY-BRAND-001.
+Сборка `main` `841f7283d41af85ca0a22a9bba6dda9beee0b2cb`, `npm run check` — 84/84.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `3b75369a148cc3ed20be6e48a0250f67aaa76cb4`, родитель `4bbd531b67546dd53c2f580fc27a6e7be147b89a`, fast-forward. Архив родителя и прежний `dist/` сохранены, сверены 860 SHA-256 |
+| `scripts/deploy-pages.ps1` | Код 0. В ветке 861 файл с `.nojekyll`. Совпали по размеру и SHA-256 все 860 файлов `dist/` и живого сайта, 7 430 386 байт |
+| `/ru/`, `/en/` | HTTP 200, 6 160 и 5 347 байт. PsyChecker, счётчики 18 и 804 на обеих главных |
+| `/ru/istochniki/` | HTTP 200, 528 177 байт, `data-source-count="804"` |
+| `/ru/depressiya/` | HTTP 200, `bytes: 84567; aria-hidden: 10; chart-note: 1; funnel-bars: 2` |
+| `/ru/poisk/`, `search.js` | HTTP 200, 36 692 и 7 383 байта. Chromium: «депрессия» → 59 разделов, 40 карточек. Остальные 848 HTML без JS |
+| `search-index.json`, `search-cards.json` | HTTP 200, 540 394 и 481 936 байт. Оба индекса и JS совпадают с предыдущим выпуском |
+| `api/topics.json`, `api/sources.json` | HTTP 200, 38 198 и 722 590 байт, SHA-256 прежние |
+| `sitemap.xml`, `robots.txt` | HTTP 200, 95 344 и 81 байт, SHA-256 прежние. В sitemap 838 уникальных URL |
+
+### Предыдущая выкладка 31.12.2026, 13:07
 
 31.12.2026, 13:07 МСК · <https://testsoulja.github.io/psybase/> · PSY-SEARCH-001.
 Сборка `main` `c7f1143c3805b314c1eebd30c9de4f4b6884a254`, реализация `d450e89`, `npm run check` — 73/73.
