@@ -11,6 +11,7 @@ import { frontMatter, splitSections, topicStats, homeStats, LEVELS } from './sta
 import { classifyCitations, readResearchPmids } from './citations.mjs';
 import { buildFingerprint } from './build-fingerprint.mjs';
 import { buildChipLabels } from './chip-label.mjs';
+import { writeExports } from './export.mjs';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const BASE = '/psybase/'; // единственная константа адреса
 const SITE = 'https://testsoulja.github.io' + BASE;
@@ -1024,6 +1025,9 @@ ${pages
   // Лежит в корне и в git не попадает: dist/ остаётся ровно тем, что
   // публикуется, без служебного файла на сайте.
   if (!FIXTURE) {
+    const rawCards = new Map([...cards.keys()].map(id =>
+      [id, readFileSync(join(SOURCES, `${id}.md`), 'utf8')]));
+    writeExports(DIST, { site: SITE, topics, cards: rawCards, cardTopics });
     writeFileSync(join(ROOT, '.build.json'), JSON.stringify({ inputs }) + '\n', 'utf8');
   }
   const bytes = dirBytes(DIST);

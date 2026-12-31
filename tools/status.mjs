@@ -43,6 +43,8 @@ import { fileURLToPath } from 'node:url';
 import { frontMatter, topicStats } from './stats.mjs';
 import { classifyCitations, readResearchPmids } from './citations.mjs';
 import { buildFingerprint } from './build-fingerprint.mjs';
+import { validateExports } from './export.mjs';
+import { cardsWithNumbers } from './numguard.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const STATUS = join(ROOT, 'STATUS.md');
@@ -678,6 +680,15 @@ if (!distReady) {
 // адреса в sitemap и живые ссылки «цитируется в темах».
 const SITE = 'https://testsoulja.github.io/psybase/';
 if (distReady) {
+  const { problems: exportErrors, counts } = validateExports({ root: ROOT, dist: DIST, site: SITE });
+  problems.push(...exportErrors);
+  const numeric = cardsWithNumbers();
+  if (counts.numbers !== numeric.filled || counts.sources !== numeric.total) {
+    problems.push(`dist/api/sources.json — has_numbers: ${counts.numbers}/${counts.sources}, numguard: ${numeric.filled}/${numeric.total}`);
+  }
+  if (!exportErrors.length && counts.numbers === numeric.filled && counts.sources === numeric.total) {
+    console.log(`✔ экспорт: тем ${counts.topics}, переводов ${counts.translations}, карточек ${counts.sources}, с числами ${counts.numbers}, связей ${counts.links}, URL sitemap ${counts.urls}`);
+  }
   const SRC_INDEX = join(DIST, 'ru', 'istochniki', 'index.html');
   if (!existsSync(SRC_INDEX)) {
     problems.push('dist/ru/istochniki/index.html — нет индекса источников: пересобери: node tools/build.mjs');

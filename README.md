@@ -231,6 +231,22 @@ Issue в этом репозитории — про текст и источни
 разбирают, и отвечаем не сразу. Если плохо прямо сейчас — 112, а не Issue;
 в неэкстренном случае — служба психологической помощи в вашем регионе.
 
+## Для нейросетей и программ
+
+Откройте [готовый промпт на русском](https://testsoulja.github.io/psybase/ai-prompt.txt),
+скопируйте его в чат с доступом к интернету и допишите свой вопрос. Если весь
+текст не помещается в контекст, начните с оглавления и выберите нужные темы.
+
+- [Оглавление на русском и английском](https://testsoulja.github.io/psybase/llms.txt)
+- [Полный текст русских тем в Markdown](https://testsoulja.github.io/psybase/llms-full.txt)
+- [Темы, переводы и ссылки на источники в JSON](https://testsoulja.github.io/psybase/api/topics.json)
+- [Карточки источников и связанные темы в JSON](https://testsoulja.github.io/psybase/api/sources.json)
+
+Файлы появятся на сайте после публикации сборки.
+[Репозиторий](https://github.com/TestSoulja/psybase) ·
+[Опубликованные файлы](https://github.com/TestSoulja/psybase/tree/gh-pages) ·
+[Лицензии](https://github.com/TestSoulja/psybase/blob/main/LICENSES/README.md)
+
 ## Лицензии и как ссылаться
 
 Текст — **CC BY 4.0**, карточки источников — **CC0**, код — **MIT**.
