@@ -1,0 +1,46 @@
+# Пси-база
+
+> Исследования психических расстройств и лечения. Русский текст основной, переводы есть не у всех тем. База не заменяет врача.
+
+## Темы на русском
+
+- [Алкоголь](https://testsoulja.github.io/psybase/ru/alkogol/)
+- [Антидепрессанты](https://testsoulja.github.io/psybase/ru/antidepressanty/)
+- [Антипсихотики](https://testsoulja.github.io/psybase/ru/antipsihotiki/)
+- [Антипсихотики при беременности и грудном вскармливании](https://testsoulja.github.io/psybase/ru/antipsihotiki-beremennost-i-laktaciya/)
+- [Антипсихотики при деменции и делирии](https://testsoulja.github.io/psybase/ru/antipsihotiki-demenciya-i-deliriy/)
+- [Биполярное расстройство](https://testsoulja.github.io/psybase/ru/bipolar/)
+- [Депрессия](https://testsoulja.github.io/psybase/ru/depressiya/)
+- [Депрессия и ПРЛ](https://testsoulja.github.io/psybase/ru/depressiya-i-prl/)
+- [Гипомания и мания](https://testsoulja.github.io/psybase/ru/gipomaniya/)
+- [Каннабис и другие вещества](https://testsoulja.github.io/psybase/ru/kannabis/)
+- [Клозапин](https://testsoulja.github.io/psybase/ru/klozapin/)
+- [Паническое расстройство и агорафобия](https://testsoulja.github.io/psybase/ru/panika-i-agorafobiya/)
+- [Поведенческая активация](https://testsoulja.github.io/psybase/ru/povedencheskaya-aktivaciya/)
+- [Пограничное расстройство личности (ПРЛ)](https://testsoulja.github.io/psybase/ru/prl/)
+- [Расстройства личности](https://testsoulja.github.io/psybase/ru/rasstroystva-lichnosti/)
+- [Различение: ПРЛ, БАР, депрессия](https://testsoulja.github.io/psybase/ru/razlichenie/)
+- [Расстройства пищевого поведения](https://testsoulja.github.io/psybase/ru/rpp/)
+- [Шизофрения и психозы](https://testsoulja.github.io/psybase/ru/shizofreniya-i-psihozy/)
+
+## Topics in English
+
+- [Antidepressants](https://testsoulja.github.io/psybase/en/antidepressanty/)
+- [Antipsychotics](https://testsoulja.github.io/psybase/en/antipsihotiki/)
+- [Antipsychotics in pregnancy and breastfeeding](https://testsoulja.github.io/psybase/en/antipsihotiki-beremennost-i-laktaciya/)
+- [Antipsychotics in dementia and delirium](https://testsoulja.github.io/psybase/en/antipsihotiki-demenciya-i-deliriy/)
+- [Depression](https://testsoulja.github.io/psybase/en/depressiya/)
+- [Clozapine](https://testsoulja.github.io/psybase/en/klozapin/)
+- [Behavioural activation](https://testsoulja.github.io/psybase/en/povedencheskaya-aktivaciya/)
+- [Personality disorders](https://testsoulja.github.io/psybase/en/rasstroystva-lichnosti/)
+- [Eating disorders](https://testsoulja.github.io/psybase/en/rpp/)
+- [Schizophrenia and psychosis](https://testsoulja.github.io/psybase/en/shizofreniya-i-psihozy/)
+
+## Данные и инструкции
+
+- [Полный текст на русском](https://testsoulja.github.io/psybase/llms-full.txt)
+- [Темы](https://testsoulja.github.io/psybase/api/topics.json)
+- [Источники](https://testsoulja.github.io/psybase/api/sources.json)
+- [Промпт](https://testsoulja.github.io/psybase/ai-prompt.txt)
+- [Карта сайта](https://testsoulja.github.io/psybase/sitemap.xml)
+- [Лицензии: текст CC BY 4.0, карточки CC0, код MIT](https://github.com/TestSoulja/psybase/blob/main/LICENSES/README.md)
