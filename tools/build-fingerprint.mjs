@@ -21,6 +21,9 @@ const INPUT_DIRS = ['topics', 'pages', 'sources', 'for-app', 'research'];
 const INPUT_FILES = [
   'tools/build.mjs',
   'tools/export.mjs',
+  'tools/search.mjs',
+  'tools/search-client.js',
+  'tools/search-aliases.json',
   'tools/numguard.mjs',
   'tools/markdown-units.mjs',
   'tools/build-fingerprint.mjs',

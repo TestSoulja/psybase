@@ -44,6 +44,7 @@ import { frontMatter, topicStats } from './stats.mjs';
 import { classifyCitations, readResearchPmids } from './citations.mjs';
 import { buildFingerprint } from './build-fingerprint.mjs';
 import { validateExports } from './export.mjs';
+import { checkSearch } from './search-check.mjs';
 import { cardsWithNumbers } from './numguard.mjs';
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -681,6 +682,8 @@ if (!distReady) {
 const SITE = 'https://testsoulja.github.io/psybase/';
 if (distReady) {
   const { problems: exportErrors, counts } = validateExports({ root: ROOT, dist: DIST, site: SITE });
+  try { console.log('✔ ' + checkSearch(DIST)); }
+  catch (e) { problems.push(`Поиск: ${e.message}`); }
   problems.push(...exportErrors);
   const numeric = cardsWithNumbers();
   if (counts.numbers !== numeric.filled || counts.sources !== numeric.total) {
@@ -758,7 +761,9 @@ if (distReady) {
           );
         }
       }
-      for (const m of text.matchAll(/href="\/psybase\/ru\/([a-z0-9-]+)\/"/g)) {
+      // Навигация поиска проверяется отдельно; poisk внутри карточки по-прежнему ошибка.
+      const cardText = text.replace(' · <a href="/psybase/ru/poisk/">Поиск</a></nav>', '</nav>');
+      for (const m of cardText.matchAll(/href="\/psybase\/ru\/([a-z0-9-]+)\/"/g)) {
         if (m[1] === 'istochniki') continue;
         if (!topics.includes(m[1]) && !pageDirs.includes(m[1])) deadLinks.push(`${c} → ${m[1]}`);
       }
@@ -840,7 +845,7 @@ if (distReady) {
     const p = join(DIST, 'ru', t.dir, 'index.html');
     if (!existsSync(p)) continue;
     const html = readFileSync(p, 'utf8');
-    const section = html.match(/<h2>Источники<\/h2>([\s\S]*?)<\/section>/);
+    const section = html.match(/<h2 id="s-\d+">Источники<\/h2>([\s\S]*?)<\/section>/);
     if (!section) {
       problems.push(`dist/ru/${t.dir}/ — нет раздела «Источники», сверять список не с чем`);
       continue;

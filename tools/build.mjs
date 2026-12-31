@@ -12,11 +12,16 @@ import { classifyCitations, readResearchPmids } from './citations.mjs';
 import { buildFingerprint } from './build-fingerprint.mjs';
 import { buildChipLabels } from './chip-label.mjs';
 import { writeExports } from './export.mjs';
+import { mkdtempSync } from 'node:fs';
+import { anchorTopic, writeSearch } from './search.mjs';
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const BASE = '/psybase/'; // единственная константа адреса
 const SITE = 'https://testsoulja.github.io' + BASE;
 const FIXTURE = process.argv.includes('--fixture');
-const DIST = FIXTURE ? join(tmpdir(), 'psybase-fixture-' + process.pid) : join(ROOT, 'dist');
+const CONTROL = process.argv.includes('--search-control');
+const TEST = CONTROL || process.argv.includes('--search-test');
+const DIST = TEST ? mkdtempSync(join(tmpdir(), 'psy-search-'))
+  : FIXTURE ? join(tmpdir(), 'psybase-fixture-' + process.pid) : join(ROOT, 'dist');
 const TOPICS = join(ROOT, 'topics');
 const PAGES = join(ROOT, 'pages');
 const SOURCES = join(ROOT, 'sources');
@@ -741,7 +746,7 @@ function routePage({ slug, title, updated }) {
 }
 function build() {
   const inputs = buildFingerprint(ROOT);
-  rmSync(DIST, { recursive: true, force: true });
+  if (!TEST) rmSync(DIST, { recursive: true, force: true });
   mkdirSync(DIST, { recursive: true });
   const cards = loadCards();
   chipLabels = buildChipLabels(cards.keys());
@@ -1028,7 +1033,24 @@ ${pages
     const rawCards = new Map([...cards.keys()].map(id =>
       [id, readFileSync(join(SOURCES, `${id}.md`), 'utf8')]));
     writeExports(DIST, { site: SITE, topics, cards: rawCards, cardTopics });
-    writeFileSync(join(ROOT, '.build.json'), JSON.stringify({ inputs }) + '\n', 'utf8');
+    if (!CONTROL) {
+      // Последний проход по готовому HTML: не меняем Markdown и данные экспорта.
+      const link = ` · <a href="${BASE}ru/poisk/">Поиск</a>`;
+      const topicFiles = new Set(topics.map(t => join(DIST, 'ru', t.slug, 'index.html')));
+      function addSearch(file, end) {
+        const html = readFileSync(file, 'utf8');
+        if (!html.includes(end)) throw new Error(`${file}: нет ${end} для ссылки поиска`);
+        const result = html.replace(end, link + end);
+        writeFileSync(file, topicFiles.has(file) ? anchorTopic(result) : result);
+      }
+      for (const file of filesUnder(join(DIST, 'ru'))) {
+        if (file.endsWith('.html')) addSearch(file, '</nav>');
+      }
+      addSearch(join(DIST, 'index.html'), '</body>');
+      addSearch(join(DIST, '404.html'), '</p>');
+      writeSearch(DIST, BASE, topics);
+    }
+    if (!TEST) writeFileSync(join(ROOT, '.build.json'), JSON.stringify({ inputs }) + '\n', 'utf8');
   }
   const bytes = dirBytes(DIST);
   for (const f of filesUnder(DIST)) {
@@ -1087,7 +1109,9 @@ function dirBytes(dir) {
 }
 try {
   build();
+  if (TEST) console.log(`SEARCH_TEST_DIR=${DIST}`);
 } catch (err) {
+  if (TEST) rmSync(DIST, { recursive: true, force: true });
   console.error(`✖ сборка остановлена: ${err.message}`);
   process.exit(1);
 }
