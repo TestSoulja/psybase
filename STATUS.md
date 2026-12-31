@@ -6,7 +6,7 @@
 
 ## PSY-ADD-004-Б · 31.12.2026
 
-Закоммичено, публикации не было: 18 тем, 804 карточки. 50 материалов, 49 новых карточек, №59 повторно использует Lin. №109 — Quinn; исправление Wang учтено также в `topics/bipolar/ru.md` (191 источник). Сверены 50 PMID в Europe PMC, полные тексты PMC11947217, PMC4576518, исправление 42133192 и определения ВОЗ. [Реестр, строки и исключения](research/2026-12-31/psy-add-004-b.md).
+Опубликовано: 18 тем, 804 карточки. 50 материалов, 49 новых карточек, №59 повторно использует Lin. №109 — Quinn; исправление Wang учтено также в `topics/bipolar/ru.md` (191 источник). Сверены 50 PMID в Europe PMC, полные тексты PMC11947217, PMC4576518, исправление 42133192 и определения ВОЗ. [Реестр, строки и исключения](research/2026-12-31/psy-add-004-b.md).
 
 редактор: PSY-ADD-004-Б, вердикт принято (EDIT-1–9 закрыты, 0 замечаний), коммит `7cb620f`.
 
@@ -112,6 +112,23 @@ exit 1 с названием отсутствующей.
 `git ls-remote --heads origin gh-pages`: локальная `gh-pages` отстаёт.
 
 ## Прод сейчас
+
+31.12.2026, 03:21 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-004-Б.
+Сборка `main` `36b5c9763a160890680ed11e8caf241cfea4248a`, пакет `7cb620f`, `npm run check` — 44/44.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `a3dc5ec2bdbbb6abce827b2cfa814964a7be22ad`, родитель `2b3eb3a83c88f8f0ae780ec5e31b89d6b150e803`, fast-forward |
+| `scripts/deploy-pages.ps1` | Код 0. В ветке 852 файла с `.nojekyll`. Все 851 файл `dist/` совпали с живым сайтом по размеру и SHA-256, 4 449 463 байта |
+| `sitemap.xml` | HTTP 200, 95 344 байта, 838 уникальных URL, включая 804 карточки и 8 новых страниц тем |
+| `/`, `/ru/`, `/en/` | HTTP 200, 539, 5 419 и 4 767 байт. «Тем: 18 · карточек источников: 804». На обеих языковых главных есть ссылки на четыре новые темы и GitHub в подвале |
+| `antipsihotiki`, `rasstroystva-lichnosti`, `antipsihotiki-beremennost-i-laktaciya`, `antipsihotiki-demenciya-i-deliriy` | RU и EN: все 8 страниц HTTP 200, подвал GitHub сохранён |
+| `/ru/istochniki/` | HTTP 200, 527 595 байт, `data-source-count="804"` |
+| Карточки `/ru/istochniki/` | `quinn-2026-prenatal-antipsychotics`, `roche-2025-dementia-discontinuation`, `kishimoto-2021-long-acting-antipsychotics`, `wang-2025-comparative-safety-antipsychotic` — HTTP 200 |
+| `/ru/bipolar/` | HTTP 200, 256 257 байт |
+| `/ru/depressiya/` | HTTP 200, `bytes: 82869; aria-hidden: 10; chart-note: 1; funnel-bars: 2` |
+
+### Предыдущая выкладка 30.12.2026, 22:11
 
 30.12.2026, 22:11 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-004-A.
 Сборка `main` `70d5a36c6fe677f151b924bd7caceefb8f78e852`, `npm run check` — 44/44.
