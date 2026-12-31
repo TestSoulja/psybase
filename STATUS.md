@@ -6,7 +6,7 @@
 
 ## PSY-EXPORT-001 · 31.12.2026
 
-Реализован локально: 5 артефактов в `dist/` (`llms.txt`, `llms-full.txt`, `api/topics.json`, `api/sources.json`, `ai-prompt.txt`), 51/51 тестов, коммит `993075f`, публикации не было.
+Опубликовано: 5 артефактов в `dist/` (`llms.txt`, `llms-full.txt`, `api/topics.json`, `api/sources.json`, `ai-prompt.txt`), 51/51 тестов, коммит `993075f`. [Оглавление](https://testsoulja.github.io/psybase/llms.txt) · [Промпт](https://testsoulja.github.io/psybase/ai-prompt.txt).
 
 ## PSY-ADD-004-Б · 31.12.2026
 
@@ -116,6 +116,23 @@ exit 1 с названием отсутствующей.
 `git ls-remote --heads origin gh-pages`: локальная `gh-pages` отстаёт.
 
 ## Прод сейчас
+
+31.12.2026, 03:46 МСК · <https://testsoulja.github.io/psybase/> · PSY-EXPORT-001.
+Сборка `main` `b5976e0cd3101eabd3604bc7d368c40cbaad6029`, реализация `993075f`, `npm run check` — 51/51.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `2521f082696e29d7abdeddec26bc025fe0a0d642`, родитель `a3dc5ec2bdbbb6abce827b2cfa814964a7be22ad`, fast-forward. Добавлены только 5 файлов экспорта, 851 прежний файл без изменений |
+| `scripts/deploy-pages.ps1` | Код 0. В ветке 857 файлов с `.nojekyll`. Совпали по размеру и SHA-256 все 856 файлов `dist/` и живого сайта, 6 033 099 байт |
+| `llms.txt`, `llms-full.txt`, `ai-prompt.txt` | HTTP 200, `text/plain; charset=utf-8`, соответственно 3 718, 816 928 и 2 202 байта |
+| `api/topics.json` | HTTP 200, `application/json; charset=utf-8`, 38 198 байт. Срез 2026-12-31: 18 тем, 10 переводов, 827 связей |
+| `api/sources.json` | HTTP 200, `application/json; charset=utf-8`, 722 590 байт. Срез 2026-12-31: 804 карточки, 512 с числами |
+| `sitemap.xml`, `robots.txt` | HTTP 200, 95 344 и 81 байт. В sitemap 838 уникальных URL |
+| `/ru/`, `/en/` | HTTP 200, 5 419 и 4 767 байт, GitHub в подвале сохранён |
+| `/ru/istochniki/` | HTTP 200, 527 595 байт, `data-source-count="804"` |
+| `/ru/depressiya/` | HTTP 200, `bytes: 82869; aria-hidden: 10; chart-note: 1; funnel-bars: 2` |
+
+### Предыдущая выкладка 31.12.2026, 03:21
 
 31.12.2026, 03:21 МСК · <https://testsoulja.github.io/psybase/> · PSY-ADD-004-Б.
 Сборка `main` `36b5c9763a160890680ed11e8caf241cfea4248a`, пакет `7cb620f`, `npm run check` — 44/44.
