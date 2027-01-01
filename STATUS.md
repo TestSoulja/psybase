@@ -4,6 +4,12 @@
 Правило: **в конце каждой работы по исследованиям он обновляется**, иначе
 `node tools/status.mjs` падает.
 
+## PSY-FULLTEXT-002 · 01.01.2027 · опубликовано
+
+[Алкоголь](https://testsoulja.github.io/psybase/ru/alkogol/): 160 источников, уточнены 6 блоков и 5 карточек. Во всей базе `full` 32 → 37, `abstract` 728 → 723.
+[План](research/2027-01-01/psy-fulltext-001-plan.md) · [Замер](research/2027-01-01/psy-fulltext-001-access.csv) · [Протокол](research/2027-01-01/psy-fulltext-001-pilot.md).
+Редактор: тема `alkogol`, вердикт «принято», EDIT-1…5 закрыты, коммит `0dd03a8`. Следующая партия — по решению владельца.
+
 ## PSY-AIPROMPT-001 · 01.01.2027 · опубликовано
 
 [Готовый запрос](https://testsoulja.github.io/psybase/ai-prompt.txt) предписывает отвечать только по материалам PsyChecker и сообщать о нехватке данных.
@@ -138,6 +144,20 @@ exit 1 с названием отсутствующей.
 `git ls-remote --heads origin gh-pages`: локальная `gh-pages` отстаёт.
 
 ## Прод сейчас
+
+01.01.2027, 16:31 МСК · <https://testsoulja.github.io/psybase/> · PSY-FULLTEXT-002.
+Сборка `main` `0dd03a8efeea86280e1d279d662c6668f9910fb8`, `npm run check` — 87/87.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `e579e009ed99f7b9de55f84450c82936c8adb997`, родитель `d3fd7c9169cdb3277539407783a1ae936adf83be`, fast-forward. Для отката сохранены локальная ветка `rollback/psy-fulltext-002` и архив родителя, сверенный по 860 SHA-256 |
+| `scripts/deploy-pages.ps1` | Код 0. По размеру и SHA-256 совпали 860/860 файлов `dist/` и живого сайта, 7 452 539 байт. У 847 файлов SHA-256 прежние |
+| `/ru/alkogol/` | HTTP 200, 244 003 байта. Проверены 22 из 199, 19 из 43, оговорка о покупке и приёме, 540 и 539 ответов, PACS |
+| Карточки | Все пять HTTP 200, `data-read="full"`, «Что мы взяли» текстом, совпадает с API и поиском |
+| Поиск и API | 255 разделов, 6 подсказок, 18 тем и 804 карточки. Изменились только 5 разделов «Алкоголя», запись темы и 5 карточек |
+| `/ru/depressiya/` | HTTP 200, `bytes: 84567; aria-hidden: 10; chart-note: 1; funnel-bars: 2` |
+
+### Предыдущая выкладка 01.01.2027, 08:26
 
 01.01.2027, 08:26 МСК · <https://testsoulja.github.io/psybase/> · PSY-AIPROMPT-001.
 Сборка `main` `ed5ea9e44eef3195b20115c80b05b5af11e4986b`, `npm run check` — 87/87.
