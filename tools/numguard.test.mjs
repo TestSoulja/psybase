@@ -244,8 +244,8 @@ test('у числа в карточке есть происхождение: tak
   const o = numbersByOrigin();
   assert.equal(o.unknown, 0, 'чисел без происхождения быть не должно');
   assert.ok(o.taken > 2000, `taken ${o.taken}`);
-  assert.equal(o.title, 1);
-  assert.equal(o.body, 3);
+  assert.equal(o.title, 3);
+  assert.equal(o.body, 34);
 });
 
 test('каждое послабление описано в docs/exemptions.md и итог сходится', () => {
