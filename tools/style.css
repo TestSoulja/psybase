@@ -61,6 +61,13 @@ footer{padding:24px 0;border-top:1px solid var(--line);margin-top:40px}
 .counts a:last-child{background:#cef4e3;color:#0c4434}.counts a:hover{text-decoration:underline}
 .counts strong{display:block;font-size:clamp(38px,4vw,62px);letter-spacing:-.05em;line-height:1.2;margin-bottom:16px}
 .disclaimer{background:#fff5e6}
+.entries{display:grid;grid-template-columns:1fr 2fr;gap:12px;margin-top:20px}
+.entries a{display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:14px 44px 14px 18px;position:relative;border-radius:var(--r);font-weight:700;line-height:1.35;text-decoration:none;background:var(--paper)}
+.entries a:first-child{color:var(--bg);background:var(--link)}
+.entries a:after{content:"→";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:22px}
+.entries small{font-size:15px;font-weight:400;color:var(--dim);margin-top:4px}
+.entries a:hover,.entries a:focus-visible{text-decoration:underline}
+@media(max-width:930px){.entries{grid-template-columns:1fr;gap:10px;margin-top:16px}.entries a{padding:12px 38px 12px 14px}.entries a:after{right:12px}}
 .topics{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .topics a{background:var(--paper);border:0;padding:14px 16px;height:100%;font-weight:600;border-radius:var(--r);font-size:17px}
 .topics a:hover{background:var(--chip)}.intro{border-top:1px solid var(--line);padding-top:32px}

@@ -38,6 +38,30 @@ test('PsyChecker: ссылки-счётчики соответствуют API �
   assert.ok(catalog.includes('class="scroll" tabindex="0" role="region" aria-label="Все источники"'));
 });
 
+test('Главные: два входа после предупреждения, до тем, без скриптов', () => {
+  for (const lang of ['ru', 'en']) {
+    const page = read(`${lang}/index.html`);
+    const block = page.match(/<p class="disclaimer">[^<]+<\/p>\s*<div class="entries">([^]*?)<\/div>\s*<div class="list-head">/);
+    assert.ok(block, lang);
+    assert.deepEqual([...block[1].matchAll(/<a href="([^"]+)">([^<]+)/g)].map(m => m.slice(1)), [
+      ['/psybase/ru/poisk/', lang === 'ru' ? 'Поиск по темам и источникам' : 'Search (RU)'],
+      ['/psybase/ai-prompt.txt', lang === 'ru' ? 'Спросить у ИИ' : 'Ask AI'],
+    ]);
+    assert.match(block[1], lang === 'ru' ? /Готовый запрос для ChatGPT, DeepSeek или Алисы: скопируйте и добавьте свой вопрос/ : /Russian prompt/);
+    assert.doesNotMatch(page, /<script\b/i);
+  }
+  assert.match(read('ai-prompt.txt'), /^Ответь на мой вопрос по PsyChecker/);
+  assert.ok(read('ru/poisk/index.html').includes('id="query"'));
+});
+
+test('Главные: вход не вытесняет поиск из шапки русских тем', () => {
+  for (const {slug} of JSON.parse(read('api/topics.json')).topics) {
+    const html = read(`ru/${slug}/index.html`);
+    assert.match(html, /<nav class="langs">[^\n]*<a href="\/psybase\/ru\/poisk\/">Поиск<\/a><\/nav>/, slug);
+    assert.ok(!html.includes('class="entries"'), slug);
+  }
+});
+
 test('PsyChecker: имя в оглавлении, полном тексте и атрибуции', () => {
   for (const file of ['llms.txt','llms-full.txt']) assert.match(read(file), /^# PsyChecker\n/);
   assert.match(read('ai-prompt.txt'), /по PsyChecker\.[^]*PsyChecker, TestSoulja/);

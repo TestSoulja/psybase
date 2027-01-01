@@ -138,7 +138,9 @@ function checkHtml(file, html, topic) {
   requireThat(new Set(ids).size === ids.length, `${file}: повтор id`);
   const ru = file !== page && !file.startsWith('en/');
   const count = (html.match(/href\s*=\s*["']\/psybase\/ru\/poisk\/["']/gi)||[]).length;
-  requireThat(count === Number(ru), `${file}: число ссылок поиска`);
+  const home = file === 'ru/index.html' || file === 'en/index.html';
+  requireThat(count === Number(ru) + Number(home), `${file}: число ссылок поиска`);
+  if (home) requireThat(html.includes(`<div class="entries">\n<a href="${url}">`), `${file}: вход над темами`);
   if (!ru) return html;
   const end = file === 'index.html' ? '</body>' : file === '404.html' ? '</p>' : '</nav>';
   requireThat(html.slice(0,html.indexOf(end)).endsWith(insertion), `${file}: место ссылки поиска`);
@@ -186,7 +188,7 @@ export function checkSearch(dist, baseline) {
     const set = new Set(names);
     for (const file of Object.keys(baseline)) requireThat(set.has(file) && !file.startsWith(prefix), `${file}: состав сборки`);
   }
-  return `поиск: разделов ${sections}, карточек ${cards}, входов ${ru}, HTML без JS ${htmlCount-1}, с JS 1` +
+  return `поиск: разделов ${sections}, карточек ${cards}, входов ${ru+2} (над темами 2), HTML без JS ${htmlCount-1}, с JS 1` +
     (baseline ? `; эквивалентны ${ru}, побайтно ${unchanged}, файлов ${names.length}` : '');
 }
 

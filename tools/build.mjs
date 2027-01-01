@@ -971,6 +971,12 @@ ${masthead(BASE, lang, `<a href="${BASE}ru/">Русский</a><a href="${BASE}e
 <div class="counts"><a href="#topics"><strong>${home.topics}</strong>${lang === 'ru' ? 'Темы' : 'Topics'} ↓</a>
 <a href="${BASE}ru/istochniki/"><strong>${home.cards}</strong>${lang === 'ru' ? 'Источники' : 'Sources (RU)'} →</a></div></div>
 <p class="disclaimer">${lang === 'ru' ? 'Не заменяет врача. При угрозе жизни — 112.' : 'Not a substitute for a doctor. If life is in danger, call 112.'}</p>
+<div class="entries">
+<a href="${BASE}ru/poisk/">${lang === 'ru' ? 'Поиск по темам и источникам' : 'Search (RU)'}</a>
+<a href="${BASE}ai-prompt.txt">${lang === 'ru' ? 'Спросить у ИИ' : 'Ask AI'}<small>${lang === 'ru'
+  ? 'Готовый запрос для ChatGPT, DeepSeek или Алисы: скопируйте и добавьте свой вопрос'
+  : 'Copy the Russian prompt into ChatGPT, DeepSeek or Alice and add your question.'}</small></a>
+</div>
 <div class="list-head"><h2 id="topics">${lang === 'ru' ? 'Все темы' : 'All topics'}</h2>${lang === 'ru' ? '<a href="#start">С чего начать</a>' : ''}</div>
 ${leadNote}<ul class="topics">${items}</ul><div class="intro">
 ${lead}
