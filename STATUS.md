@@ -4,6 +4,11 @@
 Правило: **в конце каждой работы по исследованиям он обновляется**, иначе
 `node tools/status.mjs` падает.
 
+## PSY-AIPROMPT-001 · 01.01.2027 · опубликовано
+
+[Готовый запрос](https://testsoulja.github.io/psybase/ai-prompt.txt) предписывает отвечать только по материалам PsyChecker и сообщать о нехватке данных.
+[Локальная приёмка](research/2027-01-01/psy-aiprompt-001.md). Реализация `ed5ea9e`, публикация `d3fd7c9`.
+
 ## PSY-ENTRY-001 · 01.01.2027 · опубликовано
 
 На главных RU и EN после предупреждения добавлены ссылки на поиск и готовый запрос к ИИ.
@@ -133,6 +138,18 @@ exit 1 с названием отсутствующей.
 `git ls-remote --heads origin gh-pages`: локальная `gh-pages` отстаёт.
 
 ## Прод сейчас
+
+01.01.2027, 08:26 МСК · <https://testsoulja.github.io/psybase/> · PSY-AIPROMPT-001.
+Сборка `main` `ed5ea9e44eef3195b20115c80b05b5af11e4986b`, `npm run check` — 87/87.
+
+| Что | Значение |
+|---|---|
+| `gh-pages` | `d3fd7c9169cdb3277539407783a1ae936adf83be`, родитель `6d5529f63c770a3541aff7496a193dd7cdef3440`, fast-forward. Архив родителя для отката сверен по 860 SHA-256 |
+| `scripts/deploy-pages.ps1` | Код 0. По размеру и SHA-256 совпали все 860 файлов `dist/` и живого сайта, 7 432 514 байт. У 859 файлов SHA-256 прежние |
+| `/ai-prompt.txt` | HTTP 200, `text/plain; charset=utf-8`, 2 999 байт. Проверены четыре обязательные фразы, отсутствие старого вступления и окончание «Мой вопрос:». SHA-256 `9433826255553f1fa5b8e9c18e15374005535eaae83f351024c1258a9c1a52ab` |
+| `/ru/depressiya/` | HTTP 200, `bytes: 84567; aria-hidden: 10; chart-note: 1; funnel-bars: 2` |
+
+### Предыдущая выкладка 01.01.2027, 07:50
 
 01.01.2027, 07:50 МСК · <https://testsoulja.github.io/psybase/> · PSY-ENTRY-001.
 Сборка `main` `7f736311ced7385a144836799d6f4c8b157df6db`, `npm run check` — 86/86.
