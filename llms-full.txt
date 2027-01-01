@@ -1,12 +1,12 @@
 # PsyChecker
 
-Срез: 2026-12-31. Русские тексты: TestSoulja, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Карточки источников](https://testsoulja.github.io/psybase/api/sources.json) — CC0. Ссылки и оформление адаптированы. База не заменяет врача.
+Срез: 2027-01-01. Русские тексты: TestSoulja, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Карточки источников](https://testsoulja.github.io/psybase/api/sources.json) — CC0. Ссылки и оформление адаптированы. База не заменяет врача.
 
 ---
 
 ## Алкоголь
 
-[Страница темы](https://testsoulja.github.io/psybase/ru/alkogol/) · Обновлено: 2026-12-30
+[Страница темы](https://testsoulja.github.io/psybase/ru/alkogol/) · Обновлено: 2027-01-01
 
 ### Что это
 
@@ -409,7 +409,7 @@ MR (менделевская рандомизация) — оценка прич
 | Фоновая фраза обзора: отмену переживает примерно половина, у 20 % тяжёлая | **без ссылки** — не измерение этой работы; частота делирия выросла с 2 671,8 до 3 405,6 на миллион госпитализаций (2010–2019) | [`laswi-2022-trends-alcohol-withdrawal-delirium-last`](https://testsoulja.github.io/psybase/ru/istochniki/laswi-2022-trends-alcohol-withdrawal-delirium-last/) `cohort` |
 | 98 мужчин с отменой | лёгкая **59 %**, средняя **34 %**, тяжёлая **7 %**; судороги 14 %, ОРИТ 4 % | [`salehi-2026-clinical-characteristics-outcomes-adult`](https://testsoulja.github.io/psybase/ru/istochniki/salehi-2026-clinical-characteristics-outcomes-adult/) `cohort` |
 | 49 125 госпитализаций с отменой (2018–2022) | умерли **менее 1 %**, в ОРИТ 11 %, на ИВЛ (искусственной вентиляции лёгких) 2 % | [`desai-2024-attributes-outcomes-hospitalized-patients`](https://testsoulja.github.io/psybase/ru/istochniki/desai-2024-attributes-outcomes-hospitalized-patients/) `cohort` |
-| 199 человек после судорог отмены | рецидив **11 %**, медиана 470,5 дня; смертность **2,9 % в год** — в 13 раз выше населения | [`sansone-2024-long-term-outcome-alcohol-withdrawal`](https://testsoulja.github.io/psybase/ru/istochniki/sansone-2024-long-term-outcome-alcohol-withdrawal/) `cohort` |
+| 199 пациентов с судорогами отмены, которым назначили электроэнцефалографию в Женеве | Судороги повторились у **22 из 199 (11 %)**. У этих 22 медиана времени от исходного приступа до первого повтора — 470,5 дня. Смертность во всей группе — **2,9 % в год**, примерно в 13 раз выше, чем у жителей кантона Женева в возрасте 40–64 лет | [`sansone-2024-long-term-outcome-alcohol-withdrawal`](https://testsoulja.github.io/psybase/ru/istochniki/sansone-2024-long-term-outcome-alcohol-withdrawal/) `cohort` |
 | 36 287 человек, Норвегия, 2009–2015 | годовая смертность: делирий **8,0 %**, отмена **5,0 %**, зависимость **3,6 %**; SMR 9,8 / 7,8 / 7,0; от внешних причин 26,9 (21,7–33,4) | [`bramness-2023-mortality-alcohol-related-morbidity-patients`](https://testsoulja.github.io/psybase/ru/istochniki/bramness-2023-mortality-alcohol-related-morbidity-patients/) `cohort` |
 
 ```text
@@ -677,8 +677,12 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   рандомизированы, 58 получили; ремиссия депрессии больше 80 % **во всех
   группах**, различий по депрессии и алкоголю нет, антидепрессивный эффект
   кетамина держался дольше [`yoon-2025-antidepressant-efficacy-ketamine-plus-naltrexone`](https://testsoulja.github.io/psybase/ru/istochniki/yoon-2025-antidepressant-efficacy-ketamine-plus-naltrexone/) `rct`.
-- REGASSA, 540 из 945: после лечения депрессии распределение AUDIT **не
-  изменилось**; связи между изменением AUDIT и изменением MADRS нет
+- В исследовании REGASSA случайно распределяли по способам лечения депрессии.
+  Через 12 месяцев на вопросы об употреблении алкоголя (AUDIT) ответили 540 из 945 участников,
+  оба раза — 539. В этой выборке не нашли статистически значимого изменения общего балла
+  или различий в его динамике между видами лечения. У людей с исходно рискованным
+  употреблением средний балл снизился, но остался в зоне риска. Связи изменений балла
+  с изменениями тяжести депрессии по шкале Монтгомери–Асберг (MADRS) не выявили
   [`strid-2019-changes-alcohol-consumption-treatment`](https://testsoulja.github.io/psybase/ru/istochniki/strid-2019-changes-alcohol-consumption-treatment/) `rct`.
 - Кетамин при униполярной и биполярной депрессии: группа × время не значима
   (F = 1,1; p = 0,36), тренд в пользу большего улучшения у лиц с AUD; по депрессии F = 3,06, p = 0,03 [`jones-2024-double-blind-placebo-pilot-acute`](https://testsoulja.github.io/psybase/ru/istochniki/jones-2024-double-blind-placebo-pilot-acute/) `rct`.
@@ -740,11 +744,12 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   201 сообщение дало 100 пригодных описаний патологического опьянения
   (выраженная расторможенность); нарушение памяти 53/100, 8 убийств и
   12 смертей [`menkes-2014-interaction-antidepressants-alcohol-signal`](https://testsoulja.github.io/psybase/ru/istochniki/menkes-2014-interaction-antidepressants-alcohol-signal/) `case`.
-- Антипсихотики: синдром Вернике–Корсакова (WKS) 1 149 и алкогольная деменция 2 432; препараты покупали
-  35,9 % и 38,5 %; скорректированная смертность ниже у пользователей — HR 0,85
-  (0,72–0,99) и 0,73 (0,65–0,81) [`palm-2023-antipsychotic-mortality-persons-alcohol-related`](https://testsoulja.github.io/psybase/ru/istochniki/palm-2023-antipsychotic-mortality-persons-alcohol-related/) `cohort`.
-  HR сравнивает пользователей антипсихотиков с теми, кто их не
-  принимал.
+- По данным финских исследователей, за год после диагноза антипсихотик купили 35,9 % из 1 149 человек
+  с синдромом Вернике–Корсакова и 38,5 % из 2 432 с алкогольной деменцией.
+  У покупателей смертность была ниже, чем у людей без зарегистрированной покупки.
+  Отношение мгновенных рисков смерти с поправкой на возраст и пол — 0,85 (0,72–0,99)
+  и 0,73 (0,65–0,81) соответственно. Покупка не подтверждает приём,
+  а наблюдаемая связь не доказывает защитного действия препарата [`palm-2023-antipsychotic-mortality-persons-alcohol-related`](https://testsoulja.github.io/psybase/ru/istochniki/palm-2023-antipsychotic-mortality-persons-alcohol-related/) `cohort`.
 - Бензодиазепины и опиоиды, смертность: 399 230 смертей с опиоидами за
   1999–2017; бензодиазепины 8,7 % → 21,0 %, алкоголь 12,4 % → 14,7 %; связь с
   распространённостью запойного пьянства по штатам r = 0,34 (P = 0,02)
@@ -764,10 +769,13 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   давления связано с пиком ацетальдегида r = 0,83 (p < 0,001); у лиц старше
   40 лет падение систолического больше при том же уровне ацетальдегида
   [`beyeler-1985-disulfiram-alcohol-reaction-factors`](https://testsoulja.github.io/psybase/ru/istochniki/beyeler-1985-disulfiram-alcohol-reaction-factors/) `case`.
-- Дисульфирам-алкогольная реакция: 79 пациентов приёмного отделения —
-  «вероятно/возможно» 54,4 %, «сомнительно/нет» 45,6 %; не распознана или
-  распознана с задержкой в 44,2 %; один умер; согласие оценщиков κ 0,71
-  (0,64–0,79) [`segher-2020-recognition-disulfiram-ethanol-reaction`](https://testsoulja.github.io/psybase/ru/istochniki/segher-2020-recognition-disulfiram-ethanol-reaction/) `cohort`.
+- Из 79 пациентов приёмного отделения у 43 (54,4 %) эксперты сочли реакцию на дисульфирам
+  и алкоголь как минимум возможной, у 36 (45,6 %) — сомнительной или исключённой.
+  Коэффициент согласия экспертов κ — 0,71 (0,64–0,79). По таблице результатов у **19 из 43 (44,2 %)**
+  врач не рассматривал эту реакцию, ещё у одного заподозрил её с задержкой.
+  Аннотация относит те же 44,2 % к обеим ситуациям вместе. Один пациент умер после
+  предполагаемой передозировки; роль реакции с алкоголем в смерти не установлена
+  [`segher-2020-recognition-disulfiram-ethanol-reaction`](https://testsoulja.github.io/psybase/ru/istochniki/segher-2020-recognition-disulfiram-ethanol-reaction/) `cohort`.
 - Русскоязычный обзор: у бензодиазепинов — повышение абсорбции диазепама и
   снижение метаболизма, угнетение ЦНС, амнезия, агрессия; у трициклических
   антидепрессантов — снижение пресистемной элиминации и стимуляция
@@ -800,7 +808,7 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
 | Депрессия, осложнённая алкоголизмом | 89 пациентов | тяжелее, чаще тревожно-меланхолическая, с худшим исходом и склонностью к затяжному течению; это описание 89 пациентов, связи — внутри выборки | [`ivanets-2017-clinical-characteristics-depression-patients`](https://testsoulja.github.io/psybase/ru/istochniki/ivanets-2017-clinical-characteristics-depression-patients/) `cohort` |
 | Сочетание зависимости и аффективного расстройства | 95 пациентов (74 с зависимостью, 21 с зависимостью и аффективным расстройством) | при сочетании выше риск суицидального поведения, больше госпитализаций, выше тревога | [`galkin-2020-clinical-electrophysiological-parameters`](https://testsoulja.github.io/psybase/ru/istochniki/galkin-2020-clinical-electrophysiological-parameters/) `cohort` |
 | Пять СИОЗС | 175 пациентов | депрессия снижалась на 7-й день у флувоксамина, на 14-й у сертралина, пароксетина и циталопрама, на 30-й у флуоксетина; частые эффекты — бессонница и тревога | [`vinnikova-2021-fluvoxamine-treatment-depressive-alcohol`](https://testsoulja.github.io/psybase/ru/istochniki/vinnikova-2021-fluvoxamine-treatment-depressive-alcohol/) `rct` |
-| Налтрексон и вариант гена | 100 русскоязычных пациентов славянского происхождения, 180 дней | у носителей 9R/10R (варианта гена дофаминового транспортёра SLC6A3) ремиссия 153,7 ± 33,1 дня (p = 0,047), завершение 81,8 % (p = 0,048), шкала тяжести зависимости (PACS) −7,3 ± 2,1 (p < 0,001); рецидив OR 0,49 (0,24–0,99; p = 0,048); генотипы 63/33/4 | [`miroshkin-2025-slc6a3-vntr-naltrexone`](https://testsoulja.github.io/psybase/ru/istochniki/miroshkin-2025-slc6a3-vntr-naltrexone/) `cohort` |
+| Пролонгированный налтрексон и варианты гена дофаминового транспортёра SLC6A3 | 100 русскоязычных пациентов славянского происхождения, 180 дней. Генотипы: 9R/10R — 33 человека, 10R/10R — 63, 9R/9R — 4 | У первых двух групп соответственно ремиссия длилась в среднем 153,7 ± 33,1 и 137,3 ± 44,5 дня (p = 0,047). Все шесть инъекций в срок получили 81,8 % и 66,7 %. Указанное авторами p = 0,048 при прямом сравнении этих долей не воспроизводится. У 9R/10R влечение к алкоголю по шкале PACS снизилось на 7,3 ± 2,1 балла по аннотации (p < 0,001). Методы описывают оценку на каждом визите до 180-го дня, но перечень измерений заканчивается на 150-м. Результат дан на 180-й день. Для носительства 9R авторы приводят отношение шансов рецидива 0,49 (0,24–0,99; p = 0,048). Включение малой группы в эту оценку неясно. Группы плацебо не было | [`miroshkin-2025-slc6a3-vntr-naltrexone`](https://testsoulja.github.io/psybase/ru/istochniki/miroshkin-2025-slc6a3-vntr-naltrexone/) `cohort` |
 | ПРЛ и алкогольная зависимость | 66 человек (52 мужчины, 14 женщин), группы 24/42 | возраст 29,3 ± 2,1; 1-я стадия 2,9 ± 2,6 против 4,5 ± 3,2 года; изменённые формы опьянения 45,8 % против 19,0 %; тяжёлая отмена 70,8 % против 50,0 %; семейный алкогольный и суицидальный анамнез по 16,6 % | [`klimenko-2019-suicidalnye-povedenie-prl`](https://testsoulja.github.io/psybase/ru/istochniki/klimenko-2019-suicidalnye-povedenie-prl/) `cohort` |
 
 ### Обязательно ли на смену одной зависимости приходит другая?
@@ -907,8 +915,11 @@ note: 98 мужчин с отменой; тяжесть отмены в одно
   количественных исходов.
 - **Современные контролируемые фармакокинетические (ФК) исследования СИОЗС + алкоголь** — 1998
   покрывает только бензодиазепины и ТЦА/тетрациклические, 2014 — серия случаев.
-- **РКИ антипсихотиков при АУД** — единственный исход — регистровая когорта
-  смертности [`palm-2023-antipsychotic-mortality-persons-alcohol-related`](https://testsoulja.github.io/psybase/ru/istochniki/palm-2023-antipsychotic-mortality-persons-alcohol-related/) `cohort`.
+- **Данных о том, помогают ли антипсихотики лечить зависимость у людей с синдромом
+  Вернике–Корсакова или алкогольной деменцией.** Испытание кветиапина выше касалось
+  сопутствующего биполярного расстройства. В финском регистре изучали покупки препаратов
+  и смертность, а эффективность лечения зависимости по нему оценить нельзя
+  [`palm-2023-antipsychotic-mortality-persons-alcohol-related`](https://testsoulja.github.io/psybase/ru/istochniki/palm-2023-antipsychotic-mortality-persons-alcohol-related/) `cohort`.
 - **Завершённый Кокрейновский обзор по дисульфираму** — только протокол
   [`pedersen-2018-disulfiram-protocol`](https://testsoulja.github.io/psybase/ru/istochniki/pedersen-2018-disulfiram-protocol/) `unsure`.
 - **Исходы налтрексона и акампросата > года** — самый длинный горизонт в
