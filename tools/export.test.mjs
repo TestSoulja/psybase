@@ -106,7 +106,11 @@ test('export: Markdown, шкала доказательности, адреса 
   assert.match(files[full], /### Не нашёл/);
   assert.ok(files[full].includes('https://doi.org/10.1000/a(1)b)'));
   assert.doesNotMatch(files[full], /Черновик|\.\.\/sources|Служебное|updated:|```chart/);
-  for (const term of ['README', 'темы', 'карточки', 'Не выдумывай', 'CC BY 4.0', 'TestSoulja', 'CC0']) {
+  for (const term of [
+    'README: https://github.com/TestSoulja/psybase#readme', 'темы', 'карточки',
+    'Не добавляй факты, числа, названия, ссылки, PMID/DOI и выводы, которых нет в текстах базы',
+    'CC BY 4.0', 'TestSoulja', 'CC0', site + index, site + full, site + topics, site + sources,
+  ]) {
     assert.ok(files[prompt].includes(term), term);
   }
   assert.throws(() => renderExports(sample(s => s.replace('Наблюдения', 'research/private.md'))), /a.*research/);
@@ -182,6 +186,7 @@ test('страж экспорта: утрата текста, уровня, ра
   corrupt(index, s => s.replace('/ru/a/', '/ru/b/'), /a/);
   corrupt(index, s => s.replace('/psybase/', '/'), /a/);
   corrupt(prompt, s => s.replace('api/topics.json', 'api/wrong.json'), /wrong|topics/);
+  corrupt(prompt, s => s.replace('не отвечай по памяти', ''), /ai-prompt\.txt/);
   corrupt('sitemap.xml', s => s.replace('ru/a/', 'ru/x/'), /ru\/a/);
   corrupt('ru/a/index.html', null, /нет файла/);
 });

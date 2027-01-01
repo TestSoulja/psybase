@@ -50,7 +50,7 @@ test('Главные: два входа после предупреждения,
     assert.match(block[1], lang === 'ru' ? /Готовый запрос для ChatGPT, DeepSeek или Алисы: скопируйте и добавьте свой вопрос/ : /Russian prompt/);
     assert.doesNotMatch(page, /<script\b/i);
   }
-  assert.match(read('ai-prompt.txt'), /^Ответь на мой вопрос по PsyChecker/);
+  assert.match(read('ai-prompt.txt'), /^Отвечай на мой вопрос строго по базе PsyChecker — и только по ней\./);
   assert.ok(read('ru/poisk/index.html').includes('id="query"'));
 });
 
@@ -64,7 +64,20 @@ test('Главные: вход не вытесняет поиск из шапк�
 
 test('PsyChecker: имя в оглавлении, полном тексте и атрибуции', () => {
   for (const file of ['llms.txt','llms-full.txt']) assert.match(read(file), /^# PsyChecker\n/);
-  assert.match(read('ai-prompt.txt'), /по PsyChecker\.[^]*PsyChecker, TestSoulja/);
+  assert.match(read('ai-prompt.txt'), /по базе PsyChecker — и только по ней\.[^]*PsyChecker, TestSoulja/);
+});
+
+test('Промпт: только PsyChecker, без внешнего поиска, догадок и ответов по памяти', () => {
+  const text = read('ai-prompt.txt');
+  assert.doesNotMatch(text, /Ответь на мой вопрос по PsyChecker|\$\{/);
+  assert.deepEqual([...text.matchAll(/^(\d+)\. /gm)].map(m => m[1]), ['1','2','3','4','5','6']);
+  for (const phrase of [
+    'Не используй собственные знания, память или другие сайты и не ищи информацию вне базы',
+    'Если в базе нет ответа или данных мало — так и скажи',
+    '«В базе PsyChecker этого нет» или «Данных в базе недостаточно»',
+    'не отвечай по памяти',
+  ]) assert.ok(text.includes(phrase), phrase);
+  assert.ok(text.endsWith('\n\nМой вопрос:\n'));
 });
 
 test('PsyChecker: бюджеты общей таблицы стилей и сайта', () => {
